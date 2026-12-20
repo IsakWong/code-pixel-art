@@ -1,8 +1,8 @@
 # code-pixel-art
 
-[English](README.md) · **简体中文**　｜　[在线演示](https://isakwong.github.io/code-pixel-art/) · [安装 Skill](#安装-skill) · [画第一个宝箱](#画第一个宝箱) · [PPU 与色盘](#ppu-与色盘)
+[English](README.md) · **简体中文**　｜　[在线演示](https://isakwong.github.io/code-pixel-art/) · [核心概念](#核心概念) · [安装 Skill](#安装-skill) · [画第一个宝箱](#画第一个宝箱) · [用参考图画精灵](#用参考图画精灵) · [PPU 与色盘](#ppu-与色盘)
 
-**pixel-art** 是一款适用于 Codex 和 Claude Code 的像素美术 Skill。描述你想要的精灵、瓦片、场景或动画，它会按项目的像素密度和色盘绘制，导出分层 Aseprite 源稿和透明 PNG。
+**pixel-art** 是一款适用于 Codex 和 Claude Code 的像素美术 Skill。你可以用文字描述想要的精灵、瓦片、场景或动画，也可以上传参考图，指定要借鉴的造型和画风。Agent 会按项目的像素密度和色盘绘制，导出分层 Aseprite 源稿和透明 PNG。
 
 ## 效果演示
 
@@ -46,6 +46,18 @@
 </table>
 
 还可以体验[屋顶种子铺](https://isakwong.github.io/code-pixel-art/#seedshop)的等距窗光和[林溪小屋](https://isakwong.github.io/code-pixel-art/#woodland)的日夜换色。[离线预览与示例源码](#离线预览与示例源码)
+
+## 核心概念
+
+同一只木宝箱，在高塔里用暖棕木，在港口换成冷蓝木。两版共用一份[宝箱图稿](pixel-art/examples/chest.pixelspec.json)，大小、造型和锁扣动画都保持一致。
+
+| 概念 | 在宝箱示例中怎么用 |
+| --- | --- |
+| **项目色盘（母盘）** | 整个项目共用的基础色表。示例母盘有 16 种颜色，供木材、黄铜、玉石和板岩取色。 |
+| **材质色盘** | 定义一种材料在不同明暗下的颜色。木材有遮蔽、阴影、本色和受光四级。箱板用 `@wood.base` 引用木材本色。 |
+| **PPU（Pixels Per Unit）** | 一个世界单位对应多少原图像素。在 16 PPU 下，16 × 16 像素的宝箱画布正好占 1 × 1 个世界单位。 |
+| **主题** | 一组场景共用的美术规则。主题默认继承项目配色，也可以单独指定母盘或材质。港口主题只替换木材，所有引用这套木材的物件重新绘制时都会换色。 |
+| **变体** | 单件素材的配色选择。宝箱可以用黄铜或玉石包角，切换包角不会影响同场景的其他物件。 |
 
 ## 安装 Skill
 
@@ -127,6 +139,33 @@ $pixel-art 给 tower 画一盏 16×24 像素的手提灯，沿用宝箱的黄铜
 把提手、灯框和火芯分层，只让火芯闪动。给我原寸预览和分层源稿。
 ```
 
+## 用参考图画精灵
+
+把参考图附在对话里，或把图片放进 `Art/references/` 并告诉 Agent 文件名。说明每张图要参考哪些细节，以及哪些地方要沿用项目规范。下面用宝箱教程里的两个主题演示。在 Claude Code 中，把 `$pixel-art` 换成 `/pixel-art`。
+
+### 单张参考图，延续项目画风
+
+上传一张项目里已经定稿的道具图，让 Agent 为同一场景设计新物件。
+
+```text
+$pixel-art 参考我上传的道具图，给 tower 画一盏 16×24 像素的黄铜手提灯。
+沿用图里的俯视角度、描边粗细和受光方向，用项目的黄铜材质画灯框。
+把新灯和原道具并排放在同一片地面上，给我 1× 原寸对照和 4× 最近邻放大图。
+另存分层 Aseprite 和透明 PNG。
+```
+
+### 多张参考图，组合不同风格
+
+例如，上传一张水母照片和一张复古铜灯图。前者决定剪影，后者决定结构和金属质感。
+
+```text
+$pixel-art 为 harbor 设计一盏 16×24 像素的水母提灯，按 16 PPU 绘制。
+参考图一的伞盖轮廓做灯罩，把触须简化成三条短流苏。
+参考图二的黄铜提环、铆钉和窄高光，用 brass 画骨架、jade 画灯芯。
+视角和用色以 harbor 为准。先给我看 1× 剪影，再分层画出提环、灯罩、灯芯和流苏。
+交付 PixelSpec、分层 Aseprite、透明 PNG 和 4× 放大图。
+```
+
 ## PPU 与色盘
 
 ### 一格到底有多大
@@ -142,12 +181,20 @@ $pixel-art 给 tower 画一盏 16×24 像素的手提灯，沿用宝箱的黄铜
 
 ### 木头为什么能单独换色
 
-| 概念 | 宝箱示例中的作用 |
-| --- | --- |
-| **母盘** | `Art/palettes/world-master.gpl` 是项目的基础色表。`.gpl` 是 GIMP Palette 文件。 |
-| **材质色盘** | `Art/materials/wood.json` 把木材颜色分为遮蔽、阴影、本色、受光四级，依次对应 `occlusion`、`shadow`、`base`、`highlight`。PixelSpec 用 `@wood.base` 引用木材本色。 |
-| **主题** | `tower` 继承公共木材，`harbor` 用自己的 [wood.json](pixel-art/examples/wood.json) 覆盖它。同一个 `@wood.base` 在两个主题中分别取到 `#905030` 和 `#405888`。 |
-| **变体** | `brass` 和 `jade` 只决定这个宝箱的包角配色。切换变体不会改变项目中其他物件的材质。 |
+`tower` 使用项目共用的 `Art/materials/wood.json`，`harbor` 用主题目录里的 [wood.json](pixel-art/examples/wood.json) 覆盖它。绘制时，工具根据所选主题为同一份图稿取色。
+
+| 木材色阶 | 图稿中的引用 | 高塔 `tower` | 港口 `harbor` |
+| --- | --- | --- | --- |
+| 遮蔽 | `@wood.occlusion` | `#24140C` | `#101622` |
+| 阴影 | `@wood.shadow` | `#5A321E` | `#283755` |
+| 本色 | `@wood.base` | `#905030` | `#405888` |
+| 受光 | `@wood.highlight` | `#C66E42` | `#5879BB` |
+
+包角的本色取自 `@brass.base` 或 `@jade.base`，所以改木材时包角保持原色。
+
+### 选择和替换色盘
+
+项目母盘保存在 `Art/palettes/world-master.gpl`，格式为 GIMP Palette。
 
 [色盘目录](pixel-art/palettes/README.zh-CN.md)收录了示例配色、9 套 Paleto 的 CC0 原盘和 41 个外部来源链接。初始化时指定自己的 GPL，工具会复制整个文件，包括注释。要画示例宝箱，记得让 Skill 从新母盘里为 `wood`、`brass` 和 `jade` 各配一套材质色盘。
 

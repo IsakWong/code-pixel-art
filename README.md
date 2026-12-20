@@ -1,8 +1,8 @@
 # code-pixel-art
 
-**English** · [简体中文](README.zh-CN.md)   |   [Live demo](https://isakwong.github.io/code-pixel-art/) · [Install the skill](#install-the-skill) · [Draw your first chest](#draw-your-first-chest) · [PPU and palettes](#ppu-and-palettes)
+**English** · [简体中文](README.zh-CN.md)   |   [Live demo](https://isakwong.github.io/code-pixel-art/) · [Key concepts](#key-concepts) · [Install the skill](#install-the-skill) · [Draw your first chest](#draw-your-first-chest) · [Use reference images](#use-reference-images) · [PPU and palettes](#ppu-and-palettes)
 
-**pixel-art** is a skill for Codex and Claude Code. Describe a sprite, tile, scene, or animation. Get layered Aseprite files and transparent PNGs that match your project’s palette and pixel density.
+**pixel-art** is a skill for Codex and Claude Code. Describe a sprite, tile, scene, or animation. You can also attach reference images and tell the agent which shapes and stylistic details to use. The skill exports layered Aseprite files and transparent PNGs that match your project’s palette and pixel density.
 
 ## Demos
 
@@ -46,6 +46,18 @@ Both cats use anchor `(24, 46)` in a 48 × 48 cell, so their feet stay put when 
 </table>
 
 Try isometric window lighting in [Rooftop Seed Shop](https://isakwong.github.io/code-pixel-art/#seedshop) or switch from day to night in [Woodland Cottage](https://isakwong.github.io/code-pixel-art/#woodland). [Offline viewer and example files](#offline-viewer-and-example-files)
+
+## Key concepts
+
+The same wooden chest can have warm brown boards in a tower and cool blue boards in a harbor. Both versions use [one chest design](pixel-art/examples/chest.pixelspec.json) and keep the same size, shape, and latch animation.
+
+| Concept | How it applies to the chest |
+| --- | --- |
+| **Master palette** | The project’s shared set of base colors. The starter palette provides 16 colors for wood, brass, jade, and slate. |
+| **Material palette** | Assigns colors to roles within one material. Wood has four shades for occlusion, shadow, base, and highlight. The boards reference `@wood.base` to pick up the material’s base color. |
+| **Pixels per unit (PPU)** | How many source pixels span one world unit. At 16 PPU, the 16 × 16 chest canvas covers one world unit on each side. |
+| **Theme** | Art settings shared by a group of scenes. A theme inherits project defaults and can override the master palette or individual materials. Change just the harbor wood and every prop that uses it gets the new colors on its next render. |
+| **Variant** | A color choice for a single asset. Switching the chest’s corner plates between brass and jade leaves the other props unchanged. |
 
 ## Install the skill
 
@@ -128,6 +140,34 @@ Separate the handle, frame, and flame into layers. Animate only the flame.
 Give me a native-size preview and the layered source.
 ```
 
+## Use reference images
+
+Attach images to your chat or save them in `Art/references/` and give the agent the filenames. Specify what to borrow from each image and which project settings to keep. These examples use the themes from the chest tutorial. In Claude Code, replace `$pixel-art` with `/pixel-art`.
+
+### Match the project style with one reference
+
+Upload an approved prop from your project and ask the agent to design another object for the same scene.
+
+```text
+$pixel-art Use the attached prop as a style reference for a 16×24 brass lantern in tower.
+Match its top-down angle, outline weight, and light direction. Use the project's brass for the frame.
+Show the lantern beside the original prop on the same floor at 1× and 4× with nearest-neighbor scaling.
+Save a layered Aseprite file and a transparent PNG.
+```
+
+### Combine styles from multiple references
+
+For example, upload a jellyfish photo and a picture of a vintage brass lamp. Use the first for the silhouette and the second for construction and metal highlights.
+
+```text
+$pixel-art Design a 16×24 jellyfish lantern for harbor at 16 PPU.
+Use the jellyfish bell in image 1 as the lampshade silhouette. Turn the tentacles into three short tassels.
+Use the brass ring, rivets, and narrow highlights from image 2. Use brass for the frame and jade for the light.
+Keep the harbor perspective and palette. Show the silhouette at 1× first.
+Draw the ring, shade, light, and tassels on separate layers.
+Deliver the PixelSpec, layered Aseprite file, transparent PNG, and a 4× preview.
+```
+
 ## PPU and palettes
 
 ### How big is a tile?
@@ -143,12 +183,20 @@ Give me a native-size preview and the layered source.
 
 ### How does the wood change color on its own?
 
-| Concept | How the chest uses it |
-| --- | --- |
-| **Master palette** | `Art/palettes/world-master.gpl` holds the project’s base colors in GIMP Palette format. |
-| **Material palette** | `Art/materials/wood.json` defines four shades for wood. The PixelSpec references them by role, from `@wood.occlusion` and `@wood.shadow` to `@wood.base` and `@wood.highlight`. |
-| **Theme** | `tower` inherits the shared wood palette. `harbor` overrides it with its own [wood.json](pixel-art/examples/wood.json). The same `@wood.base` resolves to `#905030` in one theme and `#405888` in the other. |
-| **Variant** | `brass` and `jade` change the corner plates on this chest. Other props keep their materials. |
+`tower` uses the shared `Art/materials/wood.json`. The `harbor` theme overrides it with its own [wood.json](pixel-art/examples/wood.json). At render time, each material reference in the design takes its color from the selected theme.
+
+| Wood shade | PixelSpec reference | Tower (`tower`) | Harbor (`harbor`) |
+| --- | --- | --- | --- |
+| Occlusion | `@wood.occlusion` | `#24140C` | `#101622` |
+| Shadow | `@wood.shadow` | `#5A321E` | `#283755` |
+| Base | `@wood.base` | `#905030` | `#405888` |
+| Highlight | `@wood.highlight` | `#C66E42` | `#5879BB` |
+
+The corner plates use their own color references, such as `@brass.base` or `@jade.base`, so changing the wood leaves them untouched.
+
+### Choose and swap palettes
+
+The project stores its master palette in `Art/palettes/world-master.gpl` using the GIMP Palette format.
 
 The [palette catalog](pixel-art/palettes/README.md) lists scene palettes, nine CC0 palettes by Paleto and 41 external sources. Initialization copies your entire GPL file, including comments. To draw the sample chest, ask the skill to define `wood`, `brass`, and `jade` from that palette.
 
