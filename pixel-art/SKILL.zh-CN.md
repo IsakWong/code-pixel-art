@@ -42,15 +42,6 @@ python "<工具>" check --project Art
 
 [屋顶种子铺](viewer/index.html#seedshop)演示 32 PPU、64×32 菱形格与 [Pear36](palettes/world/pear36.gpl) 材质。运行 `python "<技能目录>/examples/seedshop/scene.py" --out demo/seedshop` 生成分层整景、独立精灵、透明图集和光照遮罩。[摆放表](examples/seedshop/map.json)按绘制顺序记录 `[素材名,u,v,z]`。锚点相对 `origin` 向右偏移 `u-v`，向下偏移 `floor((u+v)/2)-z`。每格沿 u 或 v 增加 32，z 是离地像素高度。家具的 `tops` 记录局部起点、两轴跨度和台面高度，`feet` 记录相对锚点的屏幕偏移与接触半径。先核对[原色场景](examples/seedshop/preview/scene.png)和[切片](examples/seedshop/preview/atlas.json)，再调左窗采光和接触 AO。给[育苗架](examples/seedshop/objects/rack.pixelspec.json)单独试色时可用 `draw --material wood=brass`。
 
-[鲸跃港 · 横版 2D](viewer/index.html#whaleport)使用同一份[提示词与摆放表](examples/whaleport/map.json)比较[四套 64 色](examples/whaleport/preview/full.png)和[四套限色盘](examples/whaleport/preview/limited.png)。按表中顺序和锚点叠放，保持侧视平台的高度。切换「图集」查看 [40 件精灵](examples/whaleport/preview/objects-x4.png)，按[切片表](examples/whaleport/preview/atlas.json)取用 32×32 原图。横版整图保留原画光影，单件精灵可调投影和接触 AO。
-
-```text
-python "<技能目录>/examples/whaleport/scene.py" --out demo/whaleport
-python "<技能目录>/viewer/pack.py"
-```
-
-第一条命令生成各色盘的场景、透明图集和分层源稿。第二条在修改随附范例后更新网页离线数据。
-
 [林溪小屋](examples/woodland/preview/scene-x4.png)自带[项目配置](examples/woodland/project.json)、[日夜色盘与六套场景映射](examples/woodland/palettes/)、[瓦片](examples/woodland/tiles/)、[物件](examples/woodland/objects/)和[布局](examples/woodland/map.json)。直接运行示例即可查看原图、整盘夜景与局部枫叶三版。素材按 16 PPU 绘制，地图共 20×12 格。新项目使用自己的尺度和母盘。
 
 ```text
@@ -59,6 +50,8 @@ python "<工具>" draw "<技能目录>/examples/woodland/objects/oak.pixelspec.j
 ```
 
 整盘换色给 `draw` 和 `verify` 传入相同的 `--palette`。局部换色给 `draw` 传入 `--material 原材质=新材质`。先核对 [换色规则](references/workflow.zh-CN.md#换色)，再对照原寸图、未改区域与透明度。场景拼装时先连铺地面检查转角，再按各物件 `anchor_px` 与遮挡顺序叠放。
+
+修改随附范例后，运行 `python "<技能目录>/viewer/pack.py"` 更新离线预览数据。
 
 ## 在新项目试画多个主题
 

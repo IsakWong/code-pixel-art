@@ -7,13 +7,62 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT.parent))
-from whaleport.scene import atlas, compose, enlarge, grid, render
-from pixelartkit.drawing import output_directory, read_frames, source_document, verify
+sys.path.insert(0, str(ROOT.parents[1] / "scripts"))
+from pixelartkit.drawing import draw, output_directory, read_frames, source_document, verify
 from pixelartkit.project import Project, read_object, write_object
 
 PALETTES = ("moon", "pulse", "dawn")
 CELL, COLUMNS = 48, 6
+
+
+def render(project, name, folder):
+    palette = project.root / "palettes" / f"{name}.gpl"
+    sprites = {}
+    for source in sorted(project.root.glob("*/*.pixelspec.json")):
+        spec = read_object(source)
+        dest = folder / spec["name"]
+        result = draw(project, source, [], "base", dest, None, palette_file=palette)
+        with Image.open((dest / result["sources"][0]).with_name("001.png")) as image:
+            sprites[spec["name"]] = image.convert("RGBA"), spec["anchor_px"]
+    return sprites, project.theme(None, palette)
+
+
+def compose(sprites, size, items):
+    # 横版以摆放表顺序决定遮挡，坐标是原寸图中的锚点位置。
+    scene = Image.new("RGBA", tuple(size))
+    for name, x, y in items:
+        sprite, (u, v) = sprites[name]
+        scene.alpha_composite(sprite, (x - u, y - v))
+    if scene.getextrema()[3] != (255, 255):
+        raise ValueError("场景底图没有铺满")
+    return scene
+
+
+def atlas(sprites, labels, cell=CELL, columns=COLUMNS):
+    rows = (len(labels) + columns - 1) // columns
+    sheet = Image.new("RGBA", (cell * columns, cell * rows))
+    frames = {}
+    for i, (name, label) in enumerate(labels.items()):
+        image, anchor = sprites[name]
+        if image.size != (cell, cell):
+            raise ValueError(f"{name} 的画布与图集网格不符")
+        x, y = i % columns * cell, i // columns * cell
+        sheet.paste(image, (x, y))
+        frames[name] = {"label": label, "rect": [x, y, cell, cell], "anchor_px": anchor}
+    return sheet, frames
+
+
+def enlarge(image, scale):
+    return image.resize((image.width * scale, image.height * scale), Image.Resampling.NEAREST)
+
+
+def grid(images, columns, gap=4):
+    w, h = images[0].size
+    rows = (len(images) + columns - 1) // columns
+    board = Image.new("RGB", (columns * (w + gap) - gap, rows * (h + gap) - gap), "#16182D")
+    for i, image in enumerate(images):
+        board.paste(image, (i % columns * (w + gap), i // columns * (h + gap)))
+    return board
 
 
 def save_layers(path, image, items, sprites, theme, labels):

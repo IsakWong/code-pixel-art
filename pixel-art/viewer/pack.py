@@ -13,7 +13,6 @@ SKILL = HERE.parent
 ROOT = SKILL / "examples/woodland"
 sys.path.insert(0, str(SKILL / "examples"))
 from woodland.scene import compose, render_assets
-from whaleport import scene as port
 from neonroof import scene as city
 from grotto import scene as grotto
 from seedshop import scene as shop
@@ -63,15 +62,15 @@ def pack(work):
 def pack_side(work, demo, title, ground, rect):
     project = Project(demo.ROOT)
     layout = read_object(demo.ROOT / "map.json")
-    sprites, theme = port.render(project, demo.PALETTES[0], work)
-    atlas, frames = port.atlas(sprites, read_object(demo.ROOT / "objects.json"), demo.CELL, demo.COLUMNS)
+    sprites, theme = demo.render(project, demo.PALETTES[0], work)
+    atlas, frames = demo.atlas(sprites, read_object(demo.ROOT / "objects.json"), demo.CELL, demo.COLUMNS)
     # 横版按摆放表确定遮挡关系。浏览器按各自的母盘色位换色。
     views = {
-        "scene": {"label": title, "src": png(port.compose(sprites, layout["canvas"], layout["scene"]))},
+        "scene": {"label": title, "src": png(demo.compose(sprites, layout["canvas"], layout["scene"]))},
         "atlas": {"label": "物体图集", "src": png(atlas)},
     }
     for i, (title, items) in enumerate(layout["studies"].items(), 1):
-        views[f"study-{i}"] = {"label": title, "src": png(port.compose(sprites, layout["study_size"], items))}
+        views[f"study-{i}"] = {"label": title, "src": png(demo.compose(sprites, layout["study_size"], items))}
     if "roofPrompt" in layout:
         views["study-1"]["prompt"] = layout["roofPrompt"]
     palettes = {}
@@ -129,17 +128,15 @@ if __name__ == "__main__":
         args.work.mkdir(exist_ok=True, parents=True)
     with tempfile.TemporaryDirectory(dir=args.work) as folder:
         forest = pack(Path(folder) / "woodland")
-        harbor = pack_side(Path(folder) / "whaleport", port, "鲸跃港", "sand", (16, 18, 144, 34))
         street = pack_side(Path(folder) / "neonroof", city, "夜猫街", "roof-deck", (310, 15, 436, 31))
         cave = pack_grotto(Path(folder) / "grotto")
         greenhouse = pack_seedshop(Path(folder) / "seedshop")
-    for name, data in (("woodland", forest), ("whaleport", harbor), ("grotto", cave), ("neonroof", street),
+    for name, data in (("woodland", forest), ("grotto", cave), ("neonroof", street),
                        ("seedshop", greenhouse)):
         text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
         (HERE / f"{name}.js").write_text(f"// 由 pack.py 生成\nconst {name.upper()} = {text};\n",
                                          encoding="utf-8", newline="\n")
-    print(f"林溪小屋 {len(forest['sprites'])} 份素材，鲸跃港 {len(harbor['views'])} 张整图、"
-          f"{len(harbor['frames'])} 件精灵和 {len(harbor['palettes'])} 套场景色盘，"
+    print(f"林溪小屋 {len(forest['sprites'])} 份素材，"
           f"蓝藻钟乳洞 {len(cave['sprites'])} 份素材，"
           f"屋顶种子铺 {len(greenhouse['frames'])} 份素材，"
           f"夜猫街 {len(street['views'])} 张整图、{len(street['frames'])} 件精灵和 {len(street['palettes'])} 套场景色盘")

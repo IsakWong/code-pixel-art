@@ -52,17 +52,6 @@ Open the [online viewer](https://isakwong.github.io/code-pixel-art/) or local [v
 
 The [layout](examples/seedshop/map.json) lists `[asset,u,v,z]` in draw order. From `origin`, offset each anchor by `u-v` to the right and `floor((u+v)/2)-z` down. Each tile adds 32 to u or v. The z value is the height above the floor in pixels. Furniture `tops` specify local origins, spans along both axes, and surface heights. Each `feet` entry gives a screen offset from the anchor and a contact radius. Check the [base image](examples/seedshop/preview/scene.png) and [atlas](examples/seedshop/preview/atlas.json) before adjusting the window light and AO. Try `draw --material wood=brass` on the [seedling rack](examples/seedshop/objects/rack.pixelspec.json).
 
-### Whale Port
-
-[Whale Port](viewer/index.html#whaleport) uses one [prompt and layout](examples/whaleport/map.json) across [four 64-color palettes](examples/whaleport/preview/full.png) and [four limited palettes](examples/whaleport/preview/limited.png). Follow draw order and anchors to preserve platform heights. Choose Atlas (图集) to inspect [40 sprites](examples/whaleport/preview/objects-x4.png) and use the [manifest](examples/whaleport/preview/atlas.json) to extract 32 × 32 cells. The scene keeps its painted lighting. Individual sprites support shadows and AO.
-
-```sh
-python "<skill-dir>/examples/whaleport/scene.py" --out demo/whaleport
-python "<skill-dir>/viewer/pack.py"
-```
-
-The first command generates scenes, transparent sheets, and layered files per palette. The second rebuilds the offline viewer data after you edit the bundled examples.
-
 ### Woodland Cottage
 
 [Woodland Cottage](examples/woodland/preview/scene-x4.png) includes [project settings](examples/woodland/project.json), [day and night palettes plus six mapped palettes](examples/woodland/palettes/), [tiles](examples/woodland/tiles/), [props](examples/woodland/objects/), and a [map](examples/woodland/map.json). Generate the day, night, and maple versions on a 20 × 12 grid at 16 PPU. Use the target project’s scale and master palette for new art.
@@ -73,6 +62,8 @@ python "<tool>" draw "<skill-dir>/examples/woodland/objects/oak.pixelspec.json" 
 ```
 
 For a full swap, pass the same `--palette` to `draw` and `verify`. For selected materials, pass `--material old=new` to `draw`. Check the [recoloring rules](references/workflow.md#recoloring), native-size pixels, untouched regions, and transparency. Test ground tiles together at corners before placing objects by `anchor_px` and draw order.
+
+After editing the bundled examples, run `python "<skill-dir>/viewer/pack.py"` to rebuild the offline viewer data.
 
 ## Try multiple themes in a new project
 

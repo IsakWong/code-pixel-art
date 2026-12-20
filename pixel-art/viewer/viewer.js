@@ -18,10 +18,6 @@ function atlasKit(data, base, presets) {
     .map(([key, entry]) => [key, entry.label]));
   return { ...data, originals: {}, base, first: "cat", presets, names };
 }
-const port = atlasKit(WHALEPORT, "coral", {
-  coral: "01 · 珊瑚夕照", lagoon: "02 · 晴昼碧海", sakura: "03 · 樱粉薄雾", neon: "04 · 霓虹夜航",
-  arcade: "05 · PICO-8 街机", woodcut: "06 · 朱墨版画", amber: "07 · 琥珀暮色", pocket: "08 · 四色掌机"
-});
 const city = atlasKit(NEONROOF, "moon", {
   moon: "01 · 蓝月深夜", pulse: "02 · 紫红霓虹", dawn: "03 · 杏色清晨"
 });
@@ -33,12 +29,10 @@ const grotto = {
 };
 // 原盘可以共享，林溪的 55 色位映射只用于林溪。
 for (const [key, { name, group, colors }] of Object.entries(forest.palettes)) {
-  if (group) port.palettes[key] = { name, group, colors };
   if (group) city.palettes[key] = { name, group, colors };
   if (group && key !== "underwater-ruins") grotto.palettes[key] = { name, group, colors };
   if (group && key !== shop.base) shop.palettes[key] = { name, group, colors };
 }
-if (port.palettes["pico-8"]) port.palettes["pico-8"].slots = port.palettes.arcade.slots;
 let kit, lastSprite;
 let selected = "scene", zoom = 0, comparing = false;
 let world, engine, pending, timer;
@@ -463,12 +457,12 @@ async function openFile(file) {
 }
 
 function changeExample() {
-  kit = { woodland: forest, whaleport: port, grotto, neonroof: city, seedshop: shop }[$("example").value];
+  kit = { woodland: forest, grotto, neonroof: city, seedshop: shop }[$("example").value];
   lastSprite = kit.first;
   zoom = 0;
   $("atlas").hidden = !kit.frames;
   $("backdrop").value = "grass";
-  $("backdrop").options[0].textContent = kit === grotto ? "浅潭" : kit === city ? "砖墙" : kit === port ? "沙地" : "草地";
+  $("backdrop").options[0].textContent = kit === grotto ? "浅潭" : kit === city ? "砖墙" : "草地";
   if (kit === shop) $("backdrop").options[0].textContent = "杉木板";
   $("scheme").replaceChildren();
   for (const [id, name] of Object.entries(kit.presets)) $("scheme").add(new Option(name, id));
@@ -552,12 +546,12 @@ async function start() {
   }
   await Promise.all([
     load(forest, { ...forest.sprites, ground: { src: forest.ground } }),
-    ...[port, city, shop].map(example => load(example, { ...example.views, ground: { src: example.ground } })),
+    ...[city, shop].map(example => load(example, { ...example.views, ground: { src: example.ground } })),
     load(shop, { receivers: { src: shop.receivers }, glass: { src: shop.windowMask } }),
     load(grotto, { ...grotto.views, ...grotto.sprites, mask: { src: grotto.water } })
   ]);
   // 单件预览直接从透明图集按切片表读取，保留整格和原锚点。
-  for (const example of [port, city, shop]) {
+  for (const example of [city, shop]) {
     for (const [key, { rect: [x, y, w, h] }] of Object.entries(example.frames)) {
       const canvas = surface(w, h);
       const ctx = canvas.getContext("2d");
