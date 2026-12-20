@@ -10,7 +10,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parents[1] / "scripts"))
-from pixelartkit.drawing import draw, output_directory, verify
+from pixelartkit.drawing import draw, output_directory, read_frames, source_document, verify
 from pixelartkit.project import Project, read_object
 
 
@@ -37,23 +37,31 @@ def render(work):
     if floor.getchannel("A").histogram()[255] != sum(map(len, layout["floor"])) * step**2:
         raise ValueError("请检查木地板的接缝与重叠")
 
+    sprites["floor"] = floor, layout["origin"]
+    theme = project.theme("solarium")
+    colors = {c: bytes.fromhex(c[1:] + "FF") for c in theme.master}
+    doc = source_document({"canvas": scene.size, "layers": []}, {}, "base", None, [(0, 100)], [], colors)
+    labels = {"floor": "杉木地板", "skyline": "城市天际线", "window": "温室窗", "wall": "砖墙",
+              "eaves": "瓦檐", **layout["labels"]}
+
     # 0 表示不接收光影，其他值是可见表面高度加 1。每叠一层重新裁掉被挡住的区域。
     planes = Image.new("L", scene.size)
     aperture = Image.new("L", scene.size)
-    for key, u, v, z in layout["scene"]:
-        if key == "floor":
-            scene.alpha_composite(floor)
-            planes.paste(1, mask=floor.getchannel("A"))
-            continue
+    for index, (key, u, v, z) in enumerate(layout["scene"], 1):
         art, (ax, ay) = sprites[key]
         pos = (ox + u-v - ax, oy + (u+v)//2 - z - ay)
         scene.alpha_composite(art, pos)
+        cel = (*pos, *art.size, art.tobytes())
+        doc.append_top_layer(f"{index:02} {labels[key]}", blend_mode=0, per_frame_cels=[cel])
+        if key == "floor":
+            planes.paste(1, pos, art.getchannel("A"))
+            continue
         if key in ("mat", "petals"):
             continue
         alpha = art.getchannel("A")
         if key == "window":
             # 从窗户原稿读取天空色位。后续换色不改变拱窗、窗棂与吊篮的透光区域。
-            sky = project.theme("solarium").materials["sky"]
+            sky = theme.materials["sky"]
             pixels = np.asarray(art)[:, :, :3]
             glass = np.zeros(pixels.shape[:2], dtype=np.uint8)
             for color in sky.values():
@@ -66,6 +74,11 @@ def render(work):
             a, b = np.mgrid[x:x+w, y:y+h]
             heights[ay + (a+b)//2 - level, ax + a-b] = z + level + 1
         planes.paste(Image.fromarray(heights), pos, alpha)
+    dest = work / "scene.aseprite"
+    doc.save(dest)
+    frames, info = read_frames(dest)
+    if len(info["layers"]) != len(layout["scene"]) or frames[0].tobytes() != scene.tobytes():
+        raise ValueError("整景分层源稿与逐件合图不一致")
     return scene, floor, sprites, layout, planes, aperture
 
 
@@ -90,7 +103,7 @@ def examples(folder):
     sheet, frames = atlas(sprites, layout)
     planes.save(folder / "receivers.png")
     aperture.save(folder / "window-mask.png")
-    (folder / "atlas.json").write_text(json.dumps(frames, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (folder / "atlas.json").write_text(json.dumps(frames, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     for name, image in (("scene", scene), ("objects", sheet)):
         dest = folder / f"{name}.png"
         image.save(dest)

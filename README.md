@@ -51,6 +51,16 @@
 
 局部发光取自藻丝和黄铜灯芯的亮色位。倒影采样发光后的画面，沿水线按整像素扰动。可关闭「水波动画」停在当前画面，按住空格查看原图。单件切换「浅潭」看倒影，切换透明或灰底检查投影与接触 AO。预览效果会增加混合色，严格限色时使用[原寸底稿](pixel-art/examples/grotto/preview/scene.png)。
 
+## 屋顶种子铺 · 2∶1 等距
+
+**[在 Three.js 中打开种子铺](pixel-art/viewer/index.html#seedshop)** · [原色底稿](pixel-art/examples/seedshop/preview/scene.png) · [物件一览](pixel-art/examples/seedshop/preview/objects-x3.png) · [透明图集](pixel-art/examples/seedshop/preview/objects.png) · [切片表](pixel-art/examples/seedshop/preview/atlas.json)
+
+![温室窗光穿过垂藤，落在育苗架和玻璃罩旁的杉木桌面](pixel-art/examples/seedshop/preview/effect-x3.png)
+
+场景为 448×352 像素，32 PPU。6×6 格木地板由三种 64×32 菱形瓦片铺成。底稿使用 PineappleOnPizza 的 [Pear36](https://lospec.com/palette-list/pear36) 色盘。打开网格看地板的斜轴，再切到「图集」核对 29 件素材各自的边界。
+
+在「方向投影」中调整光源方位和投影长度，观察左窗的光斑如何从木地板移到桌面和柜顶。单独关闭「温室窗光」「方向投影」或「接触 AO」就能检查各自的影响。按住空格可查看当前配色的无光影底稿。没有 WebGL 2 时，Canvas 2D 保留窗格投光、投影和接触 AO，省略光束散射。
+
 ## 直接在浏览器看效果
 
 下载完整目录后双击 [pixel-art/viewer/index.html](pixel-art/viewer/index.html)。本地自带 Three.js 和范例数据，无需安装 Node 或启动服务器。
@@ -76,11 +86,14 @@ python pixel-art/examples/neonroof/scene.py --out demo/neonroof
 python pixel-art/examples/woodland/scene.py --out demo/woodland
 python pixel-art/examples/whaleport/scene.py --out demo/whaleport
 python pixel-art/examples/grotto/scene.py --out demo/grotto
+python pixel-art/examples/seedshop/scene.py --out demo/seedshop
 ```
 
 夜猫街和天台黑猫的原图、图集及对照图在 `demo/neonroof/preview/`。每个色盘的整景源稿保存在 `demo/neonroof/sources/<色盘名>/`，分别为 `scene.aseprite` 和 `roof.aseprite`。每个部件还保留了内部图层，例如 `demo/neonroof/sources/moon/cat/city/01/source.aseprite`。
 
 蓝藻钟乳洞的底稿和水面遮罩在 `demo/grotto/scene.png` 和 `demo/grotto/water.png`，分层源稿在 `demo/grotto/sources/<素材名>/cavern/01/source.aseprite`。
+
+屋顶种子铺的可编辑整景在 `demo/seedshop/sources/scene.aseprite`，独立源稿在 `demo/seedshop/sources/<素材名>/solarium/01/source.aseprite`。编辑[摆放表](pixel-art/examples/seedshop/map.json)后重新生成，可同时更新图集、窗格遮罩与各表面的受光高度。
 
 鲸跃港的场景、图集和切片表在 `demo/whaleport/preview/`，每套色盘的八张小场景在 `studies/<色盘名>/`。分层源稿、单件 PNG 和报告保存在 `sources/<色盘名>/<素材名>/`，例如 `sources/neon/cat/harbor/01/source.aseprite`。
 

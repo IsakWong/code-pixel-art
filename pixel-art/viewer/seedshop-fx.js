@@ -28,11 +28,13 @@ function seedshopWorld(engine, kit, art, single) {
   const glass = kit.originals.glass.pixels.data;
   const overlay = surface(w,h);
   const ctx = overlay.getContext("2d");
-  const shade = surface(w,h).getContext("2d", { willReadFrequently: true });
-  const ao = new Uint8ClampedArray(w*h);
+
 
   // 将窗格反投到当前可见平面。贴图的 0 表示墙面、物件立面或屋外，1 是地面。
-  const sun = { power: { value: 0 }, ray: { value: [0,0] }, origin: { value: [ox,oy] } };
+  const sun = {
+    power: { value: 0 }, ray: { value: [0,0] }, origin: { value: [ox,oy] },
+    extent: { value: kit.grid.map(n => n * kit.tile[0] / 2) }
+  };
   function shader(material) {
     for (const name of ["receivers", "glass"]) {
       const map = new THREE.CanvasTexture(kit.originals[name].canvas);
@@ -47,7 +49,7 @@ function seedshopWorld(engine, kit, art, single) {
         varying vec2 vMapUv;
         uniform sampler2D map, receivers, glass;
         uniform float power;
-        uniform vec2 ray, origin;
+        uniform vec2 ray, origin, extent;
         void main() {
           vec2 size = vec2(textureSize(map, 0));
           vec2 p = floor(vec2(vMapUv.x, 1.0 - vMapUv.y) * size);
@@ -65,6 +67,19 @@ function seedshopWorld(engine, kit, art, single) {
             float light = beam * power * clamp(1.1 - t * 0.005, 0.0, 1.0);
             color = mix(color, vec3(1.0,0.975,0.69), min(0.86,light*0.72));
           }
+          // 沿入射方向采样透光区域，保留窗框和垂藤打断的光束。
+          if (power > 0.0 && du > 0.01) {
+            vec2 stepUv = vec2(ray.x,-ray.y-1.0) / size;
+            float haze = 0.0;
+            for (int i=0; i<24; i++) {
+              float t = float(i)*2.0;
+              vec2 at = vec2(du*t, du*t - (p.x-origin.x));
+              if (any(lessThan(at,vec2(0.0))) || any(greaterThan(at,extent))) continue;
+              if (at.x < p.y-origin.y+0.5*(p.x-origin.x)) continue;
+              haze += texture2D(glass,vMapUv-stepUv*t).r * (1.0-t/48.0);
+            }
+            color = mix(color, vec3(1.0,0.95,0.66), power * haze * 0.031);
+          }
           gl_FragColor = vec4(color,1.0);
         }`;
     };
@@ -76,8 +91,8 @@ function seedshopWorld(engine, kit, art, single) {
   function paintShop(comparing) {
     const angle = +$("azimuth").value * Math.PI / 180;
     const length = +$("length").value / 100;
-    const dx = -Math.sin(angle) * length * (single ? 1.2 : 3.6);
-    const dy = Math.cos(angle) * length * (single ? .9 : 2.7);
+    const dx = -Math.sin(angle) * length * (single ? .7 : 3.55);
+    const dy = Math.cos(angle) * length * (single ? .56 : 2.34);
     const cast = !comparing && $("shadow").checked && length > 0;
     const ambient = !comparing && $("ambient").checked;
     sun.power.value = !single && !comparing && $("sunlight").checked ? +$("sunPower").value / 100 : 0;
@@ -86,65 +101,69 @@ function seedshopWorld(engine, kit, art, single) {
     const radius = +$("radius").value;
     const effect = ctx.createImageData(w,h);
     const levelAt = i => single ? 0 : planes[4*i]-1;
-    ao.fill(0);
+    const ao = new Uint8ClampedArray(w*h);
+    // 直接写入整数像素，避免浏览器在反复读回路径时切换抗锯齿方式。
+    function shadow(x,y,z) {
+      if (x<0 || y<0 || x>=w || y>=h) return;
+      const i = y*w+x;
+      if (levelAt(i) === z) effect.data[4*i+3] = 255*opacity;
+    }
 
-    // 按所在平面分别合并投影。柜顶和桌上的小物不会穿过家具投到地板。
-    for (const level of new Set(items.map(item => item[3]))) {
-      shade.clearRect(0,0,w,h);
-      for (const [key,x,y,z] of items) {
-        if (level !== z) continue;
-        const tops = kit.tops[key];
-        for (const [a,b,r] of kit.feet[key]) {
-          const X = x+a, Y = y+b;
-          if (ambient) {
-            const reach = r + radius;
-            for (let v=Math.max(0,Y-reach);v<=Math.min(h-1,Y+reach);v++) {
-              for (let u=Math.max(0,X-reach);u<=Math.min(w-1,X+reach);u++) {
-                const i = v*w+u;
-                if (levelAt(i) !== z) continue;
-                const d = Math.max(0,Math.hypot(u-X, 1.75*(v-Y))-r);
-                ao[i] = Math.max(ao[i],255*Math.max(0,1-d/radius)**2);
-              }
+    // 柜顶和桌上的小物只在各自所在的平面投影。
+    for (const [key,x,y,z] of items) {
+      const tops = kit.tops[key];
+      for (const [a,b,r] of kit.feet[key]) {
+        const X = x+a, Y = y+b;
+        if (ambient) {
+          const reach = r + radius;
+          for (let v=Math.max(0,Y-reach);v<=Math.min(h-1,Y+reach);v++) {
+            for (let u=Math.max(0,X-reach);u<=Math.min(w-1,X+reach);u++) {
+              const i = v*w+u;
+              if (levelAt(i) !== z) continue;
+              const d = Math.max(0,Math.hypot(u-X, 1.75*(v-Y))-r);
+              ao[i] = Math.max(ao[i],255*Math.max(0,1-d/radius)**2);
             }
           }
-          if (!cast || !tops) continue;
-          const height = tops.length === 1 ? tops[0][4] : tops[a+b*2 < 0 ? 0 : 1][4];
-          shade.lineWidth = r*1.6;
-          shade.beginPath();
-          shade.moveTo(X,Y);
-          shade.lineTo(X+dx*height,Y+dy*height);
-          shade.stroke();
         }
-        if (!cast) continue;
-        if (tops) {
-          // 桌板是平行于地板的菱形。四条腿各自落地，不把整张桌子当成一堵墙。
-          for (const [a,b,A,B,height] of tops) {
-            shade.beginPath();
-            for (const [u,v] of [[a,b],[a+A,b],[a+A,b+B],[a,b+B]]) {
-              shade.lineTo(x+u-v+dx*height, y+(u+v)/2+dy*height);
-            }
-            shade.closePath();
-            shade.fill();
+        if (!cast || !tops) continue;
+        const [, , , , height] = tops.find(([u,v,A,B]) => b+a/2 >= u && b+a/2 <= u+A
+          && b-a/2 >= v && b-a/2 <= v+B);
+        for (let t=0;t<=height;t++) {
+          const sx = X+Math.round(dx*t), sy = Y+Math.round(dy*t);
+          for (let j=1-r;j<r;j++) {
+            for (let i=1-r;i<r;i++) if (Math.abs(i)+Math.abs(j) <= r) shadow(sx+i,sy+j,z);
           }
-        } else {
-          // 保留花叶和壶嘴的透明轮廓。沿轴压扁每行，再补足像素间隙。
-          const [ax,ay] = kit.frames[key].anchor_px;
-          const sprite = kit.originals[key].canvas;
-          shade.setTransform(1,0,-dx,-dy,x-ax+dx*ay,y+dy*ay);
-          shade.imageSmoothingEnabled = false;
-          shade.drawImage(sprite,0,0);
-          shade.resetTransform();
         }
       }
       if (!cast) continue;
-      const mask = shade.getImageData(0,0,w,h).data;
-      for (let i=0;i<w*h;i++) if (levelAt(i) === level) effect.data[4*i+3] = mask[4*i+3]*opacity;
+      if (tops) {
+        // 桌板是平行于地板的菱形。四条腿各自落地，不把整张桌子当成一堵墙。
+        for (const [a,b,A,B,height] of tops) {
+          const sx = x+Math.round(dx*height), sy = y+Math.round(dy*height);
+          for (let u=a;u<a+A;u++) {
+            for (let v=b;v<b+B;v++) shadow(sx+u-v,sy+Math.floor((u+v)/2),z);
+          }
+        }
+      } else {
+        // 保留花叶和壶嘴的透明轮廓。沿轴压扁每行，再补足像素间隙。
+        const [ax,ay] = kit.frames[key].anchor_px;
+        const { data, width } = kit.originals[key].pixels;
+        const depth = Math.max(2, Math.ceil(kit.feet[key][0][2]*.58));
+        for (let row=0; row<ay; row++) {
+          const left = Math.round(x-ax+dx*(ay-row));
+          const foot = Math.round(y+dy*(ay-row));
+          for (let col=0; col<width; col++) {
+            if (!data[(row*width+col)*4+3]) continue;
+            for (let j=0; j<depth; j++) shadow(left+col,foot+j-Math.floor(depth/2),z);
+          }
+        }
+      }
     }
 
     const du = dy + dx/2;
     for (let i=0;i<w*h;i++) {
       const j = i*4;
-      let dark = 1 - (1-effect.data[j+3]/255)*(1-ao[i]*strength/255);
+      const dark = 1 - (1-effect.data[j+3]/255)*(1-ao[i]*strength/255);
       // 无 WebGL 2 时仍用相同的窗格、方向和落点，省略光斑边缘的额外采样。
       let lit = 0;
       if (!engine.shaders && sun.power.value && du > .01 && levelAt(i) >= 0) {

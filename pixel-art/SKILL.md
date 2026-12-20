@@ -34,6 +34,8 @@ python "<工具>" check --project Art
 
 ## 试画地图与换色
 
+[屋顶种子铺](viewer/index.html#seedshop)演示 32 PPU、64×32 菱形格与 [Pear36](palettes/world/pear36.gpl) 材质。运行 `python "<技能目录>/examples/seedshop/scene.py" --out demo/seedshop` 生成分层整景、独立精灵、透明图集和光照遮罩。[摆放表](examples/seedshop/map.json)按绘制顺序记录 `[素材名,u,v,z]`。锚点相对 `origin` 向右偏移 `u-v`，向下偏移 `floor((u+v)/2)-z`。每格沿 u 或 v 增加 32，z 是离地像素高度。家具的 `tops` 记录局部起点、两轴跨度和台面高度，`feet` 记录相对锚点的屏幕偏移与接触半径。先核对[原色场景](examples/seedshop/preview/scene.png)和[切片](examples/seedshop/preview/atlas.json)，再调左窗采光和接触 AO。给[育苗架](examples/seedshop/objects/rack.pixelspec.json)单独试色时可用 `draw --material wood=brass`。
+
 [夜猫街与天台黑猫](viewer/index.html#neonroof)展示两幅 512×288 的侧视场景。按[同一提示词和布局](examples/neonroof/map.json)比较[三套 65 色方案](examples/neonroof/preview/compare.png)。关闭「城市光影」检查原图，再分别观察灯牌、窗灯和河面。用[切片表](examples/neonroof/preview/atlas.json)从透明图集取出 48×48 精灵。运行 `python "<技能目录>/examples/neonroof/scene.py" --out demo/neonroof` 可复现底图、图集和分层源稿。
 
 [蓝藻钟乳洞](viewer/index.html#grotto)展示 16 PPU 横版场景、8×8 岩沿瓦片和[单件精灵](examples/grotto/preview/objects-x3.png)。运行 `python "<技能目录>/examples/grotto/scene.py" --out demo/grotto` 生成底稿、分层源稿和水面遮罩。[摆放表](examples/grotto/map.json)中水面之后的物件会遮挡倒影。先核对[原色底稿](examples/grotto/preview/scene.png)，再分别开关局部发光和水面倒影。渲染后的混合色不参与底稿色盘校验。
