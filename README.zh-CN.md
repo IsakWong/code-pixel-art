@@ -151,11 +151,11 @@ $pixel-art 给 tower 画一盏 16×24 像素的手提灯，沿用宝箱的黄铜
 
 也可以从 [50 套母盘](pixel-art/palettes/README.zh-CN.md)中挑一套。初始化时指定自己的 GPL，工具只导入颜色。要画示例宝箱，记得让 Skill 从新母盘里为 `wood`、`brass` 和 `jade` 各配一套材质色盘。
 
-[![林溪小屋对比，左边整盘切换到夜景，右边只把阔叶树和灌木换成秋色](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
+[![左侧是整盘换色的夜景，右侧是橡树、榛树和灌木换成秋色的白昼](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
 
 **左图整盘换色**，把[日间盘](pixel-art/examples/woodland/palettes/day.gpl)的 55 个色位逐一映射到[夜景盘](pixel-art/examples/woodland/palettes/night.gpl)，屋顶、水面和窗户一起变化。两套盘要等长，色位的用途也要对应。
 
-**右图按材质换色**，用 `leaves=maple` 只替换橡树、榛树和灌木的叶色。松针、河水、睡莲和屋顶保留原色。要做这种修改，请保留 PixelSpec，展平的 PNG 已经没有材质名称。
+**右图按材质换色**，用 `leaves=maple` 只替换橡树、榛树和灌木的叶色。[樱花树](pixel-art/examples/woodland/objects/cherry.pixelspec.json)、松针、河水、睡莲和屋顶保持原色。要做这种修改，请保留 PixelSpec，展平的 PNG 已经没有材质名称。
 
 ## 离线预览与示例源码
 
@@ -191,11 +191,11 @@ $pixel-art 给 tower 画一盏 16×24 像素的手提灯，沿用宝箱的黄铜
 
 [![木桥横跨溪流，砂土小路通往林间红瓦屋](pixel-art/examples/woodland/preview/scene-x4.png)](https://isakwong.github.io/code-pixel-art/#woodland)
 
-**18 个精灵和 3 组地形瓦片** · [物件源文件](pixel-art/examples/woodland/objects/) · [瓦片源文件](pixel-art/examples/woodland/tiles/)
+**19 个精灵和 3 组地形瓦片** · [物件源文件](pixel-art/examples/woodland/objects/) · [瓦片源文件](pixel-art/examples/woodland/tiles/)
 
 ![小屋、树木、路牌、栅栏、木桥和草地、小路、河岸瓦片](pixel-art/examples/woodland/preview/sprites-x3.png)
 
-预览页可以单独查看上面的 21 件素材。[原寸场景](pixel-art/examples/woodland/preview/scene.png)另用两份阴影。地图以 16 × 16 像素为一格，共 20 × 12 格。
+预览页可以单独查看上面的 22 件素材。[原寸场景](pixel-art/examples/woodland/preview/scene.png)另用两份阴影。地图以 16 × 16 像素为一格，共 20 × 12 格。
 
 在[布局](pixel-art/examples/woodland/map.json)的 `ground` 中，`.` 是草地、`+` 是小路、`~` 是水面。[拼装脚本](pixel-art/examples/woodland/scene.py)根据四角选择过渡瓦片。`objects` 使用从左上角起算的像素锚点，按锚点高度排序。可对照[小屋](pixel-art/examples/woodland/objects/cottage.pixelspec.json)、[木桥](pixel-art/examples/woodland/objects/bridge.pixelspec.json)和[橡树](pixel-art/examples/woodland/objects/oak.pixelspec.json)。
 

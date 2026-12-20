@@ -2,59 +2,58 @@ GIMP Palette
 Name: Woodland - day
 Columns: 10
 # code-pixel-art
-# 部分颜色取自 Paleto / CC0 / https://lospec.com/palette-list/fantasy-rpg
- 20  63  60  leaves.occlusion
- 24  96  65  leaves.shadow
- 35 128  69  leaves.base
- 73 164  67  leaves.highlight
-131 196  68  leaves.accent1
-186 223  93  leaves.accent2
-101  45  54  maple.occlusion
-154  60  46  maple.shadow
-217  87  38  maple.base
-239 133  46  maple.highlight
-249 183  64  maple.accent1
-255 226 118  maple.accent2
- 32 100  76  grass.occlusion
- 53 129  83  grass.shadow
- 92 167  70  grass.base
-133 201  80  grass.highlight
-170 218  88  grass.accent1
-220 235 112  grass.accent2
- 18  60  63  pine.occlusion
- 24  87  76  pine.shadow
- 34 121 102  pine.base
- 61 153 108  pine.highlight
- 25  85 123  river.occlusion
- 32 127 157  river.shadow
- 41 159 192  river.base
- 65 195 208  river.highlight
-129 230 217  river.accent1
-216 255 241  river.accent2
- 57  37  55  timber.occlusion
-107  57  50  timber.shadow
-153  81  53  timber.base
-193 122  63  timber.highlight
-229 164  87  timber.accent1
-186 128  87  sand.occlusion
-223 166 103  sand.shadow
-239 197 136  sand.base
-255 223 159  sand.highlight
- 57  53  74  stone.occlusion
-102  96 119  stone.shadow
-148 144 154  stone.base
-203 197 178  stone.highlight
- 92  38  59  roof.occlusion
-150  51  73  roof.shadow
-206  64  50  roof.base
-238  96  48  roof.highlight
-255 153  76  roof.accent1
-176 136  88  light.occlusion
-212 184 128  light.shadow
-240 224 176  light.base
-255 244 205  light.highlight
- 28  76 105  glass.occlusion
- 38 125 149  glass.shadow
- 52 159 181  glass.base
- 98 203 204  glass.highlight
-167 235 222  glass.accent1
+ 46  61  67  leaves.occlusion
+ 66 102  83  leaves.shadow
+ 78 145  95  leaves.base
+112 187  91  leaves.highlight
+187 211 100  leaves.accent1
+226 238 147  leaves.accent2
+100  51  71  maple.occlusion
+159  76  81  maple.shadow
+206  89  54  maple.base
+234 121  64  maple.highlight
+248 178  82  maple.accent1
+255 223 144  maple.accent2
+ 50  75  67  grass.occlusion
+ 71 107  73  grass.shadow
+ 90 132  86  grass.base
+112 153  82  grass.highlight
+139 181  87  grass.accent1
+180 206 103  grass.accent2
+ 40  57  67  pine.occlusion
+ 50  87  70  pine.shadow
+ 66 121  86  pine.base
+102 165  93  pine.highlight
+ 40  68 103  river.occlusion
+ 51 108 134  river.shadow
+ 71 150 174  river.base
+100 182 197  river.highlight
+145 216 219  river.accent1
+225 250 238  river.accent2
+ 39  33  54  timber.occlusion
+ 87  56  56  timber.shadow
+134  81  58  timber.base
+180 117  73  timber.highlight
+217 158  99  timber.accent1
+105  71  55  sand.occlusion
+136  88  55  sand.shadow
+161 110  67  sand.base
+185 130  80  sand.highlight
+ 57  52  71  stone.occlusion
+101  91 104  stone.shadow
+144 132 138  stone.base
+190 179 172  stone.highlight
+ 87  45  64  roof.occlusion
+157  65  65  roof.shadow
+214  90  70  roof.base
+233 118  77  roof.highlight
+255 167  97  roof.accent1
+193 111 104  light.occlusion
+238 152 133  light.shadow
+252 188 168  light.base
+255 243 213  light.highlight
+ 40  51  77  glass.occlusion
+ 48  85 113  glass.shadow
+ 68 129 154  glass.base
+115 180 190  glass.highlight
+181 223 213  glass.accent1

@@ -4,29 +4,30 @@
   "canvas": [53,17],
   "anchor_px": [24,7],
   "palette": {
-    "m": "@grass.base",
-    "l": "@grass.shadow",
-    "k": "@grass.occlusion"
+    "k": "@grass.occlusion",
+    "l": "@grass.shadow"
   },
   "layers": [
     {
-      "name": "地面投影", "z": 0, "origin": [0,1],
+      "name": "树荫", "z": 0, "origin": [3,0],
       "rows": [
-        ".............m............m...m....m.................",
-        "...........mmmmmmmmmmmmmmmlmmmmmmmmmmmmm.............",
-        "......m..mmmmmmmmmmmmmlllllllllmmmmmmmmmmmmmm........",
-        "...mmmmmmmmmmmmmmlllllllllllllllllmmmmlmmmlmmlmm.m...",
-        "mmmmmmmmmmmmmmmllllllllllllllllllllllllllllllllllmmmm",
-        "..mmmmmmmlmmmmlllllllllllklllllllllllllllllmmlmmmmmmm",
-        ".mmmmmlllllllllllllkkkkkkkkkkkkklllllllmlmmmmmmmmmmmm",
-        ".mmmmllllllllllllllllllllklllllllllllllllmmmmlmmmmmm.",
-        ".mmmmmllllllllllllllllllllllllllllllllllllllllllllmm.",
-        "..mmmmmmmlmllllllllllllllllllllllllllllllllllllllll..",
-        "...mmmmmmmmmmmmlllllllllllllllllllllllllllllllllll...",
-        "......mmmmmmmmmmmllllllllllllllllllllllllllmmlm......",
-        ".....mmmmmmmmmmmmmmmmmlllllllmmlmmmmmmlmmmmm.........",
-        ".........m...mmmmmmmmmmmmmmmmmmmmmmmmmmm.............",
-        "..........................m.........................."
+        "..................lllllllllll..................",
+        "...........lllllllllllllllllllllllll...........",
+        ".......lllllllllllllllllllllllllllllllll.......",
+        ".....llllllllllllllkkkkkkkllllllllllllllll.....",
+        "...lllllllllllllkkkkkkkkkkkkklllllllllllllll...",
+        "..llllllllllllkkkkkkkkkkkkkkkkkllllllllllllll..",
+        ".lllllllllllllkkkkkkkkkkkkkkkkklllllllllllllll.",
+        "lllllllllllllkkkkkkkkkkkkkkkkkkklllllllllllllll",
+        "llllllllllllllkkkkkkkkkkkkkkkkkllllllllllllllll",
+        "llllllllllllllkkkkkkkkkkkkkkkkkllllllllllllllll",
+        ".lllllllllllllllkkkkkkkkkkkkklllllllllllllllll.",
+        "..lllllllllllllllllkkkkkkklllllllllllllllllll..",
+        "...lllllllllllllllllllllllllllllllllllllllll...",
+        ".....lllllllllllllllllllllllllllllllllllll.....",
+        ".......lllllllllllllllllllllllllllllllll.......",
+        "...........lllllllllllllllllllllllll...........",
+        "..................lllllllllll.................."
       ]
     }
   ]

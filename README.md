@@ -156,7 +156,7 @@ You can also choose from [50 master palettes](pixel-art/palettes/README.md). Whe
 
 **Left, full palette swap.** The [day palette](pixel-art/examples/woodland/palettes/day.gpl) maps to the [night palette](pixel-art/examples/woodland/palettes/night.gpl) across all 55 slots. Roofs, water, and windows change together. Both palettes need the same number of slots in the same order.
 
-**Right, material swap.** `leaves=maple` recolors only the oaks, hazels, and shrubs. Pine needles, water, lilies, and roofs keep their colors. Keep the PixelSpec for edits like this. A flattened PNG has no material names.
+**Right, material swap.** `leaves=maple` recolors only the oaks, hazels, and shrubs. [Cherry blossoms](pixel-art/examples/woodland/objects/cherry.pixelspec.json), pine needles, water, lilies, and roofs keep their colors. Keep the PixelSpec for edits like this. A flattened PNG has no material names.
 
 ## Offline viewer and example files
 
@@ -192,11 +192,11 @@ The scene uses 32 PPU. Three 64 × 32 diamond tiles form the 6 × 6 floor. Toggl
 
 [![A wooden bridge crosses a stream on the path to a red-roofed cottage](pixel-art/examples/woodland/preview/scene-x4.png)](https://isakwong.github.io/code-pixel-art/#woodland)
 
-**18 sprites and 3 terrain sets** · [Prop sources](pixel-art/examples/woodland/objects/) · [Tile sources](pixel-art/examples/woodland/tiles/)
+**19 sprites and 3 terrain sets** · [Prop sources](pixel-art/examples/woodland/objects/) · [Tile sources](pixel-art/examples/woodland/tiles/)
 
 ![The cottage, trees, sign, fence, bridge, and grass, path, and riverbank tiles](pixel-art/examples/woodland/preview/sprites-x3.png)
 
-The viewer lets you inspect all 21 assets above. The [original scene](pixel-art/examples/woodland/preview/scene.png) includes two extra shadow sprites. It uses 16 × 16 tiles on a 20 × 12 grid.
+The viewer lets you inspect all 22 assets above. The [original scene](pixel-art/examples/woodland/preview/scene.png) includes two extra shadow sprites. It uses 16 × 16 tiles on a 20 × 12 grid.
 
 In the [map](pixel-art/examples/woodland/map.json), `ground` uses `.` for grass, `+` for paths, and `~` for water. The [scene script](pixel-art/examples/woodland/scene.py) chooses transition tiles from the four corners. The `objects` list uses pixel anchors measured from the top left. The script sorts them by anchor height. See the [cottage](pixel-art/examples/woodland/objects/cottage.pixelspec.json), [bridge](pixel-art/examples/woodland/objects/bridge.pixelspec.json), and [oak](pixel-art/examples/woodland/objects/oak.pixelspec.json).
 

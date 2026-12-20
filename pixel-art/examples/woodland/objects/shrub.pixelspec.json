@@ -4,46 +4,52 @@
   "canvas": [30,18],
   "anchor_px": [15,17],
   "palette": {
-    "h": "@leaves.accent1",
-    "i": "@leaves.accent2",
-    "g": "@leaves.highlight",
-    "f": "@leaves.base",
     "e": "@leaves.shadow",
-    "d": "@leaves.occlusion"
+    "f": "@leaves.base",
+    "g": "@leaves.highlight",
+    "h": "@leaves.accent1",
+    "a": "@timber.occlusion"
   },
   "layers": [
     {
-      "name": "灌木轮廓", "z": -1, "origin": [1,1],
+      "name": "灌木轮廓", "z": 0, "origin": [1,1],
       "rows": [
-        ".....dddddddddd...........",
-        "....d..........dddd.......",
-        ".....d.............dd.....",
-        "..ddd................d....",
-        ".d....................dd..",
-        "d.......................dd",
-        "d.........................",
-        "d.........................",
-        "d.........................",
-        "d........................."
+        ".............aaaaaa.........",
+        "............a......aa.......",
+        "..........aa.........aa.....",
+        "....aaaaaa.............a....",
+        "...a....................a...",
+        "..a.....................a...",
+        "..a.....................aa..",
+        ".a........................a.",
+        ".a.........................a",
+        "a..........................a",
+        "a..........................a",
+        "a..........................a",
+        "a..........................a",
+        ".a........................a.",
+        "..aa...aa.......aaa.....aa..",
+        "....aaa..aa...aa...aaaaa...."
       ]
     },
     {
-      "name": "灌木", "z": 0, "origin": [2,2],
+      "name": "叶丛", "z": 1, "origin": [2,2],
       "rows": [
-        "....hhiiiiiiii............",
-        ".....iiiiiiiiiiihh........",
-        "....hiihiiiiiiiiihgf......",
-        ".iiiiiiiiiiiiiiihggff.....",
-        "iiihhhhhhhhhhhhgfffeedg...",
-        "iihhhhhhhhgghhhfffeeddgffd",
-        "iiiidhhhhhhhhhgffeedddgffd",
-        "hhhgdggggggggggfeeeedgfeed",
-        "hhhhhhdfffeeeffdddddgffeed",
-        "dhhhhgdddddeeedddddggffeed",
-        "egggggggddddddddddggfeddee",
-        "..dfffeeddddeddeeefeeeee..",
-        "..eeffeeeeeeeeeddeeeffe...",
-        "....feeee......eeefe......"
+        "............effeee........",
+        "...........effffffee......",
+        ".........eeegggghggfee....",
+        "...eeeeeeeegggghhhggffe...",
+        "..eeeffhgffggggghggggfe...",
+        "..eefghhhggggggggggggge...",
+        ".eegggghggggggggghgggffee.",
+        ".effggggggghgggfgggggffffe",
+        "efffggggggfggfffffggfffffe",
+        "efffffggffffffffffffffffee",
+        "eeffffefffffffffffffeeffee",
+        "eeffeeeeffffffeefffeeeeeee",
+        ".eeeeeeeeeffeeeeeeeeeeeee.",
+        "...eee..eeeeeee...eeeee...",
+        "..........eee............."
       ]
     }
   ]

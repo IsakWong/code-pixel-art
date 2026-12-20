@@ -4,21 +4,20 @@
   "canvas": [24,8],
   "anchor_px": [10,3],
   "palette": {
-    "m": "@grass.base",
-    "l": "@grass.shadow",
-    "k": "@grass.occlusion"
+    "k": "@grass.occlusion",
+    "l": "@grass.shadow"
   },
   "layers": [
     {
-      "name": "地面投影", "z": 0, "origin": [1,1],
+      "name": "接触暗部", "z": 0, "origin": [2,1],
       "rows": [
-        "...........m...........",
-        "...mmmllllkllllmmmmm...",
-        ".mmmmllkkkkkkkllmmmmmm.",
-        "mmmmllllllkllllllmmmmmm",
-        ".mmmmlllllllllllmmmmmm.",
-        "...mmmlllllllllmmmmm...",
-        "...........m..........."
+        ".....kkkkkkklll......",
+        "..lkkkkkkkkkkklllll..",
+        ".lkkkkkkkkkkkkklllll.",
+        "lllkkkkkkkkkkklllllll",
+        ".llllkkkkkkkllllllll.",
+        "..lllllllllllllllll..",
+        "......lllllllll......"
       ]
     }
   ]

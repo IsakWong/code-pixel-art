@@ -1,8 +1,8 @@
 {
-  "occlusion": "#143F3C",
-  "shadow": "#186041",
-  "base": "#238045",
-  "highlight": "#49A443",
-  "accent1": "#83C444",
-  "accent2": "#BADF5D"
+  "occlusion": "#2E3D43",
+  "shadow": "#426653",
+  "base": "#4E915F",
+  "highlight": "#70BB5B",
+  "accent1": "#BBD364",
+  "accent2": "#E2EE93"
 }

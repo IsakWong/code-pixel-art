@@ -56,7 +56,7 @@ def compose(sprites, layout, *, ground_only=False):
     items = [(name, x, y) for name, locations in layout["objects"].items() for x, y in locations]
     ground = result.copy()
     for name, x, y in items:
-        if name in ("oak", "pine", "hazel"):
+        if name in ("oak", "pine", "hazel", "cherry"):
             place("shade", x, y)
         elif name in ("stump", "boulder", "shrub", "sign"):
             place("contact", x, y)

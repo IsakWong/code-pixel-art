@@ -2,13 +2,13 @@
 
 const $ = id => document.getElementById(id);
 const forestNames = {
-  scene: "林溪小屋", cottage: "红瓦小屋", oak: "橡树", pine: "松树", hazel: "榛树",
+  scene: "林溪小屋", cottage: "红瓦小屋", oak: "橡树", pine: "松树", hazel: "榛树", cherry: "樱花树",
   bridge: "木桥", fence: "栅栏", sign: "路牌", stump: "树桩", boulder: "苔石",
   shrub: "灌木", mushrooms: "蘑菇", flowers: "小花", poppies: "虞美人", rush: "香蒲",
   lily: "睡莲", grass: "草簇", pebbles: "碎石", wave: "波光", meadow: "草地", trail: "小路", stream: "河岸"
 };
 const groups = { classic: "经典", world: "场景与物件", limited: "限色练习", paleto: "Paleto 主题", hardware: "复古硬件" };
-const flat = new Set(["meadow", "trail", "stream", "lily", "wave"]);
+const flat = new Set(["meadow", "trail", "stream", "pebbles", "lily", "wave"]);
 const forest = {
   ...WOODLAND, names: forestNames, originals: {}, base: "day", first: "cottage",
   presets: { day: "林溪 · 白昼", night: "林溪 · 月夜", maple: "林溪 · 枫叶" }

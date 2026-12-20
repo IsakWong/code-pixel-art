@@ -4,23 +4,18 @@
   "canvas": [15,9],
   "anchor_px": [7,8],
   "palette": {
-    "o": "@grass.accent1",
-    "p": "@grass.accent2",
-    "m": "@grass.base",
-    "l": "@grass.shadow"
+    "l": "@grass.shadow",
+    "n": "@grass.highlight"
   },
   "layers": [
     {
-      "name": "草簇", "z": 0, "origin": [1,0],
+      "name": "三叶草", "z": 0, "origin": [2,2],
       "rows": [
-        "....o....o.",
-        ".o..p...o..",
-        ".po.m..op..",
-        "o.m.m..m..o",
-        "..m.l.m..o.",
-        "...mlmm.m..",
-        ".mmmlmmmo..",
-        "....mm....."
+        ".n....n..",
+        "..n.ln..n",
+        "l.l.l..n.",
+        ".lll.ln..",
+        "...ll...."
       ]
     }
   ]
