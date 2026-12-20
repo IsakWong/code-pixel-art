@@ -1,150 +1,249 @@
 # code-pixel-art
 
-[English](README.md) · **简体中文**
+[English](README.md) · **简体中文**　｜　[在线演示](https://isakwong.github.io/code-pixel-art/) · [安装 Skill](#安装-skill) · [画第一个宝箱](#画第一个宝箱) · [PPU 与色盘](#ppu-与色盘)
 
-`$pixel-art` 把 PixelSpec 描述的场景、精灵和逐帧动画导出为分层 Aseprite 源稿和透明 PNG。每个精灵都能单独换色，保留图层和锚点。
+**pixel-art** 是一款适用于 Codex 和 Claude Code 的像素美术 Skill。描述你想要的精灵、瓦片、场景或动画，它会按项目的像素密度和色盘绘制，导出分层 Aseprite 源稿和透明 PNG。
 
-**[预览夜猫街](https://isakwong.github.io/code-pixel-art/#neonroof)** · **[预览蓝藻钟乳洞](https://isakwong.github.io/code-pixel-art/#grotto)** · [下载 ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) · [50 套色盘](pixel-art/palettes/README.zh-CN.md) · [中文技能说明](pixel-art/SKILL.zh-CN.md)
+## 效果演示
 
-点击下方两张场景图进入交互预览。**按住空格看底稿，松开恢复光影。**
+点击场景图进入交互预览。按住空格查看原始像素，松开恢复光影。下方的精灵都可以单独导出和换色。
 
-## [夜猫街](https://isakwong.github.io/code-pixel-art/#neonroof)
+<table>
+<tr>
+<th width="50%">
 
-[![夜猫街，月下电车穿过唱片店与面馆之间的楼隙，霓虹倒映在河面上](pixel-art/examples/neonroof/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
+**[夜猫街](https://isakwong.github.io/code-pixel-art/#neonroof)** · [512 × 288 底稿](pixel-art/examples/neonroof/preview/moon/scene.png) · [三套配色](pixel-art/examples/neonroof/preview/compare.png)
 
-**12 个精灵** · 6 列 2 行，每格 48 × 48 像素 · [透明图集](pixel-art/examples/neonroof/preview/moon/objects.png) · [切片与锚点](pixel-art/examples/neonroof/preview/atlas.json) · [精灵源文件](pixel-art/examples/neonroof/objects/)
+</th>
+<th width="50%">
 
-![夜猫街和天台黑猫的精灵拆分图。上排是持伞人、黑猫、小猫、贩卖机、花槽和菜单板，下排是空调外机、灯笼、盆栽、道口信号、分类桶和汽水筐](pixel-art/examples/neonroof/preview/objects-x3.png)
+**[蓝藻钟乳洞](https://isakwong.github.io/code-pixel-art/#grotto)** · [384 × 216 底稿](pixel-art/examples/grotto/preview/scene.png) · [放大看 16 色](pixel-art/examples/grotto/preview/scene-x3.png)
 
-第一排的[天台黑猫](pixel-art/examples/neonroof/preview/moon/roof.png)和面馆门口的[小猫](pixel-art/examples/neonroof/objects/kitten.pixelspec.json)共用格内锚点 `(24, 46)`，替换精灵时可以沿用同一组摆放坐标。
+</th>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[512 × 288 底稿](pixel-art/examples/neonroof/preview/moon/scene.png) · 16 PPU · [三套配色对比](pixel-art/examples/neonroof/preview/compare.png) · [GPL 色盘](pixel-art/examples/neonroof/palettes/) · [提示词与布局](pixel-art/examples/neonroof/map.json)
+[![月下电车穿过街巷，唱片店和面馆的霓虹倒映在河面](pixel-art/examples/neonroof/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
 
-## [蓝藻钟乳洞](https://isakwong.github.io/code-pixel-art/#grotto)
+![夜猫街拆分出的持伞人、两只猫、贩卖机、灯笼等 12 个精灵](pixel-art/examples/neonroof/preview/objects-x3.png)
 
-[![蓝藻钟乳洞，发光伞藻和黄铜矿灯照亮瀑布两侧的栈台，水面映出绞盘](pixel-art/examples/grotto/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#grotto)
+[12 个精灵](pixel-art/examples/neonroof/objects/) · [透明图集](pixel-art/examples/neonroof/preview/moon/objects.png) · [切片与锚点](pixel-art/examples/neonroof/preview/atlas.json)
 
-**17 个物件和 3 块瓦片** · [物件源文件](pixel-art/examples/grotto/objects/) · [8 × 8 岩沿瓦片](pixel-art/examples/grotto/tiles/) · [五列拆分图](pixel-art/examples/grotto/preview/objects-x3.png)
+两只猫在 48 × 48 的格子里共用锚点 `(24, 46)`，互换时脚下的位置不变。
 
-![洞穴精灵拆分图。三种伞藻、钟乳石、垂藤、绞盘、矿灯、吊链、浮标、岩石、木栈台、水草和三块岩沿瓦片](pixel-art/examples/grotto/preview/sprites-x3.png)
+</td>
+<td width="50%" valign="top">
 
-右岸的[月轮绞盘](pixel-art/examples/grotto/objects/spindle.pixelspec.json)只画了一次。预览页用[水面遮罩](pixel-art/examples/grotto/preview/water.png)生成倒影，浮标和石柱按[摆放顺序](pixel-art/examples/grotto/map.json)遮住水面。切到「精灵」并选择「浅潭」，就能单看一件物体的倒影。
+[![发光伞藻和黄铜矿灯照亮瀑布两侧的栈台，水面映出绞盘](pixel-art/examples/grotto/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#grotto)
 
-[384 × 216 底稿](pixel-art/examples/grotto/preview/scene.png) · 16 PPU · [放大查看 16 色底稿](pixel-art/examples/grotto/preview/scene-x3.png) · [Underwater Ruins 色盘](https://lospec.com/palette-list/underwater-ruins)（Paleto，CC0）
+![洞中可独立摆放的伞藻、矿灯、绞盘、浮标、栈台和岩沿瓦片](pixel-art/examples/grotto/preview/sprites-x3.png)
 
-## 更多场景
+[17 个物件](pixel-art/examples/grotto/objects/) · [3 块岩沿瓦片](pixel-art/examples/grotto/tiles/) · [水面遮罩](pixel-art/examples/grotto/preview/water.png)
 
-[屋顶种子铺](https://isakwong.github.io/code-pixel-art/#seedshop) · [林溪小屋](https://isakwong.github.io/code-pixel-art/#woodland)
+</td>
+</tr>
+</table>
+
+还可以体验[屋顶种子铺](https://isakwong.github.io/code-pixel-art/#seedshop)的等距窗光和[林溪小屋](https://isakwong.github.io/code-pixel-art/#woodland)的日夜换色。[离线预览与示例源码](#离线预览与示例源码)
+
+## 安装 Skill
+
+在 **游戏项目根目录**打开终端，按使用的工具选一组命令。准备好 Python 3.10+、Git 和 Node.js 22.20+。Node.js 只用于运行 [Skills CLI](https://github.com/vercel-labs/skills)，绘图由本地 Python 完成，无需安装 Aseprite 或游戏引擎。
+
+### Codex
+
+```sh
+npx skills@latest add IsakWong/code-pixel-art --skill pixel-art -a codex -y
+python -m pip install -r .agents/skills/pixel-art/requirements.txt
+```
+
+### Claude Code
+
+```sh
+npx skills@latest add IsakWong/code-pixel-art --skill pixel-art -a claude-code -y
+python -m pip install -r .claude/skills/pixel-art/requirements.txt
+```
+
+运行 `npx skills@latest list`，确认列表中有 `pixel-art`。在项目里新开一次对话即可使用。以后可用 `npx skills@latest update pixel-art -p` 更新当前项目的 Skill。
 
 <details>
-<summary>屋顶种子铺 · 2∶1 等距场景，29 件素材</summary>
+<summary>不使用 Node.js 时，通过 Codex 对话安装或手动复制</summary>
 
-**[在 Three.js 中打开种子铺](https://isakwong.github.io/code-pixel-art/#seedshop)** · [原色底稿](pixel-art/examples/seedshop/preview/scene.png)
+**Codex 用户级安装**　在 Codex 对话框发送下面这条指令。
 
-![温室窗光穿过垂藤，落在育苗架和玻璃罩旁的杉木桌面](pixel-art/examples/seedshop/preview/effect-x3.png)
+```text
+$skill-installer install https://github.com/IsakWong/code-pixel-art/tree/main/pixel-art
+```
 
-**29 件素材** · [透明图集](pixel-art/examples/seedshop/preview/objects.png) · [切片与锚点](pixel-art/examples/seedshop/preview/atlas.json)
+**手动安装**　[下载 ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) 并解压。将完整的 [pixel-art](pixel-art/) 文件夹复制到项目的 `.agents/skills/`（Codex）或 `.claude/skills/`（Claude Code），保留 `vendor/` 及许可文件。
 
-![种子铺的拆分素材，包括木桌、育苗架、抽屉柜、种子袋、玻璃罩、盆栽、地板、雨篷和招牌](pixel-art/examples/seedshop/preview/objects-x3.png)
+两种方式都需要在安装后的 `pixel-art/` 目录运行 `python -m pip install -r requirements.txt`。绘制时使用同一个 Python 环境。Codex 用户级安装的默认位置为 `~/.codex/skills/pixel-art/`。
 
-场景为 448×352 像素，32 PPU。6×6 格木地板由三种 64×32 菱形瓦片铺成。底稿使用 PineappleOnPizza 的 [Pear36](https://lospec.com/palette-list/pear36) 色盘。打开网格看地板的斜轴，再切到「图集」核对 29 件素材各自的边界。
+</details>
 
-在「方向投影」中调整光源方位和投影长度，观察左窗的光斑如何从木地板移到桌面和柜顶。单独关闭「温室窗光」「方向投影」或「接触 AO」就能检查各自的影响。按住空格可查看当前配色的无光影底稿。没有 WebGL 2 时，Canvas 2D 保留窗格投光、投影和接触 AO，省略光束散射。
+## 画第一个宝箱
+
+下面三段话依次发给 **Codex**。使用 **Claude Code** 时，把每段开头的 `$pixel-art` 换成 `/pixel-art`。中英文共用同一个 Skill。
+
+### 1. 初始化项目
+
+```text
+$pixel-art 在空的 Art 目录初始化一个俯视角项目。
+设为 16 PPU，每格 16×16 像素。使用示例母盘，创建 tower 和 harbor 两个主题。
+检查配置，告诉我有哪些材质可用。
+```
+
+在 16 PPU 下，16 × 16 像素的瓦片正好占 1 × 1 个世界单位。初始化会生成 `Art/project.json`、一套 16 色母盘，以及木材、黄铜、玉石和板岩四套材质色盘。两个主题起初共用这些颜色。
+
+**已有项目**可以跳过初始化，直接让 Skill 检查现有的 `Art/project.json`，沿用项目的 PPU、主题和色盘。
+
+### 2. 画出带动画的宝箱
+
+```text
+$pixel-art 把技能自带的 examples/chest.pixelspec.json 复制到 Art/drafts/。
+使用 tower 主题，只画 brass 变体。保留锁扣闪光的 Idle 循环。
+将分层源稿、透明 PNG 和预览图输出到 Art/out/chest/。
+```
+
+[宝箱的 PixelSpec](pixel-art/examples/chest.pixelspec.json) 用 JSON 记录像素、图层、材质引用和帧时长。打开 `Art/out/chest/preview-x4.png` 就能看到并排的三帧。打开 `Art/out/chest/tower/01/`，其中的 `source.aseprite` 保留箱体、包角和锁扣三个图层，`001.png` 到 `003.png` 是原寸透明帧。
+
+### 3. 只换木材颜色
+
+```text
+$pixel-art 把技能自带的 examples/wood.json 复制到 Art/themes/harbor/materials/wood.json。
+用刚才的宝箱和 brass 变体，依次渲染 tower、harbor，输出到 Art/out/compare/。
+对比两版，检查黄铜包角、锚点和帧时长是否保持一致。
+```
+
+![宝箱换色实测，上排是暖棕木，下排是冷蓝木，中间一帧的锁扣闪光](docs/chest-themes.png)
+
+`Art/out/compare/preview-x4.png` 的上排是 `tower` 的暖棕木，下排是 `harbor` 的冷蓝木。两排锁扣都在第二帧闪光。每次重画请用新的输出目录，方便保留上次的结果。
+
+想画自己的素材，可以直接描述尺寸、材质和动作。
+
+```text
+$pixel-art 给 tower 画一盏 16×24 像素的手提灯，沿用宝箱的黄铜色。
+把提手、灯框和火芯分层，只让火芯闪动。给我原寸预览和分层源稿。
+```
+
+## PPU 与色盘
+
+### 一格到底有多大
+
+**PPU（Pixels Per Unit）** 表示一个游戏世界单位对应的原图像素数。世界尺寸等于原图像素数除以 PPU。
+
+| 项目设置 | 一块 16 × 16 像素的地砖 | 一盏 16 × 24 像素的灯 |
+| --- | --- | --- |
+| 16 PPU | 1 × 1 个世界单位 | 1 × 1.5 个世界单位 |
+| 32 PPU | 0.5 × 0.5 个世界单位 | 0.5 × 0.75 个世界单位 |
+
+**瓦片尺寸**定义一格用多少像素，物件可以高出一格。灯的底部用**锚点**对齐地面。预览放大 4 倍只方便看细节，导入引擎时仍要核对原图的 PPU 和缩放。
+
+### 木头为什么能单独换色
+
+| 概念 | 宝箱示例中的作用 |
+| --- | --- |
+| **母盘** | `Art/palettes/world-master.gpl` 是项目的基础色表。`.gpl` 是 GIMP Palette 文件。 |
+| **材质色盘** | `Art/materials/wood.json` 把木材颜色分为遮蔽、阴影、本色、受光四级，依次对应 `occlusion`、`shadow`、`base`、`highlight`。PixelSpec 用 `@wood.base` 引用木材本色。 |
+| **主题** | `tower` 继承公共木材，`harbor` 用自己的 [wood.json](pixel-art/examples/wood.json) 覆盖它。同一个 `@wood.base` 在两个主题中分别取到 `#905030` 和 `#405888`。 |
+| **变体** | `brass` 和 `jade` 只决定这个宝箱的包角配色。切换变体不会改变项目中其他物件的材质。 |
+
+也可以从 [50 套母盘](pixel-art/palettes/README.zh-CN.md)中挑一套。初始化时指定自己的 GPL，工具只导入颜色。要画示例宝箱，记得让 Skill 从新母盘里为 `wood`、`brass` 和 `jade` 各配一套材质色盘。
+
+[![林溪小屋对比，左边整盘切换到夜景，右边只把阔叶树和灌木换成秋色](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
+
+**左图整盘换色**，把[日间盘](pixel-art/examples/woodland/palettes/day.gpl)的 55 个色位逐一映射到[夜景盘](pixel-art/examples/woodland/palettes/night.gpl)，屋顶、水面和窗户一起变化。两套盘要等长，色位的用途也要对应。
+
+**右图按材质换色**，用 `leaves=maple` 只替换橡树、榛树和灌木的叶色。松针、河水、睡莲和屋顶保留原色。要做这种修改，请保留 PixelSpec，展平的 PNG 已经没有材质名称。
+
+## 离线预览与示例源码
+
+[打开在线预览](https://isakwong.github.io/code-pixel-art/)或[下载 ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip)，解压后双击 [pixel-art/viewer/index.html](pixel-art/viewer/index.html)。预览页自带 Three.js 和场景数据，无需本地服务器。
+
+- **检查精灵**　拖入边长不超过 2048 像素的 PNG，切换地面、透明或灰底，分别调节方向投影与接触阴影（AO）。文件留在浏览器本地。
+- **导出预览**　PNG 保留当前背景和光影，隐藏网格与界面。严格限色时使用无光影底稿。单件透明帧从 Skill 的绘制目录获取。
+
+<details>
+<summary>夜猫街与蓝藻钟乳洞 · 查看布局、遮挡和光影</summary>
+
+[夜猫街](https://isakwong.github.io/code-pixel-art/#neonroof)和[天台黑猫](pixel-art/examples/neonroof/preview/moon/roof.png)共用[提示词与布局文件](pixel-art/examples/neonroof/map.json)。在「色盘」里切换蓝月深夜、紫红霓虹和杏色清晨。[三套 GPL](pixel-art/examples/neonroof/palettes/) 共用 65 个色位。关闭「城市光影」可导出原色图。
+
+[蓝藻钟乳洞](https://isakwong.github.io/code-pixel-art/#grotto)的[绞盘](pixel-art/examples/grotto/objects/spindle.pixelspec.json)只画了一次。预览页用水面遮罩生成倒影，按[摆放顺序](pixel-art/examples/grotto/map.json)让浮标和石柱挡住水面。切到「精灵」并选择「浅潭」可单独观察倒影。[查看五列精灵图](pixel-art/examples/grotto/preview/objects-x3.png)
 
 </details>
 
 <details>
-<summary>林溪小屋 · 俯视瓦片、日夜换色与局部换色</summary>
+<summary>屋顶种子铺 · 2∶1 等距场景与 29 件素材</summary>
 
-![林溪小屋，木桥横跨溪流，砂土小路通往林间红瓦屋](pixel-art/examples/woodland/preview/scene-x4.png)
+[![温室窗光穿过垂藤，落在育苗架和玻璃罩旁的杉木桌面](pixel-art/examples/seedshop/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#seedshop)
+
+![种子铺拆出的木桌、育苗架、抽屉柜、种子袋、玻璃罩、地板和招牌](pixel-art/examples/seedshop/preview/objects-x3.png)
+
+[448 × 352 底稿](pixel-art/examples/seedshop/preview/scene.png) · [透明图集](pixel-art/examples/seedshop/preview/objects.png) · [切片与锚点](pixel-art/examples/seedshop/preview/atlas.json) · [布局](pixel-art/examples/seedshop/map.json)
+
+场景使用 32 PPU，三种 64 × 32 的菱形瓦片铺成 6 × 6 格地板。打开网格看斜轴，再调节光源方位和投影长度，观察窗光如何从地板移到桌面和柜顶。
+
+</details>
+
+<details>
+<summary>林溪小屋 · 俯视地图、瓦片与物件摆放</summary>
+
+[![木桥横跨溪流，砂土小路通往林间红瓦屋](pixel-art/examples/woodland/preview/scene-x4.png)](https://isakwong.github.io/code-pixel-art/#woodland)
 
 **18 个精灵和 3 组地形瓦片** · [物件源文件](pixel-art/examples/woodland/objects/) · [瓦片源文件](pixel-art/examples/woodland/tiles/)
 
-![林溪小屋的拆分素材。上排是小屋、树木、路牌、栅栏和木桥，下排是草木、碎石、波光和草地、小路、河岸瓦片](pixel-art/examples/woodland/preview/sprites-x3.png)
+![小屋、树木、路牌、栅栏、木桥和草地、小路、河岸瓦片](pixel-art/examples/woodland/preview/sprites-x3.png)
 
-[林溪小屋](https://isakwong.github.io/code-pixel-art/#woodland)用 16×16 瓦片铺成 20×12 格的地图。上图列出预览页可单独查看的 21 件素材，另有两份阴影用于合成[原寸场景](pixel-art/examples/woodland/preview/scene.png)。物件坐标见[摆放表](pixel-art/examples/woodland/map.json)。
+预览页可以单独查看上面的 21 件素材。[原寸场景](pixel-art/examples/woodland/preview/scene.png)另用两份阴影。地图以 16 × 16 像素为一格，共 20 × 12 格。
 
-![左侧整盘切换为夜景，右侧只把阔叶树和灌木换成秋色](pixel-art/examples/woodland/preview/swaps.png)
+在[布局](pixel-art/examples/woodland/map.json)的 `ground` 中，`.` 是草地、`+` 是小路、`~` 是水面。[拼装脚本](pixel-art/examples/woodland/scene.py)根据四角选择过渡瓦片。`objects` 使用从左上角起算的像素锚点，按锚点高度排序。可对照[小屋](pixel-art/examples/woodland/objects/cottage.pixelspec.json)、[木桥](pixel-art/examples/woodland/objects/bridge.pixelspec.json)和[橡树](pixel-art/examples/woodland/objects/oak.pixelspec.json)。
 
-左图用 [夜景 GPL](pixel-art/examples/woodland/palettes/night.gpl) 按色位替换整套 55 色，窗户亮起暖光。右图只替换 `leaves=maple`，松针、河水、睡莲和屋顶保持原色。下载原寸 [夜景](pixel-art/examples/woodland/preview/night.png) 或 [枫叶版](pixel-art/examples/woodland/preview/maple.png)。
-
-[色盘目录](pixel-art/palettes/README.zh-CN.md) 收录了 Lospec 和 Aseprite 的 50 套原盘。林溪示例额外为 ENDESGA 32、AAP-64、Apollo、Lospec500、Resurrect 64 和 Sweetie 16 整理了 55 个对应色位。林溪下拉列表中的「映射」可以用同名的[场景 GPL](pixel-art/examples/woodland/palettes/) 复现。「近似换色」按 RGB 距离选色，适合快速挑选风格。外部 PNG 只有成品颜色，无法识别材质。
+[场景色盘](pixel-art/examples/woodland/palettes/)提供与母盘色位对齐的映射。「近似换色」按 RGB 距离匹配，适合试色。可下载原寸的[夜景](pixel-art/examples/woodland/preview/night.png)和[枫叶版](pixel-art/examples/woodland/preview/maple.png)。
 
 </details>
 
-## 使用预览页
+<details>
+<summary>命令行复现场景、导出单件素材与运行测试</summary>
 
-[在线打开 Three.js 预览页](https://isakwong.github.io/code-pixel-art/)，或[下载 ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) 解压后双击 [pixel-art/viewer/index.html](pixel-art/viewer/index.html)。离线版自带 Three.js 和范例数据，无需安装 Node 或启动服务器。
-
-- **夜猫街**　在「色盘」切换蓝月深夜、紫红霓虹和杏色清晨。三个版本共用 65 个材质色位。在「城市光影」调节霓虹与窗灯，开关招牌呼吸和水面微动。
-- **蓝藻钟乳洞**　暂停「水波动画」，分别开关「局部发光」和「水面倒影」。光影会产生混合色，严格限色时请使用上方的 16 色底稿。
-- **看原图**　按住空格或「按住对比」可暂时隐藏光影。刚调过参数时，先点一下画布再按空格。导出夜猫街的原色 PNG 时先关闭「城市光影」。未启用 WebGL 2 时，街景显示底稿。
-- **试精灵**　拖入边长不超过 2048 px 的 PNG。文件在浏览器本地处理。可以切换地面、透明或灰底，分别调整方向投影和接触 AO。
-- **导出**　PNG 保留画布原生分辨率、当前背景和光影，隐藏网格与界面。单件画布预留了投影空间。接入游戏后还需检查实际的灯光与排序。
-
-[查看预览界面](pixel-art/viewer/preview.png) · [浏览色盘与来源](pixel-art/palettes/README.zh-CN.md)
-
-## 从源码生成场景
-
-在仓库根目录使用 Python 3.10+，安装 Pillow 和 NumPy 后，任选一条场景命令运行。每次使用新的输出目录。无需安装游戏引擎或 Aseprite。
+从下载或克隆的仓库根目录运行。安装依赖后任选一条场景命令，每次使用新的输出目录。
 
 ```sh
 python -m pip install -r pixel-art/requirements.txt
 python pixel-art/examples/neonroof/scene.py --out demo/neonroof
 python pixel-art/examples/grotto/scene.py --out demo/grotto
-python pixel-art/examples/woodland/scene.py --out demo/woodland
 python pixel-art/examples/seedshop/scene.py --out demo/seedshop
+python pixel-art/examples/woodland/scene.py --out demo/woodland
 ```
 
-- **夜猫街**　底图、图集和配色对照在 `demo/neonroof/preview/`。整景源稿在 `demo/neonroof/sources/<色盘名>/` 下的 `scene.aseprite` 和 `roof.aseprite`。要取蓝月深夜的黑猫，打开 `demo/neonroof/sources/moon/cat/city/01/`。
-- **蓝藻钟乳洞**　底图和水面遮罩是 `demo/grotto/scene.png` 和 `demo/grotto/water.png`。要取月轮绞盘，打开 `demo/grotto/sources/spindle/cavern/01/`。
+单件目录中都有透明图 `001.png` 和分层源稿 `source.aseprite`。下列路径相对于各自的输出目录。
 
-每个精灵目录都包含独立的透明图 `001.png` 和分层源稿 `source.aseprite`。将路径里的 `cat` 或 `spindle` 换成其他素材名，就能找到对应的精灵。
+| 场景 | 整景或对照图 | 单件目录 |
+| --- | --- | --- |
+| 夜猫街 | `sources/moon/scene.aseprite`、`sources/moon/roof.aseprite` | 黑猫 `sources/moon/cat/city/01/` |
+| 蓝藻钟乳洞 | `scene.png`、`water.png` | 绞盘 `sources/spindle/cavern/01/` |
+| 屋顶种子铺 | `sources/scene.aseprite` | 育苗架 `sources/rack/solarium/01/` |
+| 林溪小屋 | `day/scene-x4.png`、`swaps.png` | 小屋 `day/cottage/forest/01/` |
 
-<details>
-<summary>其他场景的输出目录、地图编辑和换色命令</summary>
-
-屋顶种子铺的可编辑整景在 `demo/seedshop/sources/scene.aseprite`，单件精灵在 `demo/seedshop/sources/` 下各自的 `<素材名>/solarium/01/` 目录。编辑[摆放表](pixel-art/examples/seedshop/map.json)后重新生成，可同时更新图集、窗格遮罩与各表面的受光高度。
-
-打开 `demo/woodland/day/scene-x4.png` 和 `demo/woodland/swaps.png`。三套成图在 `day`、`night`、`maple` 下。每个物件目录中都有独立 PNG、可编辑的分层源稿和报告，例如 `day/cottage/forest/01/source.aseprite`。
-
-- 改布局时编辑 [map.json](pixel-art/examples/woodland/map.json)。`ground` 每个字符是一个格点，`.` 为草地，`+` 为小路，`~` 为水面。[拼装脚本](pixel-art/examples/woodland/scene.py)从左上角顺时针以 1、2、4、8 编码四角，选择对应的 16×16 过渡瓦片。
-- 摆放物件时在 `objects` 填写锚点的原图像素坐标，左上为原点，向右、向下为正。脚本按锚点高度从后向前绘制。造型、图层和锚点见 [小屋](pixel-art/examples/woodland/objects/cottage.pixelspec.json)、[木桥](pixel-art/examples/woodland/objects/bridge.pixelspec.json)和[橡树](pixel-art/examples/woodland/objects/oak.pixelspec.json)。
-- 想看单件换色时，从下面两条命令选一条。全局换色也能和局部换色组合。配置规则见[主题与材质](pixel-art/references/project.zh-CN.md)。
+下面两条命令分别演示按材质换色和整盘换色。
 
 ```sh
 python pixel-art/scripts/pixel_art.py draw pixel-art/examples/woodland/objects/oak.pixelspec.json --project pixel-art/examples/woodland --material leaves=maple --out demo/oak
 python pixel-art/scripts/pixel_art.py draw pixel-art/examples/woodland/objects/cottage.pixelspec.json --project pixel-art/examples/woodland --palette pixel-art/examples/woodland/palettes/night.gpl --out demo/cottage
 ```
 
+修改示例后运行 `python pixel-art/viewer/pack.py` 更新离线预览数据。运行 `python -m unittest discover -s pixel-art/tests` 检查工具。
+
 </details>
 
-修改随附的 PixelSpec、布局或 GPL 后，从仓库根目录运行 `python pixel-art/viewer/pack.py` 更新本地预览数据。在线预览由 `gh-pages` 分支发布。
+## 参考文档
 
-## 在自己的项目中使用
+[中文 Skill 说明](pixel-art/SKILL.zh-CN.md) · [项目与材质](pixel-art/references/project.zh-CN.md) · [绘制与评审](pixel-art/references/art.zh-CN.md) · [PixelSpec 与命令](pixel-art/references/workflow.zh-CN.md) · [预览界面](pixel-art/viewer/preview.png)
 
-将整个 [pixel-art](pixel-art/) 目录复制到 Agent 的技能目录，例如项目内的 `.codex/skills/pixel-art` 或 `.claude/skills/pixel-art`。保留其中的 `vendor/` 和许可文件。
+默认入口 [SKILL.md](pixel-art/SKILL.md) 会把中文请求引导至中文说明。如需让 Codex 的技能选择器显示中文，在安装副本中用 [openai.zh-CN.yaml](pixel-art/agents/openai.zh-CN.yaml) 的内容替换 [openai.yaml](pixel-art/agents/openai.yaml)。
 
-中英文共用 `$pixel-art` 入口。默认入口是 [SKILL.md](pixel-art/SKILL.md)，处理中文请求时按[中文技能说明](pixel-art/SKILL.zh-CN.md)执行。如果希望技能选择器也显示中文，可在安装副本中用 [openai.zh-CN.yaml](pixel-art/agents/openai.zh-CN.yaml) 的内容替换 [openai.yaml](pixel-art/agents/openai.yaml)。
+## 来源与许可
 
-下例在新目录初始化一套项目配置和两个主题。
-
-```sh
-python pixel-art/scripts/pixel_art.py init --project demo/Art --ppu 16 --tile-size 16 16 --theme tower --theme harbor
-python pixel-art/scripts/pixel_art.py check --project demo/Art
-```
-
-两个主题默认共用材质。将 [wood.json](pixel-art/examples/wood.json) 复制到 `demo/Art/themes/harbor/materials/wood.json`，就能用同一份[宝箱动画](pixel-art/examples/chest.pixelspec.json)对比两个主题的木材。已有项目直接读 [中文技能说明](pixel-art/SKILL.zh-CN.md) 和[绘制工作流](pixel-art/references/workflow.zh-CN.md)。
-
-```sh
-python pixel-art/scripts/pixel_art.py draw pixel-art/examples/chest.pixelspec.json --project demo/Art --theme tower --theme harbor --out demo/chest
-python -m unittest discover -s pixel-art/tests
-```
-
-## 素材与工具来源
-
-林溪小屋的图形由随附 PixelSpec 绘制。[日间盘](pixel-art/examples/woodland/palettes/day.gpl)和[夜景盘](pixel-art/examples/woodland/palettes/night.gpl)按材质配对，分别取用 Paleto 在 Lospec 发布的 [Fantasy RPG](https://lospec.com/palette-list/fantasy-rpg) 和 [Deep Sea](https://lospec.com/palette-list/deep-sea) 中的部分颜色。作者将两套原始色盘标为 CC0。其余色阶为本场景调配。
-
-随附的 codeart2d 源码来自 [Agent Sprite Forge v0.7.0](https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d)，见[来源说明](pixel-art/vendor/codeart2d/ORIGIN)和 [MIT 许可](pixel-art/vendor/codeart2d/LICENSE)。
-
-预览使用 [Three.js r180](pixel-art/vendor/three/ORIGIN)，随附 [MIT 许可](pixel-art/vendor/three/LICENSE)。第三方色盘的作者和来源见[色盘目录](pixel-art/palettes/README.zh-CN.md)，各自的授权独立于工具代码。
+- 绘制核心 codeart2d 来自 [Agent Sprite Forge v0.7.0](https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d)，见[来源说明](pixel-art/vendor/codeart2d/ORIGIN)和 [MIT 许可](pixel-art/vendor/codeart2d/LICENSE)。
+- 预览使用 [Three.js r180](pixel-art/vendor/three/ORIGIN)，见 [MIT 许可](pixel-art/vendor/three/LICENSE)。
+- 蓝藻钟乳洞使用 Paleto 的 [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins)，屋顶种子铺使用 PineappleOnPizza 的 [Pear36](https://lospec.com/palette-list/pear36)。林溪小屋的初版日夜配色取用了 Paleto 的 [Fantasy RPG](https://lospec.com/palette-list/fantasy-rpg) 和 [Deep Sea](https://lospec.com/palette-list/deep-sea) 中的部分颜色。Paleto 将这三套原盘标为 CC0。其余色盘的作者和使用条款见[色盘目录](pixel-art/palettes/README.zh-CN.md)。

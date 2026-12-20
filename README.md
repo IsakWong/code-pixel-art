@@ -1,150 +1,250 @@
 # code-pixel-art
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md)   |   [Live demo](https://isakwong.github.io/code-pixel-art/) · [Install the skill](#install-the-skill) · [Draw your first chest](#draw-your-first-chest) · [PPU and palettes](#ppu-and-palettes)
 
-`$pixel-art` turns PixelSpec JSON into scenes, sprites, and frame-by-frame animations. Export layered Aseprite files and transparent PNGs. Recolor individual sprites while keeping their layers and anchors intact.
+**pixel-art** is a skill for Codex and Claude Code. Describe a sprite, tile, scene, or animation. Get layered Aseprite files and transparent PNGs that match your project’s palette and pixel density.
 
-**[Explore Night Cat Street](https://isakwong.github.io/code-pixel-art/#neonroof)** · **[Explore Blue Algae Grotto](https://isakwong.github.io/code-pixel-art/#grotto)** · [Download ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) · [50 palettes](pixel-art/palettes/README.md) · [Skill guide](pixel-art/SKILL.md)
+## Demos
 
-Click either featured scene to open the interactive viewer. **Hold Space to see the original pixels. Release to restore the lighting.**
+Click a scene to open the interactive viewer. Hold Space to see the original pixels and release to restore the lighting. You can export and recolor each sprite separately.
 
-## [Night Cat Street](https://isakwong.github.io/code-pixel-art/#neonroof)
+<table>
+<tr>
+<th width="50%">
 
-[![A train passes between a record shop and a noodle bar. Neon signs reflect in the canal.](pixel-art/examples/neonroof/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
+**[Night Cat Street](https://isakwong.github.io/code-pixel-art/#neonroof)** · [512×288 PNG](pixel-art/examples/neonroof/preview/moon/scene.png) · [3 palettes](pixel-art/examples/neonroof/preview/compare.png)
 
-**12 sprites** · 6 columns × 2 rows · 48 × 48 px per cell · [Transparent sheet](pixel-art/examples/neonroof/preview/moon/objects.png) · [Frames and anchors](pixel-art/examples/neonroof/preview/atlas.json) · [Sprite sources](pixel-art/examples/neonroof/objects/)
+</th>
+<th width="50%">
 
-![Street and rooftop sprites in two rows. A pedestrian with an umbrella, two cats, a vending machine, a flower box, a menu board, an AC unit, a lantern, a potted plant, a crossing signal, a bin, and a crate.](pixel-art/examples/neonroof/preview/objects-x3.png)
+**[Blue Algae Grotto](https://isakwong.github.io/code-pixel-art/#grotto)** · [384×216 PNG](pixel-art/examples/grotto/preview/scene.png) · [16 colors](pixel-art/examples/grotto/preview/scene-x3.png)
 
-The [rooftop cat](pixel-art/examples/neonroof/preview/moon/roof.png) and the [kitten](pixel-art/examples/neonroof/objects/kitten.pixelspec.json) outside the noodle bar share an anchor at `(24, 46)` within each cell. You can swap the two sprites without changing their placement coordinates.
+</th>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[512 × 288 original](pixel-art/examples/neonroof/preview/moon/scene.png) · 16 PPU · [Compare three palettes](pixel-art/examples/neonroof/preview/compare.png) · [GPL files](pixel-art/examples/neonroof/palettes/) · [Prompts and layout](pixel-art/examples/neonroof/map.json)
+[![A train passes a record shop and a noodle bar. Neon signs reflect in the canal.](pixel-art/examples/neonroof/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
 
-## [Blue Algae Grotto](https://isakwong.github.io/code-pixel-art/#grotto)
+![Twelve street sprites including a pedestrian, two cats, a vending machine, and a lantern](pixel-art/examples/neonroof/preview/objects-x3.png)
 
-[![Glowing algae and brass lamps light the platforms beside a waterfall. A winch is reflected in the pool.](pixel-art/examples/grotto/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#grotto)
+[12 sprites](pixel-art/examples/neonroof/objects/) · [Transparent sheet](pixel-art/examples/neonroof/preview/moon/objects.png) · [Frames and anchors](pixel-art/examples/neonroof/preview/atlas.json)
 
-**17 props and 3 tiles** · [Prop sources](pixel-art/examples/grotto/objects/) · [8 × 8 ledge tiles](pixel-art/examples/grotto/tiles/) · [Five-column sheet](pixel-art/examples/grotto/preview/objects-x3.png)
+Both cats use anchor `(24, 46)` in a 48 × 48 cell, so their feet stay put when you swap them.
 
-![Grotto sprites arranged by shape, including three sizes of umbrella algae, a stalactite, vines, a winch, a lantern, a chain, a buoy, rocks, a platform, aquatic plants, and three ledge tiles.](pixel-art/examples/grotto/preview/sprites-x3.png)
+</td>
+<td width="50%" valign="top">
 
-The [winch](pixel-art/examples/grotto/objects/spindle.pixelspec.json) on the right bank appears once in the artwork. The viewer generates its reflection using a [water mask](pixel-art/examples/grotto/preview/water.png). The [draw order](pixel-art/examples/grotto/map.json) places the buoy and pillars in front of the water. Choose Sprite (精灵) and Shallow pool (浅潭) to isolate one object and its reflection.
+[![Glowing algae and brass lamps light a waterfall. A winch is reflected in the pool.](pixel-art/examples/grotto/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#grotto)
 
-[384 × 216 original](pixel-art/examples/grotto/preview/scene.png) · 16 PPU · [Enlarged 16-color scene](pixel-art/examples/grotto/preview/scene-x3.png) · [Underwater Ruins palette](https://lospec.com/palette-list/underwater-ruins) by Paleto (CC0)
+![Individual algae, lantern, winch, buoy, platform, and ledge tiles from the grotto](pixel-art/examples/grotto/preview/sprites-x3.png)
 
-## More scenes
+[17 props](pixel-art/examples/grotto/objects/) · [3 ledge tiles](pixel-art/examples/grotto/tiles/) · [Water mask](pixel-art/examples/grotto/preview/water.png)
 
-[Rooftop Seed Shop](https://isakwong.github.io/code-pixel-art/#seedshop) · [Woodland Cottage](https://isakwong.github.io/code-pixel-art/#woodland)
+</td>
+</tr>
+</table>
+
+Try isometric window lighting in [Rooftop Seed Shop](https://isakwong.github.io/code-pixel-art/#seedshop) or switch from day to night in [Woodland Cottage](https://isakwong.github.io/code-pixel-art/#woodland). [Offline viewer and example files](#offline-viewer-and-example-files)
+
+## Install the skill
+
+Open a terminal at the **root of your game project** and run the two commands for your agent. Use Python 3.10+ for drawing. The [Skills CLI](https://github.com/vercel-labs/skills) installer also needs Git and Node.js 22.20+. Rendering runs locally in Python without Aseprite or a game engine.
+
+### Codex
+
+```sh
+npx skills@latest add IsakWong/code-pixel-art --skill pixel-art -a codex -y
+python -m pip install -r .agents/skills/pixel-art/requirements.txt
+```
+
+### Claude Code
+
+```sh
+npx skills@latest add IsakWong/code-pixel-art --skill pixel-art -a claude-code -y
+python -m pip install -r .claude/skills/pixel-art/requirements.txt
+```
+
+Run `npx skills@latest list` and look for `pixel-art`. Start a new chat in the project. To update the project copy later, run `npx skills@latest update pixel-art -p`.
 
 <details>
-<summary>Rooftop Seed Shop · A 2∶1 isometric greenhouse with 29 assets</summary>
+<summary>Install without Node.js using Codex chat or a manual copy</summary>
 
-[Open the shop](https://isakwong.github.io/code-pixel-art/#seedshop) · [Original PNG](pixel-art/examples/seedshop/preview/scene.png)
+**Codex user install** — Send this in a Codex chat.
 
-![Light filters through vines onto a cedar workbench beside a seedling rack and a glass cloche](pixel-art/examples/seedshop/preview/effect-x3.png)
+```text
+$skill-installer install https://github.com/IsakWong/code-pixel-art/tree/main/pixel-art
+```
 
-**29 props and tiles** · [Transparent sheet](pixel-art/examples/seedshop/preview/objects.png) · [Frames and anchors](pixel-art/examples/seedshop/preview/atlas.json)
+**Manual install** — [Download the ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) and extract it. Copy the entire [pixel-art](pixel-art/) folder into your project’s `.agents/skills/` for Codex or `.claude/skills/` for Claude Code. Keep `vendor/` and its licenses.
 
-![Seed shop sprites including a workbench, seedling rack, drawers, seed bags, a glass cloche, potted plants, floor tiles, an awning, and a sign.](pixel-art/examples/seedshop/preview/objects-x3.png)
+For either method, run `python -m pip install -r requirements.txt` inside the installed `pixel-art/` folder. Use that same Python environment when drawing. The Codex user install defaults to `~/.codex/skills/pixel-art/`.
 
-The 448 × 352 scene uses 32 PPU and PineappleOnPizza’s [Pear36](https://lospec.com/palette-list/pear36) palette. Three 64 × 32 diamond tiles form a 6 × 6 wooden floor. Toggle the grid to inspect the axes, then switch to Atlas (图集) to check the bounds of all 29 assets.
+</details>
 
-Change the light angle and shadow length to see the window pattern move across the floor, table, and cabinets. Toggle window lighting, shadows, and contact AO separately. Hold Space to see the current palette without lighting. The Canvas 2D fallback retains the window pattern, shadows, and contact AO and omits light scattering.
+## Draw your first chest
+
+Send these three prompts to **Codex** in order. In **Claude Code**, replace the initial `$pixel-art` with `/pixel-art`. The same skill handles English and Chinese requests.
+
+### 1. Initialize a project
+
+```text
+$pixel-art Set up a top-down project in an empty Art folder.
+Use 16 PPU, 16×16 tiles, the starter palette, and two themes named tower and harbor.
+Check the configuration and tell me which materials are available.
+```
+
+At 16 PPU, a 16 × 16 tile measures one world unit on each side. You’ll get `Art/project.json`, a 16-color master palette, and four material palettes for wood, brass, jade, and slate. Both themes start with the same colors.
+
+**Already have a project?** Skip initialization. Ask the skill to check your existing `Art/project.json` and use its PPU, themes, and palettes.
+
+### 2. Render the animated chest
+
+```text
+$pixel-art Copy the skill’s examples/chest.pixelspec.json into Art/drafts/.
+Render only the brass variant in the tower theme. Keep the Idle loop with the flashing latch.
+Save the layered source, transparent PNGs, and previews to Art/out/chest/.
+```
+
+The [chest PixelSpec](pixel-art/examples/chest.pixelspec.json) records pixels, layers, material references, and frame timings in JSON. Open `Art/out/chest/preview-x4.png` to see all three frames. In `Art/out/chest/tower/01/`, `source.aseprite` has separate layers for the body, corner plates, and latch. The native-size frames run from `001.png` to `003.png`.
+
+### 3. Change only the wood
+
+```text
+$pixel-art Copy the skill’s examples/wood.json to Art/themes/harbor/materials/wood.json.
+Render the same brass chest in tower and then harbor. Save both to Art/out/compare/.
+Check that the brass corners, anchor, and frame timings match.
+```
+
+![The top chest has warm brown wood and the bottom one has cool blue wood. Both latches flash in the middle frame.](docs/chest-themes.png)
+
+In `Art/out/compare/preview-x4.png`, the top row shows warm brown `tower` wood and the bottom row shows cool blue `harbor` wood. Both latches flash in the second frame. Use a fresh output folder for each run to keep earlier results.
+
+For an original sprite, describe the size, materials, and movement you want.
+
+```text
+$pixel-art Draw a 16×24 lantern for tower using the same brass as the chest.
+Separate the handle, frame, and flame into layers. Animate only the flame.
+Give me a native-size preview and the layered source.
+```
+
+## PPU and palettes
+
+### How big is a tile?
+
+**Pixels per unit (PPU)** tells you how many source pixels span one world unit. Divide a sprite’s size in pixels by its PPU to get its size in the game world.
+
+| Project setting | 16 × 16 px floor tile | 16 × 24 px lantern |
+| --- | --- | --- |
+| 16 PPU | 1 × 1 world unit | 1 × 1.5 world units |
+| 32 PPU | 0.5 × 0.5 world units | 0.5 × 0.75 world units |
+
+**Tile size** sets the pixel dimensions of one grid cell. A prop can extend beyond that cell. Use the lantern’s **anchor** to align its base with the ground. A 4× preview magnifies the details for inspection. Check the import PPU and transform scale in your engine.
+
+### How does the wood change color on its own?
+
+| Concept | How the chest uses it |
+| --- | --- |
+| **Master palette** | `Art/palettes/world-master.gpl` holds the project’s base colors in GIMP Palette format. |
+| **Material palette** | `Art/materials/wood.json` defines four shades for wood. The PixelSpec references them by role, from `@wood.occlusion` and `@wood.shadow` to `@wood.base` and `@wood.highlight`. |
+| **Theme** | `tower` inherits the shared wood palette. `harbor` overrides it with its own [wood.json](pixel-art/examples/wood.json). The same `@wood.base` resolves to `#905030` in one theme and `#405888` in the other. |
+| **Variant** | `brass` and `jade` change the corner plates on this chest. Other props keep their materials. |
+
+You can also choose from [50 master palettes](pixel-art/palettes/README.md). When you supply a GPL file, initialization imports just the colors. To draw the sample chest, ask the skill to define `wood`, `brass`, and `jade` from that palette.
+
+[![Woodland Cottage with a full night palette on the left and autumn leaves on the right](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
+
+**Left, full palette swap.** The [day palette](pixel-art/examples/woodland/palettes/day.gpl) maps to the [night palette](pixel-art/examples/woodland/palettes/night.gpl) across all 55 slots. Roofs, water, and windows change together. Both palettes need the same number of slots in the same order.
+
+**Right, material swap.** `leaves=maple` recolors only the oaks, hazels, and shrubs. Pine needles, water, lilies, and roofs keep their colors. Keep the PixelSpec for edits like this. A flattened PNG has no material names.
+
+## Offline viewer and example files
+
+[Open the live viewer](https://isakwong.github.io/code-pixel-art/) or [download the ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip), extract it, and open [pixel-art/viewer/index.html](pixel-art/viewer/index.html). The viewer includes Three.js and the scene data. It runs without a local server.
+
+- **Inspect a sprite.** Drop in a PNG up to 2048 × 2048 pixels. Switch between a scene floor, transparency, and gray. Adjust directional shadows and contact ambient occlusion (AO) separately. Files stay in the browser.
+- **Export a preview.** The PNG includes the current background and lighting and omits the grid and controls. For a strict palette, use the unlit original. For transparent sprite frames, use the skill’s output folder.
+
+<details>
+<summary>Night Cat Street and Blue Algae Grotto · Layout, lighting, and reflections</summary>
+
+[Night Cat Street](https://isakwong.github.io/code-pixel-art/#neonroof) and the [rooftop cat](pixel-art/examples/neonroof/preview/moon/roof.png) share a [file of prompts and layouts](pixel-art/examples/neonroof/map.json). Switch between Blue Moon, Magenta Neon, and Apricot Dawn in the palette menu (色盘). The [three GPL files](pixel-art/examples/neonroof/palettes/) share 65 slots. Disable City lighting (城市光影) to export the original colors.
+
+[Blue Algae Grotto](https://isakwong.github.io/code-pixel-art/#grotto) contains a single [winch](pixel-art/examples/grotto/objects/spindle.pixelspec.json). The viewer uses a water mask to reflect it. The [draw order](pixel-art/examples/grotto/map.json) puts the buoy and pillars in front of the water. Choose Sprite (精灵) and Shallow pool (浅潭) to isolate a reflection. [Five-column sprite sheet](pixel-art/examples/grotto/preview/objects-x3.png)
 
 </details>
 
 <details>
-<summary>Woodland Cottage · Top-down tiles, day and night, and selective recoloring</summary>
+<summary>Rooftop Seed Shop · A 2∶1 isometric scene with 29 assets</summary>
 
-![A wooden bridge crosses a stream on the path to a red-roofed cottage](pixel-art/examples/woodland/preview/scene-x4.png)
+[![Light filters through vines onto a workbench beside a seedling rack and a glass cloche](pixel-art/examples/seedshop/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#seedshop)
+
+![Seed shop sprites including a workbench, seedling rack, drawers, seed bags, glass cloche, floor tiles, and sign](pixel-art/examples/seedshop/preview/objects-x3.png)
+
+[448 × 352 original](pixel-art/examples/seedshop/preview/scene.png) · [Transparent sheet](pixel-art/examples/seedshop/preview/objects.png) · [Frames and anchors](pixel-art/examples/seedshop/preview/atlas.json) · [Layout](pixel-art/examples/seedshop/map.json)
+
+The scene uses 32 PPU. Three 64 × 32 diamond tiles form the 6 × 6 floor. Toggle the grid to see the axes, then adjust the light angle and shadow length to move the window pattern across the floor, table, and cabinets.
+
+</details>
+
+<details>
+<summary>Woodland Cottage · Top-down tiles and sprite placement</summary>
+
+[![A wooden bridge crosses a stream on the path to a red-roofed cottage](pixel-art/examples/woodland/preview/scene-x4.png)](https://isakwong.github.io/code-pixel-art/#woodland)
 
 **18 sprites and 3 terrain sets** · [Prop sources](pixel-art/examples/woodland/objects/) · [Tile sources](pixel-art/examples/woodland/tiles/)
 
-![Cottage, trees, sign, fence, bridge, small plants, stones, ripples, and the grass, path, and riverbank tile sets.](pixel-art/examples/woodland/preview/sprites-x3.png)
+![The cottage, trees, sign, fence, bridge, and grass, path, and riverbank tiles](pixel-art/examples/woodland/preview/sprites-x3.png)
 
-[Woodland Cottage](https://isakwong.github.io/code-pixel-art/#woodland) uses 16 × 16 tiles on a 20 × 12 grid. The viewer lets you inspect all 21 assets above. Two additional shadow sprites appear in the [original scene](pixel-art/examples/woodland/preview/scene.png). See the [map](pixel-art/examples/woodland/map.json) for placement coordinates.
+The viewer lets you inspect all 21 assets above. The [original scene](pixel-art/examples/woodland/preview/scene.png) includes two extra shadow sprites. It uses 16 × 16 tiles on a 20 × 12 grid.
 
-![Full night palette on the left and autumn leaves on the right](pixel-art/examples/woodland/preview/swaps.png)
+In the [map](pixel-art/examples/woodland/map.json), `ground` uses `.` for grass, `+` for paths, and `~` for water. The [scene script](pixel-art/examples/woodland/scene.py) chooses transition tiles from the four corners. The `objects` list uses pixel anchors measured from the top left. The script sorts them by anchor height. See the [cottage](pixel-art/examples/woodland/objects/cottage.pixelspec.json), [bridge](pixel-art/examples/woodland/objects/bridge.pixelspec.json), and [oak](pixel-art/examples/woodland/objects/oak.pixelspec.json).
 
-The [night palette](pixel-art/examples/woodland/palettes/night.gpl) replaces all 55 slots and warms the windows. On the right, `leaves=maple` changes only broadleaf trees and shrubs. Pine needles, water, lilies, and roofs keep their colors. Download the [night](pixel-art/examples/woodland/preview/night.png) or [maple](pixel-art/examples/woodland/preview/maple.png) PNG at native size.
-
-The [catalog](pixel-art/palettes/README.md) includes 50 master palettes from Lospec and Aseprite. The woodland scene also includes [55-slot mappings](pixel-art/examples/woodland/palettes/) for ENDESGA 32, AAP-64, Apollo, Lospec500, Resurrect 64, and Sweetie 16. Mapped presets (映射) reproduce the matching GPL file. Approximate recoloring (近似换色) uses RGB distance. Imported PNGs contain no material information.
+The [scene palettes](pixel-art/examples/woodland/palettes/) map colors to specific slots. Approximate recoloring (近似换色) uses RGB distance for a quick preview. Download the native-size [night](pixel-art/examples/woodland/preview/night.png) or [maple](pixel-art/examples/woodland/preview/maple.png) PNG.
 
 </details>
 
-## Using the viewer
+<details>
+<summary>Command line · Rebuild the scenes, export individual sprites, and run tests</summary>
 
-[Open the Three.js viewer](https://isakwong.github.io/code-pixel-art/) or [download the ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip), extract it, and open [pixel-art/viewer/index.html](pixel-art/viewer/index.html). The offline viewer bundles Three.js and the example data. It runs without Node.js or a local server.
-
-- **Night Cat Street.** Switch between Blue Moon, Magenta Neon, and Apricot Dawn in the palette menu (色盘). All three share 65 material slots. Adjust neon glow and window light under City lighting (城市光影), then toggle the pulsing signs and ripples.
-- **Blue Algae Grotto.** Pause ripples (水波动画) and toggle glow (局部发光) and reflections (水面倒影) separately. Lighting blends additional colors into the preview. Use the original scene above for a strict 16-color image.
-- **Compare** by holding Space or the 按住对比 button. If you just adjusted a control, click the canvas first. To export Night Cat Street in its original palette, disable City lighting. Browsers without WebGL 2 show the unlit street.
-- **Inspect a sprite** by dropping in a PNG up to 2048 × 2048. The file stays in your browser. Switch between the scene floor, a transparent background, and gray. Adjust directional shadows and contact ambient occlusion (AO) independently.
-- **Export a PNG** at native resolution with the current background and lighting. The export excludes the grid and controls. Sprite canvases include room for shadows. Check lighting and draw order again in the target engine.
-
-[Viewer screenshot](pixel-art/viewer/preview.png) · [Palette catalog and sources](pixel-art/palettes/README.md)
-
-## Generate the scenes
-
-Run these commands from the repository root with Python 3.10 or later. Install Pillow and NumPy once, then choose a scene. Use a fresh output path for each run. You can generate the files without Aseprite or a game engine installed.
+Run these commands from the root of a downloaded or cloned repository. Install the dependencies once and choose a scene. Use a fresh output folder on each run.
 
 ```sh
 python -m pip install -r pixel-art/requirements.txt
 python pixel-art/examples/neonroof/scene.py --out demo/neonroof
 python pixel-art/examples/grotto/scene.py --out demo/grotto
-python pixel-art/examples/woodland/scene.py --out demo/woodland
 python pixel-art/examples/seedshop/scene.py --out demo/seedshop
+python pixel-art/examples/woodland/scene.py --out demo/woodland
 ```
 
-- **Night Cat Street** writes images, sheets, and palette comparisons to `demo/neonroof/preview/`. Each `demo/neonroof/sources/<palette>/` contains `scene.aseprite` and `roof.aseprite`. For the rooftop cat in Blue Moon, open `demo/neonroof/sources/moon/cat/city/01/`.
-- **Blue Algae Grotto** writes the scene and water mask to `demo/grotto/scene.png` and `demo/grotto/water.png`. For the winch, open `demo/grotto/sources/spindle/cavern/01/`.
+Each sprite folder contains a transparent `001.png` and a layered `source.aseprite`. All paths below are relative to the scene’s output directory.
 
-Each sprite directory contains a transparent `001.png` and a layered `source.aseprite`. Replace `cat` or `spindle` with another asset name to find its files.
+| Scene | Scene or comparison | Sprite folder |
+| --- | --- | --- |
+| Night Cat Street | `sources/moon/scene.aseprite` and `sources/moon/roof.aseprite` | Cat `sources/moon/cat/city/01/` |
+| Blue Algae Grotto | `scene.png` and `water.png` | Winch `sources/spindle/cavern/01/` |
+| Rooftop Seed Shop | `sources/scene.aseprite` | Seedling rack `sources/rack/solarium/01/` |
+| Woodland Cottage | `day/scene-x4.png` and `swaps.png` | Cottage `day/cottage/forest/01/` |
 
-<details>
-<summary>More output paths, map editing, and recoloring commands</summary>
-
-**Rooftop Seed Shop** saves the full scene in `demo/seedshop/sources/scene.aseprite` and individual sprites under `demo/seedshop/sources/` in each asset’s `<asset>/solarium/01/` folder. Edit the [layout](pixel-art/examples/seedshop/map.json) and regenerate to update the atlas, window mask, and surface heights used for lighting.
-
-**Woodland Cottage** writes `demo/woodland/day/scene-x4.png` and `demo/woodland/swaps.png`. The `day`, `night`, and `maple` folders hold individual PNGs, layered sources such as `day/cottage/forest/01/source.aseprite`, and reports.
-
-- Edit [map.json](pixel-art/examples/woodland/map.json) to change the layout. In `ground`, each character marks a grid point. Use `.` for grass, `+` for a path, and `~` for water. The [scene script](pixel-art/examples/woodland/scene.py) assigns the four corners weights of 1, 2, 4, and 8 clockwise from the top left to select a 16 × 16 transition tile.
-- Set `objects` anchors in native pixels from the top left, with x increasing rightward and y downward. The script sorts objects by anchor height. Inspect the [cottage](pixel-art/examples/woodland/objects/cottage.pixelspec.json), [bridge](pixel-art/examples/woodland/objects/bridge.pixelspec.json), and [oak](pixel-art/examples/woodland/objects/oak.pixelspec.json) to see shapes, layers, and anchors.
-- Try one of the commands below to recolor leaves or replace the entire cottage palette. Both methods can be combined. See [Projects and materials](pixel-art/references/project.md).
+These commands apply a material swap to the oak and a full palette swap to the cottage.
 
 ```sh
 python pixel-art/scripts/pixel_art.py draw pixel-art/examples/woodland/objects/oak.pixelspec.json --project pixel-art/examples/woodland --material leaves=maple --out demo/oak
 python pixel-art/scripts/pixel_art.py draw pixel-art/examples/woodland/objects/cottage.pixelspec.json --project pixel-art/examples/woodland --palette pixel-art/examples/woodland/palettes/night.gpl --out demo/cottage
 ```
 
+After editing examples, run `python pixel-art/viewer/pack.py` to rebuild the offline viewer data. Run `python -m unittest discover -s pixel-art/tests` to test the tools.
+
 </details>
 
-After editing the bundled PixelSpecs, layouts, or GPL files, run `python pixel-art/viewer/pack.py` from the repository root to rebuild local viewer data. GitHub Pages serves the published preview from the `gh-pages` branch.
+## Documentation
 
-## Use the skill in your project
+[Skill guide](pixel-art/SKILL.md) · [Projects and materials](pixel-art/references/project.md) · [Drawing and review](pixel-art/references/art.md) · [PixelSpec and commands](pixel-art/references/workflow.md) · [Viewer screenshot](pixel-art/viewer/preview.png)
 
-Copy the entire [pixel-art folder](pixel-art/) to your agent’s skills directory, such as `.codex/skills/pixel-art` or `.claude/skills/pixel-art` in your project. Keep `vendor/` and its licenses.
+The default entry point directs Chinese requests to [SKILL.zh-CN.md](pixel-art/SKILL.zh-CN.md). For Chinese labels in the Codex skill picker, copy the contents of [openai.zh-CN.yaml](pixel-art/agents/openai.zh-CN.yaml) into [openai.yaml](pixel-art/agents/openai.yaml) in the installed copy.
 
-Both languages use the same `$pixel-art` entry point. [SKILL.md](pixel-art/SKILL.md) is the default and directs Chinese requests to the [Simplified Chinese guide](pixel-art/SKILL.zh-CN.md). For Chinese labels in the skill picker, copy the contents of [openai.zh-CN.yaml](pixel-art/agents/openai.zh-CN.yaml) into [openai.yaml](pixel-art/agents/openai.yaml) in your installed copy.
+## Credits and licenses
 
-Create a fresh art directory with two themes.
-
-```sh
-python pixel-art/scripts/pixel_art.py init --project demo/Art --ppu 16 --tile-size 16 16 --theme tower --theme harbor
-python pixel-art/scripts/pixel_art.py check --project demo/Art
-```
-
-Both themes initially inherit the same materials. Copy [wood.json](pixel-art/examples/wood.json) to `demo/Art/themes/harbor/materials/wood.json` and render the [chest animation](pixel-art/examples/chest.pixelspec.json) to compare the two woods. For an existing project, start with the [skill guide](pixel-art/SKILL.md) and [drawing workflow](pixel-art/references/workflow.md).
-
-```sh
-python pixel-art/scripts/pixel_art.py draw pixel-art/examples/chest.pixelspec.json --project demo/Art --theme tower --theme harbor --out demo/chest
-python -m unittest discover -s pixel-art/tests
-```
-
-## Credits
-
-The bundled PixelSpecs draw Woodland Cottage. Its [day](pixel-art/examples/woodland/palettes/day.gpl) and [night](pixel-art/examples/woodland/palettes/night.gpl) palettes pair material slots and use selected colors from Paleto’s [Fantasy RPG](https://lospec.com/palette-list/fantasy-rpg) and [Deep Sea](https://lospec.com/palette-list/deep-sea) palettes on Lospec. The author released both source palettes under CC0. The remaining ramps were made for the scene.
-
-The bundled codeart2d source comes from [Agent Sprite Forge v0.7.0](https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d). See its [origin](pixel-art/vendor/codeart2d/ORIGIN) and [MIT license](pixel-art/vendor/codeart2d/LICENSE).
-
-The viewer uses [Three.js r180](pixel-art/vendor/three/ORIGIN) under the [MIT license](pixel-art/vendor/three/LICENSE). See the [palette catalog](pixel-art/palettes/README.md) for individual credits, sources, and redistribution terms.
+- The codeart2d renderer comes from [Agent Sprite Forge v0.7.0](https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d). See its [origin](pixel-art/vendor/codeart2d/ORIGIN) and [MIT license](pixel-art/vendor/codeart2d/LICENSE).
+- The viewer uses [Three.js r180](pixel-art/vendor/three/ORIGIN) under its [MIT license](pixel-art/vendor/three/LICENSE).
+- Blue Algae Grotto uses Paleto’s [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins). Rooftop Seed Shop uses PineappleOnPizza’s [Pear36](https://lospec.com/palette-list/pear36). The original Woodland Cottage palettes used selected colors from Paleto’s [Fantasy RPG](https://lospec.com/palette-list/fantasy-rpg) and [Deep Sea](https://lospec.com/palette-list/deep-sea). Paleto released all three source palettes under CC0. See the [palette catalog](pixel-art/palettes/README.md) for individual credits and terms.
