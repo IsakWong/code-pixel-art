@@ -1,22 +1,26 @@
-# 项目与材质
+# Projects and materials
 
-## 先确认项目已有的规则
+**English** · [简体中文](project.zh-CN.md)
 
-在项目的美术目录找 `project.json`、母盘、材质、同类定稿与绘制源文件。确认世界像素密度、地块尺寸、角色身高、视角、材质、受光方向和源稿描边。屏幕 UI、特效、遮罩采用各自的项目规格。需要建立全新目录时使用以下命令，路径可含空格和中文。
+## Check the project first
 
-```text
-python "<工具>" init --project Art --ppu 32 --tile-size 16 16 --perspective side-view --theme forest --theme ruins
-python "<工具>" add-theme winter --project Art
-python "<工具>" check --project Art --theme forest
+Look for `project.json`, a master palette, materials, approved assets, and editable sources in the art directory. Check world pixel density, tile size, character height, perspective, materials, light direction, and outlines. Use the project’s separate specifications for screen UI, effects, and masks. To create a new art directory, run the following commands. Quote paths that contain spaces. Unicode paths are supported.
+
+```sh
+python "<tool>" init --project Art --ppu 32 --tile-size 16 16 --perspective side-view --theme forest --theme ruins
+python "<tool>" add-theme winter --project Art
+python "<tool>" check --project Art --theme forest
 ```
 
-`--ppu` 指每个世界单位的像素数，`--tile-size` 指一格的像素宽高。例中一格宽 16 像素，实际宽度是 0.5 世界单位。画布允许大于占地。不要把对象强制缩放到一格。保留美术原寸，在引擎内另查导入 PPU、父级缩放、过滤和落点。
+`--ppu` sets pixels per world unit and `--tile-size` gives the pixel width and height of a tile. In this example, a 16-pixel tile spans half a world unit. A sprite may extend beyond its footprint. Preserve its native size and check import PPU, parent scale, filtering, and ground contact in the engine.
 
-- 空目录使用 `init`。提供 `--master <文件.gpl>` 时复制该母盘，材质由项目定义。未提供时生成可修改的示例母盘与木、黄铜、玉石、板岩四套材质。
-- 已有美术目录直接按下面的配置指向现有文件，保留原有目录和色盘。新建主题可用 `add-theme`。每个主题都对应一个 `themes/<名称>/theme.json`，新增后自动发现，无需另维护清单。
-- `drafts/` 存放可复现的输入，`references/` 放项目公共标杆，`themes/<名称>/references/` 放主题标杆。只读参考图不写回成品。项目自行决定输出与正式源稿位置。
+- Use `init` in an empty directory. With `--master <file.gpl>` it copies that palette and leaves material definitions to the project. Otherwise it creates an editable sample palette and materials for wood, brass, jade, and slate.
+- For existing projects, point the settings below to the current files. Preserve the directory structure and palettes. Use `add-theme` for a new theme. The tool discovers each `themes/<name>/theme.json` automatically.
+- Keep reproducible inputs in `drafts/`, shared reference art in `references/`, and theme-specific reference art in `themes/<name>/references/`. Keep references read-only. Follow the project’s conventions for output and final sources.
 
-## 公共规则
+## Shared settings
+
+Save the following structure in `project.json`.
 
 ```json
 {
@@ -37,40 +41,40 @@ python "<工具>" check --project Art --theme forest
 }
 ```
 
-所有配置路径相对美术目录。世界尺度由项目共享。视角、光源、描边与过滤供画师和 Agent 决策，不会自动调整几何或编辑引擎。预览放大倍数不影响源稿。
+All configuration paths are relative to the art directory. Themes share the same world scale. Perspective, lighting, outlines, and filtering guide the artist or agent. The tool leaves geometry and engine settings unchanged. Preview magnification has no effect on the source file.
 
-## 多主题继承
+## Theme inheritance
 
-例子来自 `themes/forest/theme.json`。可选的 `palette` 字段按键覆盖公共配置，其余字段用于指导创作。
+A file such as `themes/forest/theme.json` can contain art direction and a reference directory. Optional `palette` entries override the shared settings by key.
 
 ```json
 {
-  "description": "深绿树冠与低饱和石墙，交互点留暖色。",
-  "lighting": "左上方漫射光，叶簇成组受光。",
+  "description": "Deep green canopies and muted stone walls. Reserve warm accents for interactable objects.",
+  "lighting": "Diffuse light from the upper left. Light the leaves in clusters.",
   "references": "themes/forest/references"
 }
 ```
 
-- 每个主题先读公共材质，再以 `themes/<名称>/materials/` 中同名文件替换整套材质。独立母盘的主题可同时指定 `palette.master` 和 `palette.materials`，避免公共色与主题色混用。
-- `draw --theme` 优先于素材的顶层 `theme`。只有一个主题时可以省略。多主题未给出目标时工具提示选择。重复传 `--theme` 可同时试画。项目中没有全局可变的“当前主题”。
-- `variants` 是单件资产的局部配色。主题改变木材时，同一主题的所有木制品一起受影响。只换宝箱包角时用变体。改动材质后重新生成候选，不会改写已交付的源稿。
+- Each theme loads the shared materials, then replaces an entire material when a file with the same name exists in `themes/<name>/materials/`. For a theme with its own master palette, set both `palette.master` and `palette.materials` to keep its colors together.
+- `draw --theme` takes precedence over the top-level `theme` in an asset. With a single theme, you may omit the flag. With multiple themes and no selection, the tool asks you to choose. Repeat `--theme` to render several at once. Each invocation selects its own themes.
+- Use `variants` for color options on one asset, such as the corner trim on a chest. A change to the wood material affects all wood in that theme on the next render. Regenerate candidates after a material change. Existing source files stay intact.
 
-## 母盘与材质
+## Master palettes and materials
 
-母盘用 GIMP Palette（GPL）格式。材质文件按文件名引用，例如 `wood.json` 中有以下字段。
+Store the master palette in GIMP Palette (GPL) format. The filename identifies a material. For example, `wood.json` can contain this ramp.
 
 ```json
 {"occlusion": "#24140C", "shadow": "#5A321E", "base": "#905030", "highlight": "#C66E42"}
 ```
 
-四格依次为遮蔽、阴影、本色、受光，明度逐级增加。也可使用同顺序的 `wood.gpl` 或 `mat-wood.gpl`，后续独立取色格依次为 `accent1`、`accent2` 等。若同名 JSON 的 `file` 明确指向该 GPL，它是索引，跳过重复读取。引用写成 `@wood.base` 或 `@wood.accent1`。本色和独立配色必须来自母盘。
+Order the four shades from darkest to lightest. You can also supply `wood.gpl` or `mat-wood.gpl` in that order. Additional slots become `accent1`, `accent2`, and so on. A matching JSON file whose `file` points to that GPL serves as an index, so the loader reads the palette once. Reference slots as `@wood.base` or `@wood.accent1`. Base and accent colors must appear in the master palette.
 
-| shading | 实体像素允许的颜色 |
+| Shading rule | Allowed colors for opaque pixels |
 |---|---|
-| `strict` | 仅母盘精确色值 |
-| `fixed-hs` | 母盘原色及仅调整 HSV 明度 V 的颜色，考虑 8 位量化 |
-| `manual` | 母盘原色及明确配置的材质明暗色，可偏移色相 |
+| `strict` | Exact master palette colors |
+| `fixed-hs` | Master colors and shades obtained by changing only HSV value, allowing for 8-bit quantization |
+| `manual` | Master colors and explicitly configured material shades, including hue shifts |
 
-要临时试色可用[整盘换色或材质换色](workflow.md#换色)。母盘外的明暗色没有固定色位。`fixed-hs` 允许对明确引用的材质明暗按原明度比例和目标本色的色相、饱和度重算。无法定位的裸色会报错。`manual` 中自行调出的盘外色可用主题独立母盘与材质覆盖。
+For color studies, see [Recoloring](workflow.md#recoloring). Shades outside the master palette have no fixed slot. With `fixed-hs`, an explicit material shade can be recomputed from its original brightness ratio and the new base hue and saturation. Unmapped literal colors raise an error. For custom off-palette shades under `manual`, give the theme its own palette and material overrides.
 
-自动校验只能确认颜色符合规则。某个暗色可能来自多个本色，需结合图层和实际表面复核材质。
+Validation checks whether a color is allowed. Several base colors can produce the same dark shade. Inspect the layer and the surface to confirm which material it belongs to.

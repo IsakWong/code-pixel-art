@@ -1,133 +1,154 @@
 # code-pixel-art
 
-一个可独立安装的像素美术 Skill。在项目中定义 PPU、瓦片尺寸、主题和材质，用同一份 PixelSpec 生成分层 Aseprite、逐帧 PNG 和检查报告。
+**English** · [简体中文](README.zh-CN.md)
 
-**[夜猫街 · Three.js 离线预览](pixel-art/viewer/index.html)** · [浏览 50 套色盘](pixel-art/palettes/README.md) · [安装与使用](pixel-art/SKILL.md)
+Build pixel art scenes, sprite sheets, and frame-by-frame animations with `$pixel-art`. One PixelSpec produces a layered Aseprite file, transparent PNGs, and a validation report. Swap palettes or materials while keeping layers, frames, and anchors intact.
 
-![夜猫街的蓝月深夜，电车穿过唱片店和面馆之间的楼隙，霓虹倒映在河面上](pixel-art/examples/neonroof/preview/effect-x3.png)
+**[Explore Night Cat Street](https://isakwong.github.io/code-pixel-art/#neonroof)** · **[Explore Blue Algae Grotto](https://isakwong.github.io/code-pixel-art/#grotto)** · [Download ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) · [50 palettes](pixel-art/palettes/README.md) · [Skill guide](pixel-art/SKILL.md)
 
-## 夜猫街与天台黑猫 · 横版 2D
+## [Night Cat Street](https://isakwong.github.io/code-pixel-art/#neonroof)
 
-下载后双击 [pixel-art/viewer/index.html](pixel-art/viewer/index.html)，默认展示夜猫街的「蓝月深夜」。在下方素材栏选择「天台黑猫」切换到近景。两幅画均为 512×288、16 PPU。每个场景的[提示词和摆放表](pixel-art/examples/neonroof/map.json)固定，三份 [GPL 色盘](pixel-art/examples/neonroof/palettes/)沿用同一组 65 个材质色位。
+[![A train crosses the gap between a record shop and a noodle bar. Neon signs reflect in the canal. Open Night Cat Street in the viewer.](pixel-art/examples/neonroof/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
 
-[对比蓝月深夜、紫红霓虹和杏色清晨](pixel-art/examples/neonroof/preview/compare.png) · [查看原寸底稿](pixel-art/examples/neonroof/preview/moon/scene.png)
+Switch between [Blue Moon, Magenta Neon, and Apricot Dawn](pixel-art/examples/neonroof/preview/compare.png) in the palette menu (色盘). Watch the same shop window as the sky changes. Under City lighting (城市光影), adjust the neon glow and window light, then watch the signs pulse and the water ripple. **Hold Space to see the original pixels. Release to restore the effects.**
 
-右侧「城市光影」可独立调节霓虹辉光和窗灯暖光。在街景里还可以开关招牌呼吸和水面微动。按住空格或画布右下方的对比按钮暂时查看底图。要导出严格符合当前场景色盘的 PNG，先关闭「城市光影」。未启用 WebGL 2 的浏览器显示原图。
+Select Rooftop Cat (天台黑猫) in the asset strip for a closer view. Both side views are 512 × 288 at 16 pixels per unit (PPU). Each keeps its own [prompt and layout](pixel-art/examples/neonroof/map.json) across [three palettes](pixel-art/examples/neonroof/palettes/) with 65 matching material slots. The transparent sheet contains two rows of six 48 × 48 sprites.
 
-[透明图集](pixel-art/examples/neonroof/preview/moon/objects.png)含 12 个 48×48 的精灵，按六列两行排列。每套色盘的图集路径、切片矩形和锚点见[切片表](pixel-art/examples/neonroof/preview/atlas.json)。[放大查看单件](pixel-art/examples/neonroof/preview/objects-x3.png)。
+[Open the street](https://isakwong.github.io/code-pixel-art/#neonroof) · [Original PNG](pixel-art/examples/neonroof/preview/moon/scene.png) · [12 sprites](pixel-art/examples/neonroof/preview/objects-x3.png) · [Transparent sheet](pixel-art/examples/neonroof/preview/moon/objects.png) · [Frames and anchors](pixel-art/examples/neonroof/preview/atlas.json)
 
-## 林溪小屋 · 俯视
+## [Blue Algae Grotto](https://isakwong.github.io/code-pixel-art/#grotto)
 
-![林溪小屋，木桥横跨溪流，砂土小路通往林间红瓦屋](pixel-art/examples/woodland/preview/scene-x4.png)
+[![Glowing algae and brass lamps light the platforms beside a waterfall. A winch is reflected in the pool. Open the grotto in the viewer.](pixel-art/examples/grotto/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#grotto)
 
-[林溪小屋](pixel-art/viewer/index.html#woodland)用 16×16 瓦片、20 份物件与装饰稿拼成 20×12 格地图。点击查看 [320×192 原图](pixel-art/examples/woodland/preview/scene.png)、[瓦片图集](pixel-art/examples/woodland/tiles/)、[地图物件](pixel-art/examples/woodland/objects/)和[摆放数据](pixel-art/examples/woodland/map.json)。
+Pause the ripples (水波动画), then toggle glow (局部发光) and reflections (水面倒影) separately. Look at the streak of light beneath the lantern and where the buoy and rock pillars break the reflection. Choose Sprite (精灵) and the Shallow pool backdrop (浅潭) to isolate a single plant.
 
-![左侧整盘切换为夜景，右侧只把阔叶树和灌木换成秋色](pixel-art/examples/woodland/preview/swaps.png)
+The 384 × 216 scene uses 8 × 8 ledge tiles at 16 PPU and 16 colors from Paleto’s [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins) palette (CC0). The [draw order](pixel-art/examples/grotto/map.json) controls occlusion and the [water mask](pixel-art/examples/grotto/preview/water.png) limits reflections to the pool. For a strict 16-color asset, use the [original PNG](pixel-art/examples/grotto/preview/scene.png). Lighting blends additional colors into the preview.
 
-左图用 [夜景 GPL](pixel-art/examples/woodland/palettes/night.gpl) 按色位替换整套 55 色，窗户亮起暖光。右图只替换 `leaves=maple`，松针、河水、睡莲和屋顶保持原色。下载原寸 [夜景](pixel-art/examples/woodland/preview/night.png) 或 [枫叶版](pixel-art/examples/woodland/preview/maple.png)。
+[Open the grotto](https://isakwong.github.io/code-pixel-art/#grotto) · [Enlarged 16-color scene](pixel-art/examples/grotto/preview/scene-x3.png) · [20 props and tiles](pixel-art/examples/grotto/preview/objects-x3.png) · [Water mask](pixel-art/examples/grotto/preview/water.png)
 
-## 鲸跃港 · 横版 2D
+## Using the viewer
 
-[打开鲸跃港](pixel-art/viewer/index.html#whaleport) 或在预览页下方的「素材库」选择「鲸跃港 · 横版 2D」。主场景为 [384×216 原图](pixel-art/examples/whaleport/preview/coral/scene.png)，按 16 PPU 绘制。[共同提示词和布局](pixel-art/examples/whaleport/map.json)确定了鲸、灯塔、栈桥和小艇的位置。八版共用一组 PixelSpec，只改变材质色位对应的 RGB。
+Click either scene above to open the [Three.js viewer](https://isakwong.github.io/code-pixel-art/). For offline use, [download the ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip), extract it, and open [pixel-art/viewer/index.html](pixel-art/viewer/index.html). The viewer includes Three.js and the example data. It runs without Node.js or a local server.
 
-![珊瑚夕照、晴昼碧海、樱粉薄雾和霓虹夜航，每版均为 64 色](pixel-art/examples/whaleport/preview/full.png)
+- **Compare** by holding Space or the 按住对比 button. If you just adjusted a control, click the canvas first. To export Night Cat Street in its original palette, disable City lighting. Browsers without WebGL 2 show the unlit street.
+- **Inspect a sprite** by dropping in a PNG up to 2048 × 2048. The file stays in your browser. Switch between the scene floor, a transparent background, and gray. Adjust directional shadows and contact ambient occlusion (AO) independently.
+- **Export a PNG** at native resolution with the current background and lighting. The export excludes the grid and controls. Sprite canvases include room for shadows. Check lighting and draw order again in the target engine.
 
-![PICO-8 街机、朱墨版画、琥珀暮色和四色掌机，依次使用 16、12、8、4 色](pixel-art/examples/whaleport/preview/limited.png)
+[Viewer screenshot](pixel-art/viewer/preview.png) · [Palette catalog and sources](pixel-art/palettes/README.md)
 
-试着在右侧「色盘」切换 01 至 08，观察鲸腹与日轮的分界、拱门的远近和栈桥上的水手猫。[八份 GPL](pixel-art/examples/whaleport/palettes/) 都有 64 行，限色版把多个色位合到同一种颜色。05 使用 [PICO-8 原盘](pixel-art/palettes/classic/pico-8.gpl) 的 16 色，其余七套为本例配制。
+## More scenes
 
-![航海用品、行旅物资、鱼市货物、岸边摆件与港口居民，共 40 格](pixel-art/examples/whaleport/preview/objects-x4.png)
+[Whale Port](https://isakwong.github.io/code-pixel-art/#whaleport) · [Rooftop Seed Shop](https://isakwong.github.io/code-pixel-art/#seedshop) · [Woodland Cottage](https://isakwong.github.io/code-pixel-art/#woodland)
 
-- [原寸透明图集](pixel-art/examples/whaleport/preview/coral/objects.png) 为 256×160，8 列 5 行，每格 32×32。八版共用[切片表](pixel-art/examples/whaleport/preview/atlas.json)。`rect` 从左上角记录 x、y、宽、高，`anchor_px` 是格内坐标。上图的底色仅用于展示。
-- [八张局部范例](pixel-art/examples/whaleport/preview/studies.png)展示不同摆法。[精灵换色对照](pixel-art/examples/whaleport/preview/samples.png)从上到下对应 01 至 08。修改[物件](pixel-art/examples/whaleport/objects/)和[场景部件](pixel-art/examples/whaleport/scenery/)后，按摆放表从后往前叠放。
+<details>
+<summary>Whale Port · One layout, eight palettes, 40 sprites</summary>
 
-## 蓝藻钟乳洞 · 横版光影
+[Open Whale Port](https://isakwong.github.io/code-pixel-art/#whaleport) and cycle through palettes 01–08. All eight versions use the same [prompt and layout](pixel-art/examples/whaleport/map.json) and [384 × 216 canvas](pixel-art/examples/whaleport/preview/coral/scene.png) at 16 PPU. Compare the whale’s belly against the sun, the arches in the distance, and the sailor cat on the pier.
 
-**[在 Three.js 中打开洞穴](pixel-art/viewer/index.html#grotto)** · [16 色底稿](pixel-art/examples/grotto/preview/scene-x3.png) · [20 份物件与瓦片](pixel-art/examples/grotto/preview/objects-x3.png) · [水面遮罩](pixel-art/examples/grotto/preview/water.png)
+![Coral Sunset, Blue Lagoon, Cherry Mist, and Neon Voyage in 64 colors each](pixel-art/examples/whaleport/preview/full.png)
 
-![伞藻和矿灯照亮瀑布两侧的栈台，水面映出光点和绞盘](pixel-art/examples/grotto/preview/effect-x3.png)
+![PICO-8 Arcade, Woodcut, Amber Dusk, and Pocket in 16, 12, 8, and 4 colors](pixel-art/examples/whaleport/preview/limited.png)
 
-底稿为 384×216 像素，16 PPU，每格 8×8。采用 Paleto 的 [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins) 母盘（CC0）。依据[摆放表](pixel-art/examples/grotto/map.json)逐件合成，浮标、石柱和水草会遮住后方的水面。
+Each of the [eight GPL files](pixel-art/examples/whaleport/palettes/) has 64 slots. The limited palettes assign several slots to the same RGB value. Palette 05 uses the 16 [PICO-8 colors](pixel-art/palettes/classic/pico-8.gpl). The other seven were made for this scene.
 
-局部发光取自藻丝和黄铜灯芯的亮色位。倒影采样发光后的画面，沿水线按整像素扰动。可关闭「水波动画」停在当前画面，按住空格查看原图。单件切换「浅潭」看倒影，切换透明或灰底检查投影与接触 AO。预览效果会增加混合色，严格限色时使用[原寸底稿](pixel-art/examples/grotto/preview/scene.png)。
+![Forty sprites including nautical tools, supplies, market goods, dockside props, and residents](pixel-art/examples/whaleport/preview/objects-x4.png)
 
-## 屋顶种子铺 · 2∶1 等距
+The [transparent sheet](pixel-art/examples/whaleport/preview/coral/objects.png) measures 256 × 160, with eight columns and five rows of 32 × 32 cells. All eight palettes share a [manifest](pixel-art/examples/whaleport/preview/atlas.json). Each `rect` gives x, y, width, and height from the top left. Each `anchor_px` is local to its cell. The background above is for display only.
 
-**[在 Three.js 中打开种子铺](pixel-art/viewer/index.html#seedshop)** · [原色底稿](pixel-art/examples/seedshop/preview/scene.png) · [物件一览](pixel-art/examples/seedshop/preview/objects-x3.png) · [透明图集](pixel-art/examples/seedshop/preview/objects.png) · [切片表](pixel-art/examples/seedshop/preview/atlas.json)
+See [eight small compositions](pixel-art/examples/whaleport/preview/studies.png) and a [sprite comparison](pixel-art/examples/whaleport/preview/samples.png) with palettes 01–08 from top to bottom. After editing [props](pixel-art/examples/whaleport/objects/) or [scenery](pixel-art/examples/whaleport/scenery/), draw them back to front in the listed order.
 
-![温室窗光穿过垂藤，落在育苗架和玻璃罩旁的杉木桌面](pixel-art/examples/seedshop/preview/effect-x3.png)
+</details>
 
-场景为 448×352 像素，32 PPU。6×6 格木地板由三种 64×32 菱形瓦片铺成。底稿使用 PineappleOnPizza 的 [Pear36](https://lospec.com/palette-list/pear36) 色盘。打开网格看地板的斜轴，再切到「图集」核对 29 件素材各自的边界。
+<details>
+<summary>Rooftop Seed Shop · A 2∶1 isometric greenhouse with 29 assets</summary>
 
-在「方向投影」中调整光源方位和投影长度，观察左窗的光斑如何从木地板移到桌面和柜顶。单独关闭「温室窗光」「方向投影」或「接触 AO」就能检查各自的影响。按住空格可查看当前配色的无光影底稿。没有 WebGL 2 时，Canvas 2D 保留窗格投光、投影和接触 AO，省略光束散射。
+[Open the shop](https://isakwong.github.io/code-pixel-art/#seedshop) · [Original PNG](pixel-art/examples/seedshop/preview/scene.png) · [All props](pixel-art/examples/seedshop/preview/objects-x3.png) · [Transparent sheet](pixel-art/examples/seedshop/preview/objects.png) · [Frames and anchors](pixel-art/examples/seedshop/preview/atlas.json)
 
-## 直接在浏览器看效果
+![Light filters through vines onto a cedar workbench beside a seedling rack and a glass cloche](pixel-art/examples/seedshop/preview/effect-x3.png)
 
-下载完整目录后双击 [pixel-art/viewer/index.html](pixel-art/viewer/index.html)。本地自带 Three.js 和范例数据，无需安装 Node 或启动服务器。
+The 448 × 352 scene uses 32 PPU and PineappleOnPizza’s [Pear36](https://lospec.com/palette-list/pear36) palette. Three 64 × 32 diamond tiles form a 6 × 6 wooden floor. Toggle the grid to inspect the axes, then switch to Atlas (图集) to check the bounds of all 29 assets.
 
-![Three.js 预览页，左侧是夜猫街与素材栏，右侧是色盘、城市光影和场景提示词](pixel-art/viewer/preview.png)
+Change the light angle and shadow length to see the window pattern move across the floor, table, and cabinets. Toggle window lighting, shadows, and contact AO separately. Hold Space to see the current palette without lighting. The Canvas 2D fallback retains the window pattern, shadows, and contact AO and omits light scattering.
 
-- 在场景和单件精灵间切换，也能把自己的 PNG 拖入页面试画。导入只在本机处理，支持边长不超过 2048 px 的 PNG。单件可以切换场景地面、透明和灰色背景。
-- 鲸跃港的主场景、局部范例和图集保留原画的光影。选择「图集」可按 32 像素网格查看、导出透明 PNG。选择「精灵」可在沙地上单独调试投影。
-- 用光源方位、长度和强度控制方向投影。接触 AO 按精灵底部轮廓向外衰减，可单独调整半径和强度。按住空格或「按住对比」暂时关闭两者。示例底图移除了静态阴影，平面瓦片和水面装饰不参与投影。
-- 导出 PNG 包含当前背景和光影，使用预览画布的原生像素，不包含网格和界面。单件画布为投影预留了空间。程序模拟的地面光影适合美术对照，实际效果还要在目标引擎复核。
+</details>
 
-[色盘目录](pixel-art/palettes/README.md) 收录了 Lospec 和 Aseprite 的 50 套原盘。林溪示例额外为 ENDESGA 32、AAP-64、Apollo、Lospec500、Resurrect 64 和 Sweetie 16 整理了 55 个对应色位。林溪下拉列表中的「映射」可以用同名的[场景 GPL](pixel-art/examples/woodland/palettes/) 复现。「近似换色」按 RGB 距离选色，适合快速挑选风格。外部 PNG 只有成品颜色，无法识别材质。
+<details>
+<summary>Woodland Cottage · Top-down tiles, day and night, and selective recoloring</summary>
 
-修改示例 PixelSpec、布局或 GPL 后，从本目录运行 `python pixel-art/viewer/pack.py` 更新离线数据。日常看图无需重新打包。
+![A wooden bridge crosses a stream on the path to a red-roofed cottage](pixel-art/examples/woodland/preview/scene-x4.png)
 
-## 生成示例
+[Woodland Cottage](https://isakwong.github.io/code-pixel-art/#woodland) combines 16 × 16 tiles and 20 props and decorations on a 20 × 12 grid. See the [320 × 192 original](pixel-art/examples/woodland/preview/scene.png), [tiles](pixel-art/examples/woodland/tiles/), [props](pixel-art/examples/woodland/objects/), and [map](pixel-art/examples/woodland/map.json).
 
-在本目录使用 Python 3.10+ 运行。需要 Pillow 和 NumPy，运行示例无需安装游戏引擎或 Aseprite。
+![Full night palette on the left and autumn leaves on the right](pixel-art/examples/woodland/preview/swaps.png)
 
-```text
+The [night palette](pixel-art/examples/woodland/palettes/night.gpl) replaces all 55 slots and warms the windows. On the right, `leaves=maple` changes only broadleaf trees and shrubs. Pine needles, water, lilies, and roofs keep their colors. Download the [night](pixel-art/examples/woodland/preview/night.png) or [maple](pixel-art/examples/woodland/preview/maple.png) PNG at native size.
+
+The [catalog](pixel-art/palettes/README.md) includes 50 master palettes from Lospec and Aseprite. The woodland scene also includes [55-slot mappings](pixel-art/examples/woodland/palettes/) for ENDESGA 32, AAP-64, Apollo, Lospec500, Resurrect 64, and Sweetie 16. Mapped presets (映射) reproduce the matching GPL file. Approximate recoloring (近似换色) uses RGB distance. Imported PNGs contain no material information.
+
+</details>
+
+## Generate the scenes
+
+Run these commands from the repository root with Python 3.10 or later. Install Pillow and NumPy once, then choose a scene. Use a fresh output path for each run. You can generate the files without Aseprite or a game engine installed.
+
+```sh
 python -m pip install -r pixel-art/requirements.txt
 python pixel-art/examples/neonroof/scene.py --out demo/neonroof
+python pixel-art/examples/grotto/scene.py --out demo/grotto
 python pixel-art/examples/woodland/scene.py --out demo/woodland
 python pixel-art/examples/whaleport/scene.py --out demo/whaleport
-python pixel-art/examples/grotto/scene.py --out demo/grotto
 python pixel-art/examples/seedshop/scene.py --out demo/seedshop
 ```
 
-夜猫街和天台黑猫的原图、图集及对照图在 `demo/neonroof/preview/`。每个色盘的整景源稿保存在 `demo/neonroof/sources/<色盘名>/`，分别为 `scene.aseprite` 和 `roof.aseprite`。每个部件还保留了内部图层，例如 `demo/neonroof/sources/moon/cat/city/01/source.aseprite`。
+- **Night Cat Street** writes images, sheets, and palette comparisons to `demo/neonroof/preview/`. Each `demo/neonroof/sources/<palette>/` contains `scene.aseprite` and `roof.aseprite`. Individual files such as `demo/neonroof/sources/moon/cat/city/01/source.aseprite` retain their internal layers.
+- **Blue Algae Grotto** writes the scene and water mask to `demo/grotto/scene.png` and `demo/grotto/water.png`. Find layered files in `demo/grotto/sources/<asset>/cavern/01/source.aseprite`.
 
-蓝藻钟乳洞的底稿和水面遮罩在 `demo/grotto/scene.png` 和 `demo/grotto/water.png`，分层源稿在 `demo/grotto/sources/<素材名>/cavern/01/source.aseprite`。
+<details>
+<summary>More output paths, map editing, and recoloring commands</summary>
 
-屋顶种子铺的可编辑整景在 `demo/seedshop/sources/scene.aseprite`，独立源稿在 `demo/seedshop/sources/<素材名>/solarium/01/source.aseprite`。编辑[摆放表](pixel-art/examples/seedshop/map.json)后重新生成，可同时更新图集、窗格遮罩与各表面的受光高度。
+**Rooftop Seed Shop** saves the full scene in `demo/seedshop/sources/scene.aseprite` and individual sprites under `demo/seedshop/sources/<asset>/solarium/01/source.aseprite`. Edit the [layout](pixel-art/examples/seedshop/map.json) and regenerate to update the atlas, window mask, and surface heights used for lighting.
 
-鲸跃港的场景、图集和切片表在 `demo/whaleport/preview/`，每套色盘的八张小场景在 `studies/<色盘名>/`。分层源稿、单件 PNG 和报告保存在 `sources/<色盘名>/<素材名>/`，例如 `sources/neon/cat/harbor/01/source.aseprite`。
+**Whale Port** saves scenes, atlases, and the manifest in `demo/whaleport/preview/`. Under `demo/whaleport/`, find the eight studies for each palette in `studies/<palette>/` and layered files, PNGs, and reports in `sources/<palette>/<asset>/`. One example is `sources/neon/cat/harbor/01/source.aseprite`.
 
-打开 `demo/woodland/day/scene-x4.png` 和 `demo/woodland/swaps.png`。三套成图在 `day`、`night`、`maple` 下。每个物件目录中都有独立 PNG、可编辑的分层源稿和报告，例如 `day/cottage/forest/01/source.aseprite`。重复执行时请换一个新输出目录。
+**Woodland Cottage** writes `demo/woodland/day/scene-x4.png` and `demo/woodland/swaps.png`. The `day`, `night`, and `maple` folders hold individual PNGs, layered sources such as `day/cottage/forest/01/source.aseprite`, and reports.
 
-- 改布局时编辑 [map.json](pixel-art/examples/woodland/map.json)。`ground` 每个字符是一个格点，`.` 为草地，`+` 为小路，`~` 为水面。[拼装脚本](pixel-art/examples/woodland/scene.py)从左上角顺时针以 1、2、4、8 编码四角，选择对应的 16×16 过渡瓦片。
-- 摆放物件时在 `objects` 填写锚点的原图像素坐标，左上为原点，向右、向下为正。脚本按锚点高度从后向前绘制。造型、图层和锚点见 [小屋](pixel-art/examples/woodland/objects/cottage.pixelspec.json)、[木桥](pixel-art/examples/woodland/objects/bridge.pixelspec.json)和[橡树](pixel-art/examples/woodland/objects/oak.pixelspec.json)。
-- 想看单件换色时，从下面两条命令选一条。全局换色也能和局部换色组合。配置规则见[主题与材质](pixel-art/references/project.md)。
+- Edit [map.json](pixel-art/examples/woodland/map.json) to change the layout. In `ground`, each character marks a grid point. Use `.` for grass, `+` for a path, and `~` for water. The [scene script](pixel-art/examples/woodland/scene.py) assigns the four corners weights of 1, 2, 4, and 8 clockwise from the top left to select a 16 × 16 transition tile.
+- Set `objects` anchors in native pixels from the top left, with x increasing rightward and y downward. The script sorts objects by anchor height. Inspect the [cottage](pixel-art/examples/woodland/objects/cottage.pixelspec.json), [bridge](pixel-art/examples/woodland/objects/bridge.pixelspec.json), and [oak](pixel-art/examples/woodland/objects/oak.pixelspec.json) to see shapes, layers, and anchors.
+- Try one of the commands below to recolor leaves or replace the entire cottage palette. Both methods can be combined. See [Projects and materials](pixel-art/references/project.md).
 
-```text
+```sh
 python pixel-art/scripts/pixel_art.py draw pixel-art/examples/woodland/objects/oak.pixelspec.json --project pixel-art/examples/woodland --material leaves=maple --out demo/oak
 python pixel-art/scripts/pixel_art.py draw pixel-art/examples/woodland/objects/cottage.pixelspec.json --project pixel-art/examples/woodland --palette pixel-art/examples/woodland/palettes/night.gpl --out demo/cottage
 ```
 
-## 在自己的项目中使用
+</details>
 
-将整个 [pixel-art](pixel-art/) 目录复制到 Agent 的技能目录，例如项目内的 `.codex/skills/pixel-art` 或 `.claude/skills/pixel-art`。保留其中的 `vendor/` 和许可文件。下例在新目录初始化一套项目配置和两个主题。
+After editing the bundled PixelSpecs, layouts, or GPL files, run `python pixel-art/viewer/pack.py` from the repository root to rebuild local viewer data. GitHub Pages serves the published preview from the `gh-pages` branch.
 
-```text
+## Use the skill in your project
+
+Copy the entire [pixel-art folder](pixel-art/) to your agent’s skills directory, such as `.codex/skills/pixel-art` or `.claude/skills/pixel-art` in your project. Keep `vendor/` and its licenses.
+
+Both languages use the same `$pixel-art` entry point. [SKILL.md](pixel-art/SKILL.md) is the default and directs Chinese requests to the [Simplified Chinese guide](pixel-art/SKILL.zh-CN.md). For Chinese labels in the skill picker, copy the contents of [openai.zh-CN.yaml](pixel-art/agents/openai.zh-CN.yaml) into [openai.yaml](pixel-art/agents/openai.yaml) in your installed copy.
+
+Create a fresh art directory with two themes.
+
+```sh
 python pixel-art/scripts/pixel_art.py init --project demo/Art --ppu 16 --tile-size 16 16 --theme tower --theme harbor
 python pixel-art/scripts/pixel_art.py check --project demo/Art
 ```
 
-两个主题默认共用材质。将 [wood.json](pixel-art/examples/wood.json) 复制到 `demo/Art/themes/harbor/materials/wood.json`，就能用同一份[宝箱动画](pixel-art/examples/chest.pixelspec.json)对比两个主题的木材。已有项目直接读 [SKILL.md](pixel-art/SKILL.md) 和[绘制工作流](pixel-art/references/workflow.md)。
+Both themes initially inherit the same materials. Copy [wood.json](pixel-art/examples/wood.json) to `demo/Art/themes/harbor/materials/wood.json` and render the [chest animation](pixel-art/examples/chest.pixelspec.json) to compare the two woods. For an existing project, start with the [skill guide](pixel-art/SKILL.md) and [drawing workflow](pixel-art/references/workflow.md).
 
-```text
+```sh
 python pixel-art/scripts/pixel_art.py draw pixel-art/examples/chest.pixelspec.json --project demo/Art --theme tower --theme harbor --out demo/chest
 python -m unittest discover -s pixel-art/tests
 ```
 
-## 素材与工具来源
+## Credits
 
-林溪小屋的图形由随附 PixelSpec 绘制。[日间盘](pixel-art/examples/woodland/palettes/day.gpl)和[夜景盘](pixel-art/examples/woodland/palettes/night.gpl)按材质配对，分别取用 Paleto 在 Lospec 发布的 [Fantasy RPG](https://lospec.com/palette-list/fantasy-rpg) 和 [Deep Sea](https://lospec.com/palette-list/deep-sea) 中的部分颜色。作者将两套原始色盘标为 CC0。其余色阶为本场景调配。
+The bundled PixelSpecs draw Woodland Cottage. Its [day](pixel-art/examples/woodland/palettes/day.gpl) and [night](pixel-art/examples/woodland/palettes/night.gpl) palettes pair material slots and use selected colors from Paleto’s [Fantasy RPG](https://lospec.com/palette-list/fantasy-rpg) and [Deep Sea](https://lospec.com/palette-list/deep-sea) palettes on Lospec. The author released both source palettes under CC0. The remaining ramps were made for the scene.
 
-随附的 codeart2d 源码来自 [Agent Sprite Forge v0.7.0](https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d)，见[来源说明](pixel-art/vendor/codeart2d/ORIGIN)和 [MIT 许可](pixel-art/vendor/codeart2d/LICENSE)。
+The bundled codeart2d source comes from [Agent Sprite Forge v0.7.0](https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d). See its [origin](pixel-art/vendor/codeart2d/ORIGIN) and [MIT license](pixel-art/vendor/codeart2d/LICENSE).
 
-预览使用 [Three.js r180](pixel-art/vendor/three/ORIGIN)，随附 [MIT 许可](pixel-art/vendor/three/LICENSE)。第三方色盘的作者和来源见[色盘目录](pixel-art/palettes/README.md)，各自的授权独立于工具代码。
+The viewer uses [Three.js r180](pixel-art/vendor/three/ORIGIN) under the [MIT license](pixel-art/vendor/three/LICENSE). See the [palette catalog](pixel-art/palettes/README.md) for individual credits, sources, and redistribution terms.

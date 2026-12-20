@@ -1,31 +1,33 @@
-# 从形状到同屏评审
+# Drawing and reviewing pixel art
 
-## 看标杆
+**English** · [简体中文](art.zh-CN.md)
 
-打开用户指定的参考、项目同类定稿和目标地面。选择与目标视角、用途、显示比例最接近的样本。标记可见主体的像素宽高、落脚点、前后遮挡和最亮处。保留实际尺寸差异。角色与物件并排放置后再决定比例。区分可复用的自有素材与仅供观察的外部参考。
+## Choose reference art
 
-## 分阶段绘制
+Open the user’s references, approved art of the same kind, and the intended ground or background. Choose examples closest to the target camera angle, use, and display scale. Measure the visible subject in pixels. Identify the contact point, overlaps, and brightest area. Preserve real size differences. Compare props and characters side by side before settling on proportions. Keep reusable project art separate from external references used for observation.
 
-1. **剪影**。用实心块先画外形。检查负形、缺口、握点、足底、入口等关键特征。缩回 1× 仍能认出物件再加细节。
-2. **面与视角**。按项目视角确定中轴、顶面和立面。箱体检查平行边和转角，圆口检查远近边缘，角色先看头身、重心、肢体朝向。俯视道具与正立面建筑可以采用不同规则。
-3. **平涂**。每个表面选自己的材质本色。让主体、辅材和视觉焦点形成主次，近邻物件共用同类材质。要表现形状先调整大色块占比。
-4. **明暗**。大面分亮暗，搭接处留短遮蔽，复核独立阴影或环境遮蔽是否重复压暗。用灰度检查剪影、近远面和凹口。运行时生成轮廓的项目保留内部结构线，源稿避免重复外圈。
-5. **材质**。石面保留宽块，转角集中缺口。金属用短亮带紧邻暗槽。木纹顺结构，纸张转折落在页叠和折口，釉面反射断开。把无意义的高频碎点并回相邻颜色，保留眼神光、铆钉等有含义的小点。
-6. **拆件**。同物件用图层保留结构与遮挡。需要独立运动、复用、材质、状态或排序的部件可单独输出。例如火盆后沿、火苗、前沿分别处理，让火苗根部被前沿遮住。只对运动部分做动画，静态主体不反复烘焙。交付组件时记录相对锚点、像素偏移与绘制顺序。
+## Build the image in stages
 
-## 动画
+1. **Silhouette.** Block in a solid shape. Check negative space, notches, grips, soles, and entrances. Confirm the object reads at 1× before adding detail.
+2. **Planes and perspective.** Establish the centerline, top, and facing planes from the project camera. Check parallel edges and corners on boxes and the near and far rims of round openings. For characters, establish head-to-body ratio, balance, and limb direction. Overhead props and front-facing buildings may follow different conventions.
+3. **Flat colors.** Choose a material base for each surface. Establish a clear subject, supporting materials, and focal point. Share materials across neighboring props. Adjust the size of the main color shapes to clarify form.
+4. **Light and shade.** Separate lit and shaded planes. Use short occlusion marks at overlaps. Check whether a shadow layer or runtime AO darkens the same area twice. In grayscale, inspect the silhouette, depth, and recesses. When the engine draws outlines, retain internal structure lines and leave the outer contour to the engine.
+5. **Material cues.** Keep broad stone faces and chip the corners. Place short metal highlights beside dark grooves. Follow the grain of wood, mark folds and page stacks on paper, and break up reflections on glaze. Merge distracting specks into neighboring clusters. Keep small details with a purpose, such as eye highlights or rivets.
+6. **Separate parts.** Use layers for structure and occlusion. Export parts separately when they require independent movement, reuse, materials, states, or draw order. For a brazier, place the flame between the back and front rims so the front rim covers its base. Animate just the moving parts and reuse the static body. Record relative anchors, pixel offsets, and draw order for the delivered components.
 
-沿用定稿朝向与比例。先画接触、预备、释放、回落等关键姿势，再分配停留时长和过渡帧。固定接地点，检查脚滑与挂件漂移。逐一看相邻帧、极端帧、循环接缝和真实速度。动画中的命中时刻、预警范围与实际玩法核对。只看过帧表就标明节奏尚未复核。
+## Animation
 
-## 验收与局部迭代
+Keep the approved facing direction and proportions. Draw contact, anticipation, release, and recovery poses first. Assign hold times and in-betweens next. Lock contact points and watch for sliding feet or drifting attachments. Inspect adjacent frames, extremes, the loop seam, and playback at the intended speed. Check hit timing and telegraph coverage against gameplay. If you inspected only a frame sheet, say that playback timing remains unverified.
 
-| 现象 | 优先处理 |
+## Review and iterate
+
+| What you see | What to check first |
 |---|---|
-| 只有放大才看得懂 | 剪影、部件比例、负形 |
-| 平涂清楚，细化后发脏 | 减少等距刻线与碎点，合并明度接近的面 |
-| 单层好看，合图失去焦点 | 从最上层逐一隐藏，定位压住识别部位的结构 |
-| 同屏显得不像一套 | 核对像素密度、视角、光向、轮廓轻重和亮点面积 |
-| 瓦片出现网格或亮线 | 按原寸连铺，检查重复边、内外角和接缝处的明暗 |
-| 角色动画闪烁 | 对齐锚点，看轮廓跳动、对称翻转和受光位置 |
+| The object reads only when enlarged | Silhouette, proportions, and negative space |
+| Flat colors read well but details look muddy | Reduce evenly spaced lines and specks. Merge planes with similar values. |
+| Layers look good in isolation but the focal point disappears | Hide layers from the top down until the obscured feature returns. |
+| Assets look inconsistent together | Pixel density, perspective, light direction, contour weight, and highlight area |
+| Tiles form a visible grid or bright seams | Repeat at native size. Inspect repeating borders, inside and outside corners, and values across seams. |
+| Animation flickers | Align anchors. Check contour jumps, mirrored poses, and highlight positions. |
 
-用同一背景、机位和邻件做改前改后对照。1× 看识别度，放大看台阶、色簇和接缝。优先修复最早出问题的步骤，勿用光效掩盖结构问题。数字检查通过后还要实际看图。
+Compare before and after on the same background with the same camera and neighboring assets. Judge readability at 1×. Enlarge to inspect stair steps, clusters, and seams. Fix the first stage where the issue appears before adding effects. Review the image visually after numeric checks pass.

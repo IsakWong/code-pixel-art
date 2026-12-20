@@ -1,0 +1,4 @@
+interface:
+  display_name: "code-pixel-art 像素美术"
+  short_description: "初始化多主题像素美术项目，绘制瓦片、物件和动画，支持整套色盘与单独材质换色"
+  default_prompt: "使用 $pixel-art 按项目主题制作像素精灵，交付分层源稿和原寸对照。"
