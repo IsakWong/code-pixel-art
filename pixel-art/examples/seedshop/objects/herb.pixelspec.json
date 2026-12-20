@@ -1,0 +1,61 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "herb",
+  "canvas": [22,26],
+  "anchor_px": [11,23],
+  "palette": {
+    "1": "@clay.occlusion",
+    "2": "@wood.occlusion",
+    "4": "@wood.base",
+    "6": "@wood.accent1",
+    "a": "@clay.shadow",
+    "e": "@clay.base",
+    "o": "@clay.accent1",
+    "T": "@leaf.occlusion",
+    "l": "@leaf.highlight",
+    "L": "@leaf.accent1",
+    "g": "@leaf.base",
+    "t": "@leaf.shadow"
+  },
+  "layers": [
+    {
+      "name": "育苗盆", "z": 0, "origin": [3,12],
+      "rows": [
+        "...1111111111...",
+        "..166666666661..",
+        ".16611111111661.",
+        "1611111141411161",
+        "1611222242221161",
+        "1612222242222161",
+        "1a662222222266a1",
+        "1aa6666666666aa1",
+        "1aaaaaaaaaaaaaa1",
+        ".1aaaaaaaaaaaa1.",
+        "..1aaaaaaaaaa1..",
+        "...1e66ooeee1...",
+        "...1eooooeee1...",
+        "....1ooooee1...."
+      ]
+    },
+    {
+      "name": "小苗", "z": 1, "origin": [1,3],
+      "rows": [
+        ".........T..........",
+        "......TTTlT.........",
+        ".TTT.TlllLT.........",
+        "TLLLTTglllLT........",
+        "TlllLLglgllT........",
+        ".TglllLggglTTTT..TT.",
+        ".TgglgllgggtLllTTllT",
+        "..TglgggTggLllgLLllT",
+        "...TgglgtTLlllgllgT.",
+        "....TtggtTglggggTT..",
+        ".....TttttglgtggT...",
+        "......TtTtggggtT....",
+        ".......TTttttTT.....",
+        ".......TTtTTT.......",
+        "........TTT........."
+      ]
+    }
+  ]
+}

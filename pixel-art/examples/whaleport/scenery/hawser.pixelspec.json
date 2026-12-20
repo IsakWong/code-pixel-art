@@ -1,0 +1,27 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "hawser",
+  "canvas": [32, 9],
+  "anchor_px": [0, 1],
+  "palette": {
+    "k": "@slate.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "U": "@wood.accent1"
+  },
+  "layers": [
+    {
+      "name": "麻绳", "z": 0, "origin": [0, 0],
+      "rows": [
+        "kk.............................k",
+        "BUkk.........................kkU",
+        "BmUUkkk...................kkkUUm",
+        "kkmmBUUkkkk...........kkkkUUBmmk",
+        "..kkBmmUBUUkkkkkkkkkkkUUBUmmBkk.",
+        "....kkkmBmmUBUUUBUUUBUmmBmkkk...",
+        ".......kkkkmBmmmBmmmBmkkkk......",
+        "...........kkkkkkkkkkk.........."
+      ]
+    }
+  ]
+}

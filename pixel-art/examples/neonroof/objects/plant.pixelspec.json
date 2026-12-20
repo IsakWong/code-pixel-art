@@ -1,0 +1,69 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "plant",
+  "canvas": [48, 48],
+  "anchor_px": [24, 46],
+  "palette": {
+    "k": "@steel.occlusion",
+    "q": "@steel.shadow",
+    "E": "@steel.accent1",
+    "b": "@brick.occlusion",
+    "B": "@brick.shadow",
+    "m": "@brick.base",
+    "s": "@brick.highlight",
+    "t": "@brick.accent3",
+    "r": "@amber.occlusion",
+    "a": "@amber.accent1",
+    "l": "@pink.base",
+    "y": "@pink.accent1",
+    "g": "@leaves.occlusion",
+    "G": "@leaves.shadow",
+    "v": "@leaves.base"
+  },
+  "layers": [
+    {
+      "name": "木箱", "z": 0, "origin": [3, 34],
+      "rows": [
+        "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "bsttttttttttttttttttttttttttttttttttttttsb",
+        "bssssssssssssssssssssssssssssssssssssssssb",
+        "bssssssssssssssssssssssssssssssssssssssssb",
+        "bbbqbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbqbbbbbb",
+        ".kBEBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBEBBBBk.",
+        ".kmqmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmqmmBBk.",
+        ".kBqBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBqBBBBk.",
+        ".kBqBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBqBBBBk.",
+        ".kBqBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBqBBBBk.",
+        ".kmqmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmqmmBBk.",
+        ".kBqBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBqBBBBk.",
+        ".kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk."
+      ]
+    },
+    {
+      "name": "花叶", "z": 1, "origin": [3, 14],
+      "rows": [
+        ".......................lll...............",
+        "......................llyyl..............",
+        "......................lllllrr............",
+        "..gvvgvv.....lll......lllalrr......gvv...",
+        "gggggggggg..llyylGvv..rlllrrr....ggggggg.",
+        "gggggggggg..lllllrrGGG..rrrv....gggggggg.",
+        "gggggggggggglllalrrvvG.gggggggggggggggggG",
+        "ggglllgggggGrlllrrrGGGGgggggglllggGgggGGG",
+        "ggllyylggGvgggrrrgGGGGGgggggllyylgGlllGGG",
+        ".glllllrrlllggggggGGGGG..ggglllllrllyyl..",
+        ".glllalrllyylgggggGGG.....g.lllalrlllllrr",
+        ".grlllrrlllllrrgg..lll...g..rlllrrlllalrr",
+        "..ggrrrglllalrrgg.llyyl..g...grrrGrlllrrr",
+        "ggggggggrlllrrrggglllllrrg.ggggGvvvvrrr..",
+        "ggggggggggrrrggggglllalrrg.ggGGGGGGgGGg..",
+        "ggggggggggggggggggrlllrrrg.ggGGGGGGgGGg..",
+        "..ggg.ggggggggvgvvggrrrggg...GGGGGGgGGg..",
+        "...gggggggggggggggGGgggGG...g..GGGgg..g..",
+        "...gggggg.ggggggggggGGggg...g.g..gg....g.",
+        "...ggg.gg.ggggggggggggggg..g..g..ggg...g.",
+        "...ggg.gg.ggggggggggggggg..g.gg..ggg...g."
+      ]
+    }
+  ]
+}

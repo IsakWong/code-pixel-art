@@ -1,0 +1,95 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "satchel",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "Y": "@lamp.shadow",
+    "j": "@lamp.base",
+    "g": "@grass.shadow",
+    "G": "@grass.base",
+    "N": "@ocean.shadow",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight",
+    "C": "@ocean.accent1"
+  },
+  "layers": [
+    {
+      "name": "包体", "z": 0, "origin": [3, 4],
+      "rows": [
+        "...........kkkk...........",
+        "..........kbbbbk..........",
+        ".........kbbbbbbk.........",
+        ".........kbbkkbbk.........",
+        "........kbbk..kbbk........",
+        "........kbbk..kbbk........",
+        "...kkkkkkkkkkkkkkkkkkkk...",
+        "..kBBBBBBBBBBBBBBBBBBBBk..",
+        "..kBBBBBBBBBBBBBBBBBBBBk..",
+        "..kBBBBBBBBBBBBBBBBBBBBk..",
+        "..kBBBBBBBBBBBBBBBBBBBBk..",
+        "..kBBBBBBBBBBBBBBBBBBBBk..",
+        "..kBBBggggggggggggggBBBk..",
+        "..kBBBggggggggggggggBBBk..",
+        "..kBBBggggggggggggggBBBk..",
+        ".kkBBBggggggggggggggBBBkk.",
+        "kmmmmmggggggggggggggmmmmmk",
+        "kmmmmmGGGGGGGGGGGGGGmmmmmk",
+        "kmmmmmGGGGGGGGGGGGGGmmmmmk",
+        "kmmmmmGGGGGGGGGGGGGGmmmmmk",
+        "kmmmmmGGGGGGGGGGGGGGmmmmmk",
+        "kmmmmmGGGGGGGGGGGGGGmmmmmk",
+        "kmmmmmGGGGGGGGGGGGGGmmmmmk",
+        "kmmmmmGGGGGGGGGGGGGGmmmmmk",
+        "kmmmmmggggggggggggggmmmmmk",
+        ".kkBBBggggggggggggggBBBkk.",
+        "...kkkkkkkkkkkkkkkkkkkk..."
+      ]
+    },
+    {
+      "name": "绑带", "z": 1, "origin": [7, 10],
+      "rows": [
+        "...bbb......bbb...",
+        "...bub......bub...",
+        "...bub......bub...",
+        "bbbbubbbbbbbbubbbb",
+        "bUUbubUUUUUUbubUmb",
+        "bmmbubmmmmmmbubmmb",
+        "bmmbubmmmmmmbubmmb",
+        "bmmbubmmmmmmbubmmb",
+        "bBBbubBBBBBBbubmmb",
+        "bbbjYUbbbbbbjYUbbb",
+        "...bub......bub...",
+        "...bBb......bBb...",
+        "...bbb......bbb...",
+        "....bbbbbbbbbb....",
+        "....buuuuuuuub....",
+        "....bmmmNmmmmb....",
+        "....bmmmmmmmmb....",
+        "....bmmmmmmmmb....",
+        "....bmmmmmmmmb....",
+        "....bbbbbbbbbb...."
+      ]
+    },
+    {
+      "name": "睡垫", "z": 2, "origin": [2, 6],
+      "rows": [
+        "...kkk....................",
+        "..kNNNkkkkkkkkkkkkkkkkkkk.",
+        ".kNcccNxxBBBxxxxxxBBBxxxxk",
+        "kNcNNNcNCmmCCCCCCCmmCCCCxk",
+        "kNcNNNcNxmmxxxxxxxmmxxxxxk",
+        "kNcNNNcNxmmxxxxxxxmmxxxxxk",
+        ".kNcccNxxmmxxxxxxxmmxxxxxk",
+        "..kNNNkkkkkkkkkkkkkkkkkkk.",
+        "...kkk...................."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "kitten",
+  "canvas": [48, 48],
+  "anchor_px": [24, 46],
+  "palette": {
+    "k": "@steel.occlusion",
+    "s": "@brick.highlight",
+    "r": "@amber.occlusion"
+  },
+  "layers": [
+    {
+      "name": "尾巴", "z": 0, "origin": [19, 40],
+      "rows": [
+        ".............k.",
+        "............kkk",
+        "............kk.",
+        "k..........kk..",
+        "kkk.......kkk..",
+        "..kkkk...kkk...",
+        ".....kkkkk.....",
+        ".......k......."
+      ]
+    },
+    {
+      "name": "背影", "z": 1, "origin": [16, 29],
+      "rows": [
+        ".k........k",
+        ".kk......sk",
+        ".kkk....ksk",
+        ".kkkkkkkksk",
+        ".kkkkkkkksk",
+        ".kkkkkkkksk",
+        ".kkkkkkkksk",
+        "..kkkkkksk.",
+        "..kkkkkskk.",
+        "...rrrrrk..",
+        "..kkkkkks..",
+        "..kkkkkks..",
+        ".kkkkkkkks.",
+        "kkkkkkkkks.",
+        "kkkkkkkkkk.",
+        "kkkkkkkkkk.",
+        "kkkkkkkkkkk",
+        "kkkkkkkkkkk"
+      ]
+    }
+  ]
+}

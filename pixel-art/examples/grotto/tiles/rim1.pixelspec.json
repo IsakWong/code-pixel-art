@@ -1,0 +1,33 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "rim1",
+  "canvas": [8,8],
+  "anchor_px": [0,0],
+  "palette": {
+    "0": "@rock.occlusion",
+    "1": "@rock.shadow",
+    "2": "@rock.base",
+    "3": "@rock.highlight",
+    "4": "@rock.accent1",
+    "5": "@rock.accent2",
+    "6": "@rock.accent3",
+    "7": "@algae.base",
+    "8": "@algae.highlight",
+    "j": "@algae.occlusion"
+  },
+  "layers": [
+    {
+      "name": "藻石横切", "z": 0, "origin": [0,0],
+      "rows": [
+        "87888788",
+        "76677656",
+        "554j5555",
+        "33333434",
+        "23311233",
+        "11121212",
+        "00121111",
+        "..111001"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "poppies",
+  "canvas": [17,12],
+  "anchor_px": [8,11],
+  "palette": {
+    "5": "@roof.shadow",
+    "6": "@roof.base",
+    "7": "@roof.highlight",
+    "8": "@roof.accent1",
+    "Z": "@light.highlight",
+    "l": "@grass.shadow",
+    "f": "@undergrowth.base",
+    "k": "@grass.occlusion",
+    "h": "@undergrowth.accent1"
+  },
+  "layers": [
+    {
+      "name": "野花", "z": 0, "origin": [1,0],
+      "rows": [
+        ".....77Z.......",
+        ".78..676..7Z7..",
+        "8677..5...676..",
+        ".56...l.f..5...",
+        ".kl.f.lf...l.hl",
+        "f.l..fk..7Z7lf.",
+        ".fl..llf.667l..",
+        "..k.l.kl..5l...",
+        ".ll..l..flkf...",
+        "........lk.....",
+        ".........l....."
+      ]
+    }
+  ]
+}

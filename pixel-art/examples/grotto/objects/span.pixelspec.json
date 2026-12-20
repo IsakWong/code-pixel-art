@@ -1,0 +1,48 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "span",
+  "canvas": [56,21],
+  "anchor_px": [0,3],
+  "palette": {
+    "1": "@rock.shadow",
+    "o": "@brass.occlusion",
+    "D": "@brass.shadow",
+    "B": "@brass.highlight",
+    "C": "@brass.base"
+  },
+  "layers": [
+    {
+      "name": "支架", "z": 0, "origin": [4,4],
+      "rows": [
+        "ooooo.....................................ooooo",
+        "oDDoo.....................................oDDoo",
+        "oDDoo...........Doo...........Doo.........oDDoo",
+        "oDDoo.........DDooo...........oDDoo.......oDDoo",
+        "oDDoo........Dooooo...........oooDoo......oDDoo",
+        "oDDoo.......Dooooo.............oooDoo.....oDDoo",
+        "oBBBo.....DDoooo.................ooDDoo...oBBBo",
+        "11111....Dooooo...................oooDoo..11111",
+        "11111..DDooooo.....................oooDDoo11111",
+        "oDDoo.Dooooo.........................oooDooDDoo",
+        "oDDooDooooo...........................oooDooDoo",
+        "oDDDDoooo...............................ooDDooo",
+        "oDDooooo.................................oooDoo",
+        "oDooooo...................................ooooo",
+        "oDooo.....................................oDooo",
+        "oDDoo.....................................oDDoo",
+        "ooooo.....................................ooooo"
+      ]
+    },
+    {
+      "name": "木板", "z": 1, "origin": [0,2],
+      "rows": [
+        "CBBBBBCoCBBBBBCoCBBBBBCoCBBBBBCoCBBBBBCoCBBBBBCoCBBBBBCo",
+        "CCCCCCCoCCCCCCCoCCCCCCCoCCCCCCCoCCCCCCCoCCCCCCCoCCCCCCCo",
+        "DDoDDDDoDDoDDDDoDDoDDDDoDDoDDDDoDDoDDDDoDDoDDDDoDDoDDDDo",
+        "DDD1DDDoDDD1DDDoDDD1DDDoDDD1DDDoDDD1DDDoDDD1DDDoDDD1DDDo",
+        "oooooooooooooooooooooooooooooooooooooooooooooooooooooooo",
+        "oooooooooooooooooooooooooooooooooooooooooooooooooooooooo"
+      ]
+    }
+  ]
+}

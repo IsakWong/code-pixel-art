@@ -1,0 +1,61 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "daisy",
+  "canvas": [22,26],
+  "anchor_px": [11,23],
+  "palette": {
+    "1": "@clay.occlusion",
+    "2": "@wood.occlusion",
+    "4": "@wood.base",
+    "5": "@wood.highlight",
+    "7": "@wood.accent2",
+    "8": "@sky.accent2",
+    "l": "@leaf.highlight",
+    "T": "@leaf.occlusion",
+    "t": "@leaf.shadow",
+    "g": "@leaf.base",
+    "c": "@sky.accent1",
+    "L": "@leaf.accent1"
+  },
+  "layers": [
+    {
+      "name": "育苗盆", "z": 0, "origin": [3,12],
+      "rows": [
+        "...1111111111...",
+        "..1llllllllll1..",
+        ".1llTTTTTTTTll1.",
+        "1lTTTTTT44TTTTl1",
+        "1lTT22222224TTl1",
+        "1lT2222222242Tl1",
+        "1tll22222222llt1",
+        "1ttlllllllllltt1",
+        "1tttttttttttttt1",
+        ".1tttttttttttt1.",
+        "..1tttttttttt1..",
+        "...1gllccggg1...",
+        "...1gccccggg1...",
+        "....1ccccgg1...."
+      ]
+    },
+    {
+      "name": "小苗", "z": 1, "origin": [2,3],
+      "rows": [
+        ".....TT...........",
+        "...TT88TT.TTTT....",
+        "..Tl888T8TllggT...",
+        ".TTg88888lgggtTTT.",
+        "TLL8877888gt88TggT",
+        "Tll88558Tgt888l8gT",
+        ".Tgll888tTt88888T.",
+        ".Tggl88ltT8877888T",
+        "..TglgggtT88558TT.",
+        "...TgglgtTLl888T..",
+        "....TTggtTll88gT..",
+        "......TTttlgttT...",
+        "........TtggtT....",
+        "........TtTTtT....",
+        ".........T..T....."
+      ]
+    }
+  ]
+}

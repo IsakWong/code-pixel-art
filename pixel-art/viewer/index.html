@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>像素预览 · code-pixel-art</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="../vendor/three/three.min.js"></script>
+  <script defer src="woodland.js"></script>
+  <script defer src="whaleport.js"></script>
+  <script defer src="grotto.js"></script>
+  <script defer src="grotto-fx.js"></script>
+  <script defer src="neonroof.js"></script>
+  <script defer src="neonroof-fx.js"></script>
+  <script defer src="seedshop.js"></script>
+  <script defer src="seedshop-fx.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 17 6-6 5 5 3-3 4 4"/><circle cx="16" cy="9" r="1.5"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="M3 7 12 2l9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 22V12"/></symbol>
+    <symbol id="upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 14v6h16v-6"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18m6-18v18M3 9h18M3 15h18"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="resetIcon" viewBox="0 0 24 24"><path d="M4 4v6h6M4 10a8 8 0 1 1 1 7"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+    <symbol id="ao" viewBox="0 0 24 24"><ellipse cx="12" cy="17" rx="10" ry="4"/><circle cx="12" cy="10" r="7" fill="var(--panel)"/><path d="M8 11c0 2 2 3 4 3"/></symbol>
+    <symbol id="compareIcon" viewBox="0 0 24 24"><path d="M12 2v20M8 5H3v14h5M16 5h5v14h-5M4 12l3-3m-3 8 3-3"/></symbol>
+    <symbol id="palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c3 0 1-3 1-4.2 0-1.5 1-2.3 2.5-2.3H18c6 0 3-11.5-6-11.5Z"/><path d="M7 12h.1M10 8h.1M15 8h.1" stroke-width="3"/></symbol>
+  </svg>
+  <header>
+    <svg class="logo" viewBox="0 0 16 16" fill="none" aria-hidden="true" shape-rendering="crispEdges">
+      <path fill="#77bc68" d="M1 3h3V1h9v2h2v9h-2v2h-3v2H6v-2H3v-2H1z"/>
+      <path fill="#c0f780" d="M1 3h3V1h9v2h2v3h-3v2H5V6H1z"/>
+      <path fill="#458772" d="M8 8h4V6h3v6h-2v2h-3v2H8z"/>
+      <path fill="#22392e" d="M3 8h2v2H3zm3 3h2v3H6zm4-1h2v2h-2z"/>
+    </svg>
+    <b>code-pixel-art</b><span class="tag">像素预览</span>
+    <button id="open" class="btn"><svg><use href="#upload"/></svg>导入 PNG</button>
+    <input id="file" type="file" accept="image/png" hidden>
+    <button id="save" class="btn primary"><svg><use href="#download"/></svg>导出 PNG</button>
+  </header>
+  <main>
+    <section id="workspace">
+      <div id="editor">
+        <div class="bar toolbar">
+          <div class="tabs">
+            <button id="scene" aria-pressed="true"><svg><use href="#photo"/></svg>场景</button>
+            <button id="atlas" aria-pressed="false" hidden><svg><use href="#grid"/></svg>图集</button>
+            <button id="sprite" aria-pressed="false"><svg><use href="#cube"/></svg>精灵</button>
+          </div>
+          <select id="backdrop" aria-label="精灵背景" hidden><option value="grass">草地</option><option value="grid">透明</option><option value="gray">灰底</option></select>
+          <div class="spacer"></div>
+          <button id="less" aria-label="缩小">−</button>
+          <button id="zoom" title="点击适应窗口">适应</button>
+          <button id="more" aria-label="放大">+</button>
+          <i></i>
+          <button id="showGrid" aria-label="显示网格" title="切换网格" aria-pressed="false"><svg><use href="#grid"/></svg></button>
+          <button id="fullscreen" aria-label="全屏预览" title="全屏预览"><svg><use href="#expand"/></svg></button>
+        </div>
+        <div id="stage">
+          <div id="art"><canvas id="canvas"></canvas><div id="guides" hidden></div></div>
+          <div id="drop" hidden>松开以预览 PNG</div>
+        </div>
+        <div class="bar status">
+          <strong id="title">夜猫街</strong><span id="size"></span>
+          <span id="engine"></span><div class="spacer"></div>
+          <button id="compare" aria-pressed="false" title="按住对比无光影效果，或按住空格键"><svg><use href="#compareIcon"/></svg>按住对比</button>
+        </div>
+      </div>
+      <div id="shelf">
+        <div class="bar"><strong>素材库</strong>
+          <select id="example" aria-label="选择范例">
+            <option value="neonroof">夜猫街 · 横版 2D</option>
+            <option value="woodland">林溪小屋 · 俯视</option>
+            <option value="whaleport">鲸跃港 · 横版 2D</option>
+            <option value="grotto">蓝藻钟乳洞 · 横版</option>
+            <option value="seedshop">屋顶种子铺 · 等距</option>
+          </select>
+          <span id="count"></span><div class="spacer"></div>
+          <button id="prev" aria-label="上一页素材">‹</button><button id="next" aria-label="下一页素材">›</button>
+        </div>
+        <div id="assets"></div>
+      </div>
+    </section>
+    <aside>
+      <div class="bar heading"><strong>预览设置</strong><div class="spacer"></div><button id="reset"><svg><use href="#resetIcon"/></svg>重置</button></div>
+      <section class="block colors">
+        <div class="bar"><svg><use href="#palette"/></svg><strong>色盘</strong><span id="number"></span></div>
+        <select id="scheme" aria-label="色盘"></select>
+        <div id="swatches"></div>
+        <div class="bar hint"><span id="method"></span><span class="spacer"></span><span id="hex">点击复制色值</span></div>
+      </section>
+      <section class="block" id="sunPanel" hidden>
+        <div class="bar"><svg><use href="#sun"/></svg><strong>温室窗光</strong><div class="spacer"></div><input id="sunlight" type="checkbox" role="switch" aria-label="温室窗光" checked></div>
+        <fieldset id="sunSettings">
+          <label for="sunPower">日照强度<output></output></label>
+          <input id="sunPower" type="range" min="0" max="150" value="95" data-unit="%">
+        </fieldset>
+        <p class="hint">光源方位和投影长度同时控制窗光。阳光从左窗照入，转到背光面时光斑消失。</p>
+      </section>
+      <section class="block" id="cityPanel" hidden>
+        <div class="bar"><svg><use href="#sun"/></svg><strong>城市光影</strong><div class="spacer"></div><input id="cityFx" type="checkbox" role="switch" aria-label="城市光影" checked></div>
+        <fieldset id="citySettings">
+          <label for="cityGlow">霓虹辉光<output></output></label>
+          <input id="cityGlow" type="range" min="0" max="160" value="100" data-unit="%">
+          <label for="windowLight">窗灯暖光<output></output></label>
+          <input id="windowLight" type="range" min="0" max="160" value="85" data-unit="%">
+          <label for="cityMotion">招牌呼吸与水面微动<span class="spacer"></span><input id="cityMotion" type="checkbox" role="switch" checked></label>
+        </fieldset>
+        <p class="hint" id="noShader" hidden>当前浏览器未启用 WebGL 2，已显示像素原图。</p>
+      </section>
+      <section class="block" id="brief" hidden>
+        <strong>场景提示词</strong>
+        <p id="prompt"></p>
+      </section>
+      <section class="block">
+        <div class="bar"><svg><use href="#sun"/></svg><strong>方向投影</strong><div class="spacer"></div><input id="shadow" type="checkbox" role="switch" aria-label="方向投影" checked></div>
+        <fieldset id="lighting">
+          <label for="azimuth">光源方位<span id="arrow">↑</span><output></output></label>
+          <input id="azimuth" type="range" min="0" max="360" value="315" data-unit="°">
+          <label for="length">投影长度<output></output></label>
+          <input id="length" type="range" min="0" max="120" value="52" data-unit="%">
+          <label for="opacity">投影强度<output></output></label>
+          <input id="opacity" type="range" min="0" max="90" value="34" data-unit="%">
+        </fieldset>
+      </section>
+      <section class="block">
+        <div class="bar"><svg><use href="#ao"/></svg><strong>接触 AO</strong><div class="spacer"></div><input id="ambient" type="checkbox" role="switch" aria-label="接触 AO" checked></div>
+        <fieldset id="occlusion">
+          <label for="radius">遮蔽半径<output></output></label>
+          <input id="radius" type="range" min="1" max="18" value="6" data-unit=" px">
+          <label for="strength">遮蔽强度<output></output></label>
+          <input id="strength" type="range" min="0" max="100" value="46" data-unit="%">
+        </fieldset>
+      </section>
+      <section class="block" id="glowPanel" hidden>
+        <div class="bar"><svg><use href="#sun"/></svg><strong>局部发光</strong><div class="spacer"></div><input id="glow" type="checkbox" role="switch" aria-label="局部发光" checked></div>
+        <fieldset id="glowSettings">
+          <label for="bloom">发光强度<output></output></label>
+          <input id="bloom" type="range" min="0" max="150" value="82" data-unit="%">
+          <label for="spread">光晕半径<output></output></label>
+          <input id="spread" type="range" min="3" max="40" value="23" data-unit=" px">
+        </fieldset>
+      </section>
+      <section class="block" id="reflectionPanel" hidden>
+        <div class="bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 7q3-3 6 0t6 0 6 0M2 12q3-3 6 0t6 0 6 0M2 17q3-3 6 0t6 0 6 0"/></svg><strong>水面倒影</strong><div class="spacer"></div><input id="reflection" type="checkbox" role="switch" aria-label="水面倒影" checked></div>
+        <fieldset id="reflectionSettings">
+          <label for="mirror">倒影强度<output></output></label>
+          <input id="mirror" type="range" min="0" max="100" value="76" data-unit="%">
+          <label for="ripple">波纹幅度<output></output></label>
+          <input id="ripple" type="range" min="0" max="8" value="3" data-unit=" px">
+          <label for="flow">水波动画<span class="spacer"></span><input id="flow" type="checkbox" role="switch" checked></label>
+        </fieldset>
+      </section>
+    </aside>
+  </main>
+  <div role="status" id="toast" hidden></div>
+</body>
+</html>

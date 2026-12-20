@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "world": {"ppu": 16, "tileSize": [16, 16], "perspective": "top-down-3/4", "outline": "drawn", "filter": "nearest"},
+  "palette": {"master": "palettes/day.gpl", "materials": "materials", "shading": "strict"},
+  "output": {"previewScale": 4}
+}

@@ -1,0 +1,60 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "sandcastle",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "b": "@wood.occlusion",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "f": "@paint.base",
+    "a": "@paint.accent1",
+    "j": "@lamp.base"
+  },
+  "layers": [
+    {
+      "name": "塔楼", "z": 0, "origin": [1, 5],
+      "rows": [
+        ".........bbb.bbb.bbb..........",
+        "........bjjjbjjjbjjjb.........",
+        "........bUUUbUUUbUUUb.........",
+        "........bUUUuUUUuUUUb.........",
+        "........buuuuuuuuuuub.........",
+        "........bujjjjjjjuuub.........",
+        "........buuuuuuuuuuub.........",
+        "........buuuuuuuuuuub.........",
+        "..bbb.bbbbmmmmmmmmmbb.bbb.bbb.",
+        ".bjjjbjjjbjjjbUUmmjjjbjjjbjjjb",
+        ".bUUUbUUUbUUUbUUmmUUUbUUUbUUUb",
+        ".bUUUuUUUuUUUbUUmmUUUuUUUuUUUb",
+        ".buuuuuuuuuuuUUUmmuuuuuuuuuuub",
+        ".bujjjjjjjuuuUUUmmujjjjjjjuuub",
+        ".buuuuuuuuuuuUUUmmuuuuuuuuuuub",
+        ".buuuuuuujjjjjjjjjjjjuuuuuuuub",
+        "..bmmmmmmUUUUUUUUUUUUmmmmmmmb.",
+        "..bUUbbUUUUUUjbbbUUUUbbUUmmmb.",
+        "..bUUbbUUUUUjbbbbbUUUbbUUmmmb.",
+        "..bUUbbUUUUjbbbbbbbUUbbUUmmmb.",
+        "..bUUUUUUUUjbbbbbbbUUUUUUmmmb.",
+        "..bUUmmmmmmjbbbbbbbmmmmmmmmmb.",
+        "..bUmmmmmmmjbbbbbbbmmmmmmmmmb.",
+        ".bmmmmmmmmmjbbbbbbbmmmmmmmmmb.",
+        "bmmmmmmmmmmmbbbbbbbmmmmmmmmmmb",
+        ".bbbbbbbbbbbbbbbbbbbbbbbbbbbb."
+      ]
+    },
+    {
+      "name": "小旗", "z": 1, "origin": [15, 1],
+      "rows": [
+        "bf.......",
+        "baaaf....",
+        "bffffffff",
+        "bffff....",
+        "bf.......",
+        "b........",
+        "b........"
+      ]
+    }
+  ]
+}

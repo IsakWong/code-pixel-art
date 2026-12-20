@@ -1,0 +1,63 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "anchor",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "q": "@slate.shadow",
+    "Q": "@slate.base",
+    "e": "@slate.highlight",
+    "E": "@slate.accent1",
+    "W": "@slate.accent3",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "Y": "@lamp.shadow"
+  },
+  "layers": [
+    {
+      "name": "锚身", "z": 0, "origin": [3, 3],
+      "rows": [
+        "............kkk............",
+        "..........kkWWWkk..........",
+        ".........kWWQQQWQk.........",
+        ".........kWQQQQQQk.........",
+        "........kWQQkkkQQQk........",
+        "........kWQQk.kQQQk........",
+        "........kQQQkkkQQQk........",
+        ".........kQQQQQQQk.........",
+        ".........kQQEQQQQk.........",
+        "..........kkEQQkk..........",
+        "...........kEQQk...........",
+        ".k.........kEQQk.........k.",
+        "kWkk.......kEQQk.......kkWk",
+        "kWWek......kEQQk......kWWek",
+        "kWeWWkk....kEQQk....kkWeeek",
+        "kWeeeWekk..kEQQk..kkeeeeeek",
+        "kWeeeeeeek.kEQQk.keeeeeeeek",
+        "keeeeQkkk..kEQQk..kkkQeeeek",
+        "kekEEQQk...kEQQk...kQQEEkek",
+        ".kkEEEQQk..kEQQk..kQQEEEkk.",
+        "...kEEEQQkkkEQQkkkQQEEEk...",
+        "...kQEEEQQQkEQQkQQQEEEQk...",
+        "....kQEEEEQQQQQQQEEEEQk....",
+        ".....kQQEQQQQQQQQQEQQk.....",
+        "......kkQQQQQQQQQQQkk......",
+        "........kkQQQQQQQkk........",
+        "..........kkkQkkk..........",
+        ".............k............."
+      ]
+    },
+    {
+      "name": "横木", "z": 1, "origin": [8, 12],
+      "rows": [
+        "kkkkkkkkkkkkkkkkk",
+        "kQWUUUuYYmuUUUQWk",
+        "kqemmmmmUBmmmmqek",
+        "kkkkkkkkkkkkkkkkk"
+      ]
+    }
+  ]
+}

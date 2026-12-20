@@ -1,0 +1,82 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "cake",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "m": "@wood.base",
+    "U": "@wood.accent1",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "a": "@paint.accent1",
+    "g": "@grass.shadow",
+    "G": "@grass.base",
+    "v": "@grass.highlight",
+    "V": "@grass.accent1",
+    "N": "@ocean.shadow",
+    "C": "@ocean.accent1",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "瓷盘", "z": 0, "origin": [3, 21],
+      "rows": [
+        ".......kkkkkkkkkkkk.......",
+        "...kkkkCCCCCCCCCCCCkkkk...",
+        ".kkCCCCCCCCCCCCCCCCCCCCkk.",
+        "kCCCCCCCCCCCCCCCCCCCCCCCCk",
+        "kCCCCCCCCCCCCCCCCCCCCCCCCk",
+        "kkkCCFFFFFFFFFFFFFFFCCCkkk",
+        "kkNkkkkCCCCCCCCCCCCkkkkNkk",
+        "..kNNNNkkkkkkkkkkkkNNNNk..",
+        "...kkkkNNNNNNNNNNNNkkkk...",
+        ".......kkkkkkkkkkkk......."
+      ]
+    },
+    {
+      "name": "蛋糕", "z": 1, "origin": [5, 9],
+      "rows": [
+        "............k.........",
+        "..........kkWkkk......",
+        ".........kWWWWWWkkk...",
+        ".......kkWWWWWWWWWWk..",
+        "......kWWWWWWWWWWWWWk.",
+        "....kkWWWWWWWWWWWWWWk.",
+        "...kWWWWWWWWWWWWWWWWWk",
+        ".kkWWWWWWWWWWWWWWWWWWk",
+        "kWWWWWwwwWWWwwwWWWWWWk",
+        "kmmWWWUUUWWWUUUWWWWWWk",
+        "kmmmWmmmmmWWWWWWWWWWmk",
+        "kmmWWWWWWWWmmmmmmmmRmk",
+        "kmRRRRRRRRRRRRRRRRRRmk",
+        "kmRmmmmmmmmmmmmmmmmUmk",
+        "kmUUUUUUUUUUUUUUUUUUmk",
+        "kmUmmmmmmmmmmmmmmmmmmk",
+        "kmmmmmmmmmmmkkkkkkkkk.",
+        ".kkmkkkkkkkk..........",
+        "...k.................."
+      ]
+    },
+    {
+      "name": "草莓", "z": 2, "origin": [14, 5],
+      "rows": [
+        ".......gg",
+        "......g..",
+        ".gvVvGg..",
+        ".rfffgrr.",
+        "fffffffr.",
+        "faWftafRr",
+        "fffffffRr",
+        "rRftftaRr",
+        ".rRRRRRr.",
+        ".rrRRRrr.",
+        "...rrr..."
+      ]
+    }
+  ]
+}

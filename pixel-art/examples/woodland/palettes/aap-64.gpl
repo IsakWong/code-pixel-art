@@ -1,0 +1,61 @@
+GIMP Palette
+Name: Woodland - AAP-64
+Columns: 16
+# Adigun A. Polack
+# https://lospec.com/palette-list/aap-64
+# code-pixel-art / 林溪小屋 55 个材质色位，同一原色可复用
+ 18  32  32  leaves.occlusion
+ 36  82  59  leaves.shadow
+ 26 122  62  leaves.base
+ 20 160  46  leaves.highlight
+ 89 193  53  leaves.accent1
+156 219  67  leaves.accent2
+115  23  45  maple.occlusion
+180  32  42  maple.shadow
+223  62  35  maple.base
+250 106  10  maple.highlight
+249 163  27  maple.accent1
+255 213  65  maple.accent2
+ 35 103  78  grass.occlusion
+ 50 132 100  grass.shadow
+ 20 160  46  grass.base
+ 89 193  53  grass.highlight
+156 219  67  grass.accent1
+214 242 100  grass.accent2
+ 18  32  32  pine.occlusion
+ 36  82  59  pine.shadow
+ 35 103  78  pine.base
+ 50 132 100  pine.highlight
+ 20  52 100  river.occlusion
+ 40  92 196  river.shadow
+ 36 159 222  river.base
+ 32 214 199  river.highlight
+166 252 219  river.accent1
+255 255 255  river.accent2
+ 34  28  26  timber.occlusion
+113  65  59  timber.shadow
+187 117  71  timber.base
+219 164  99  timber.highlight
+244 210 156  timber.accent1
+187 117  71  sand.occlusion
+219 164  99  sand.shadow
+244 210 156  sand.base
+254 243 192  sand.highlight
+ 51  57  65  stone.occlusion
+ 74  84  98  stone.shadow
+139 147 175  stone.base
+218 224 234  stone.highlight
+ 59  23  37  roof.occlusion
+115  23  45  roof.shadow
+180  32  42  roof.base
+223  62  35  roof.highlight
+250 106  10  roof.accent1
+160 134  98  light.occlusion
+199 176 139  light.shadow
+228 210 170  light.base
+254 243 192  light.highlight
+ 20  52 100  glass.occlusion
+ 40  92 196  glass.shadow
+ 36 159 222  glass.base
+ 32 214 199  glass.highlight
+166 252 219  glass.accent1

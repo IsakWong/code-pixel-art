@@ -1,0 +1,67 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "book",
+  "canvas": [32,24],
+  "anchor_px": [16,13],
+  "palette": {
+    "1": "@clay.occlusion",
+    "4": "@wood.base",
+    "6": "@wood.accent1",
+    "7": "@wood.accent2",
+    "8": "@sky.accent2",
+    "f": "@berry.shadow",
+    "P": "@berry.highlight",
+    "m": "@berry.occlusion",
+    "d": "@slate.base",
+    "p": "@berry.accent1",
+    "g": "@leaf.base",
+    "r": "@clay.highlight",
+    "i": "@sky.base"
+  },
+  "layers": [
+    {
+      "name": "皮封", "z": 0, "origin": [0,3],
+      "rows": [
+        "...........111.................",
+        ".........11fff11...............",
+        ".......11fffffff11.............",
+        ".....11fffffffffff11...........",
+        "...11fffffffffffffff11.........",
+        ".11fffffffffffffffffff11.......",
+        "1fffffffffffffffffffffff11.....",
+        "PPffffffffffffffffffffffff11...",
+        "mmPPffffffffffffffffffffffff11.",
+        "mmmmPPffffffffffffffffffffffff1",
+        "11mmmmPPffffffffffffffffffffPP1",
+        "..11mmmmPPffffffffffffffffPP111",
+        "....11mmmmPPffffffffffffPP11111",
+        "......11mmmmPPffffffffPP111111.",
+        "........11mmmmPPffffPP111111...",
+        "..........11mmmmPPPP111111.....",
+        "............11mmmm111111.......",
+        "...............1mm111.........."
+      ]
+    },
+    {
+      "name": "种子账簿", "z": 1, "origin": [2,2],
+      "rows": [
+        "...........8...............",
+        ".........88888.............",
+        ".......888dd8888...........",
+        ".....888dd88d88888.........",
+        "...888dd88dd8888866........",
+        ".888dd88dd88888667p8.......",
+        "778888dd88888667p88888.....",
+        "66778888888667p8888ggg88...",
+        "666677888667p8888488ggg888.",
+        "..66667767p8888488448844886",
+        "....6666pr8884884488888866i",
+        "......666r88884488448866ii.",
+        "........pr668888448866ii...",
+        ".........rpp66888866ii.....",
+        ".........r..pp6666ii.......",
+        ".........r....ppii........."
+      ]
+    }
+  ]
+}

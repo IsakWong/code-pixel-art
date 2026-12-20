@@ -1,0 +1,109 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "cat",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "E": "@slate.accent1",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "a": "@paint.accent1",
+    "Y": "@lamp.shadow",
+    "j": "@lamp.base",
+    "N": "@ocean.shadow",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight"
+  },
+  "layers": [
+    {
+      "name": "尾巴和靴子", "z": 0, "origin": [2, 19],
+      "rows": [
+        "..kkk..................",
+        ".kWWWk.................",
+        ".kuuk..................",
+        "kuuuk..................",
+        "kummuk.................",
+        ".kuuuk.................",
+        ".kuuuukkkkkkkkk..kkkk..",
+        ".kuuuuuuuuNNNNukkNNNNk.",
+        "..kkuuuuuuNNNNukkNNNNk.",
+        "....kuuuuuNNNNukkNNNNk.",
+        ".....kkkkBBBBBk.kBBBBBk",
+        ".........kkkkk...kkkkk."
+      ]
+    },
+    {
+      "name": "水手服", "z": 1, "origin": [8, 17],
+      "rows": [
+        "....kkkkkkkkkk....",
+        "...kNNNNNNNNNNk...",
+        "...kNxxxxxxxxxk...",
+        "..kkNxxxxxxxxxkk..",
+        ".kbbbxxxxxxxxxbbk.",
+        "kbwwwbxxxxxxxbWWbk",
+        "kbwwwbcccccccbWWbk",
+        "kbwwwuBmmUjumBWWbk",
+        ".kbbbWWWWWWWWWbbk.",
+        "..kNNNNNNNNNNNNNk.",
+        "...kkkkkkkkkkkkk.."
+      ]
+    },
+    {
+      "name": "耳朵和脸", "z": 2, "origin": [8, 4],
+      "rows": [
+        "..k..............k..",
+        ".kWk............kWk.",
+        ".kuWk..........kWuk.",
+        ".kuuukk.......kWuuk.",
+        ".kuuuuWkkkkkkkuuuuk.",
+        ".kuttuuuWWWWWuutauk.",
+        ".kuuuuuuuuWWWWuuuuk.",
+        ".kuuuuuuuWWWWWWWuuk.",
+        ".kuuuuuuWWWWWWWWWuk.",
+        ".kuuuuuWNkWWWWWNkWk.",
+        ".kuWWWWWkkWWWWWkkWWk",
+        "kWWWWWWWkkWWWWWkkWWk",
+        "kWWWWtttWWbbkbttaWk.",
+        ".kWWWWWWWWWWBWWWWWk.",
+        "..kwwwwwwwwwwwwWWk..",
+        "...kWWEEEEEEEWkkk...",
+        "....kkkkkkkWkk......",
+        "...........k........"
+      ]
+    },
+    {
+      "name": "水手帽", "z": 3, "origin": [11, 3],
+      "rows": [
+        "..kkkkkkkk..",
+        ".kWWWWUWWWk.",
+        ".kWWuYjYWWWk",
+        "kWWWWWWWWWWk",
+        "kxxxxxxxxxx.",
+        ".NNNcccccNNN"
+      ]
+    },
+    {
+      "name": "领巾", "z": 4, "origin": [2, 16],
+      "rows": [
+        "...rrr................",
+        "rrrRRRrr..............",
+        ".rRffttffr............",
+        "..rRRRRRRRrrr......rrr",
+        "...rRRRRRRRtffffftffRr",
+        "..rRRrrrrrRRRRRRRRRRrr",
+        ".rrrr.....rrrRRRrrrr..",
+        ".............rrr......"
+      ]
+    }
+  ]
+}

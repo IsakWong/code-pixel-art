@@ -1,0 +1,43 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "lily",
+  "canvas": [22,12],
+  "anchor_px": [11,9],
+  "palette": {
+    "h": "@undergrowth.accent1",
+    "s": "@river.base",
+    "f": "@undergrowth.base",
+    "q": "@river.occlusion",
+    "Z": "@light.highlight",
+    "I": "@maple.accent2",
+    "!": "@light.base",
+    "X": "@light.shadow"
+  },
+  "layers": [
+    {
+      "name": "浮叶", "z": 0, "origin": [0,2],
+      "rows": [
+        "................h....",
+        ".............hhhhhhh.",
+        "............sssfhffff",
+        "......h.....qfffffffq",
+        ".hhhhhhhhhhh.qqqfqqq.",
+        "sssfffhffffff...qh...",
+        "qfffffffffffq.fhhhhhf",
+        ".qqqqqfqqqqq..ssshfff",
+        "......q.......fffffff",
+        "..............qqqfqqq"
+      ]
+    },
+    {
+      "name": "睡莲", "z": 1, "origin": [4,0],
+      "rows": [
+        "..Z..",
+        "Z.Z.Z",
+        "ZZIZZ",
+        ".!!!.",
+        "..X.."
+      ]
+    }
+  ]
+}

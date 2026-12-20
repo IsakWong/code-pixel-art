@@ -1,0 +1,62 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "pier",
+  "canvas": [16, 49],
+  "anchor_px": [0, 0],
+  "palette": {
+    "k": "@slate.occlusion",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1"
+  },
+  "layers": [
+    {
+      "name": "斜撑", "z": 0, "origin": [0, 7],
+      "rows": [
+        "............kkkk",
+        "...........kbbbk",
+        "..........kmBbbk",
+        ".........kmBbbbk",
+        "........kmBbbbbk",
+        ".......kmBbbbbbk",
+        "......kmBbbbbbk.",
+        ".....kmBbbbbbk..",
+        "....kmBbbbbbk...",
+        "...kmBbbbbbk....",
+        "..kmBbbbbbk.....",
+        ".kmBbbbbbk......",
+        "kmBbbbbbk.......",
+        "mBbbbbbk........",
+        "Bbbbbbk.........",
+        "kbbbbk..........",
+        "kbbbk...........",
+        "kbbk............",
+        "kkk............."
+      ]
+    },
+    {
+      "name": "栈板", "z": 1, "origin": [0, 0],
+      "rows": [
+        "UUUUUUUUUUUUUUUk",
+        "muuuuuuuuuubummk",
+        "mmmbbmmmmBBBBBBk",
+        "BBBBBBBBBBBBBBBB",
+        "mmmmmmmmmmmmmmmm",
+        "BBBBBBBBBBBBBBBB",
+        "mmmmmmmmBBBBBBBB",
+        "BBBBBBBBBBBbbbbb",
+        "kkkkkkkkkkkkkkkk",
+        "kkkkkkkkkkkkkkkk"
+      ]
+    },
+    {
+      "name": "铜钉", "z": 2, "origin": [1, 5],
+      "rows": [
+        "bUb.......bUb",
+        "bbb.......bbb"
+      ]
+    }
+  ]
+}

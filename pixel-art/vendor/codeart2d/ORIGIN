@@ -1,0 +1,8 @@
+Agent Sprite Forge v0.7.0 · codeart2d
+https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d
+Copyright (c) 2026 0x0funky
+MIT 许可全文见同目录 LICENSE。
+
+仅保留 PixelSpec 所用的渲染、校验和共用模块，以及 codeart、sprite、common 三份格式定义。
+上游文件保持原样。项目配置、材质解析与 Aseprite 分层导出由 code-pixel-art 负责。
+未捆绑其他 Skill，不使用依赖 generate2dsprite 的 --build-clips。

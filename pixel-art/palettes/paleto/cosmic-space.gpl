@@ -1,0 +1,22 @@
+GIMP Palette
+Name: COSMIC / SPACE
+Columns: 8
+# Paleto
+# https://lospec.com/palette-list/cosmic-space
+# CC0 / Paleto
+  2   2   8  #020208
+  6   6  15  #06060F
+ 12  10  32  #0C0A20
+ 20  16  58  #14103A
+ 30  24  96  #1E1860
+ 44  40 152  #2C2898
+ 72  72 208  #4848D0
+112 112 255  #7070FF
+255  68 136  #FF4488
+255 136 204  #FF88CC
+  0 221 255  #00DDFF
+136 255 238  #88FFEE
+255 221  68  #FFDD44
+255 136  34  #FF8822
+204 204 255  #CCCCFF
+255 255 255  #FFFFFF

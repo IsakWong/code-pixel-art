@@ -1,0 +1,74 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "fan",
+  "canvas": [48, 48],
+  "anchor_px": [24, 46],
+  "palette": {
+    "k": "@steel.occlusion",
+    "q": "@steel.shadow",
+    "Q": "@steel.base",
+    "e": "@steel.highlight",
+    "E": "@steel.accent1",
+    "u": "@steel.accent2",
+    "c": "@tube.base"
+  },
+  "layers": [
+    {
+      "name": "外壳", "z": 0, "origin": [4, 21],
+      "rows": [
+        "uuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+        "keeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeek",
+        "keeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEeeek",
+        "keeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeek",
+        "keeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeek",
+        "kkkkqqqqkkkkkkkkkkkkkkkkkkkkkkkqqqqkkkkk",
+        "....qqqq.......................qqqq.....",
+        "....qqqq.......................qqqq....."
+      ]
+    },
+    {
+      "name": "扇叶", "z": 1, "origin": [7, 23],
+      "rows": [
+        ".......uuuuuuu................",
+        ".....uuqqqqqqquu..............",
+        "....ueeeeeeeeeeeu.............",
+        "...uqqqqQQQQQqqqqu............",
+        "..ueeeeeeeeeeeeeeeu....qqqqqqq",
+        ".uqqqQqqqqqqqqqQqqqu...QQQQQQ.",
+        ".ueeeeeeeeeeeeeeeeeu......ccc.",
+        "uqqqQqqqqqqqqqqqQqqqu.........",
+        "ueeeeeeeeeeeeeeeeeeeu.........",
+        "uqqQqqqqqqqqqqqqqQqqu.........",
+        "ueeeeeeeeeeeeeeeeeeeu.........",
+        "uqqQqqqqqqqqqqqqqQqqu.........",
+        "ueeeeeeeeeeeeeeeeeeeu.........",
+        "uqqqQqqqqqqqqqqqQqqqu.........",
+        ".ueeeeeeeeeeeeeeeeeu..........",
+        ".uqqqQqqqqqqqqqQqqqu..........",
+        "..ueeeeeeeeeeeeeeeu...........",
+        "...uqqqqQQQQQqqqqu............",
+        "....ueeeeeeeeeeeu.............",
+        ".....uuqqqqqqquu..............",
+        ".......uuuuuuu................"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "compass",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "q": "@slate.shadow",
+    "W": "@slate.accent3",
+    "B": "@wood.shadow",
+    "u": "@wood.highlight",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "Y": "@lamp.shadow",
+    "j": "@lamp.base",
+    "J": "@lamp.highlight",
+    "N": "@ocean.shadow",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "表壳", "z": 0, "origin": [4, 1],
+      "rows": [
+        "...........kkk...........",
+        "..........kjjjk..........",
+        ".........kjYYYjk.........",
+        "........kjYkkkYYk........",
+        "........kjYk.kYYk........",
+        "........kYYkkkYYk........",
+        ".......kkjjjjjjjkk.......",
+        "......kjjjjjjjjjjjk......",
+        "....kkjjjjkkkkkjjjjkk....",
+        "...kBjjjkkNNNNNkkjjjBk...",
+        "...kjjBkNNxxxxxNNkBuuk...",
+        "..kjjjkNNxxxxxxxNNkuuuk..",
+        ".kBjjkNNxxxxxxxxxNNkuuBk.",
+        ".kjjjkNxxxxxxxxxxxNkuuuk.",
+        "kBjjkNxxxxxxxxxxxxxNkuuBk",
+        "kBjjkNxxxxxxxxxxxxxNkuuBk",
+        "kBjjkNxxxxxxxxxxxxxNkuuBk",
+        "kBjjkNxxxxxxxxxxxxxNkuuBk",
+        "kBjjkNxxxxxxxxxxxxxNkuuBk",
+        "kBjjjkNxxxxxxxxxxxNkuuuBk",
+        "kBBuukNNxxxxxxxxxNNkuuBBk",
+        ".kBuuukNNxxxxxxxNNkuuuBk.",
+        ".kBBuuBkNNxxxxxNNkBuuBBk.",
+        "..kBBuuukkNNNNNkkuuuBBk..",
+        "...kBBuuuukkkkkuuuuBBk...",
+        "...kBBBuuuuuuuuuuuBBBk...",
+        "....kkBBBuuuuuuuBBBkk....",
+        "......kBBBBBBBBBBBk......",
+        ".......kkBBBBBBBkk.......",
+        ".........kkkkkkk........."
+      ]
+    },
+    {
+      "name": "指北针", "z": 1, "origin": [9, 11],
+      "rows": [
+        ".......FF....f",
+        "...c.......tt.",
+        "..ccc....ttff.",
+        "...ccc.ttfff..",
+        "....cfqqqfff..",
+        ".....qYJYqf...",
+        "FF..WqYYYqf.FF",
+        "....WqYYYq....",
+        "...WWWqqqfc...",
+        "...WWWWW.ccc..",
+        "..WWWW....ccc.",
+        "..WW...FF..ccc",
+        ".W..........c."
+      ]
+    }
+  ]
+}

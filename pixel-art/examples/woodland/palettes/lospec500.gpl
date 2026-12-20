@@ -1,0 +1,61 @@
+GIMP Palette
+Name: Woodland - Lospec500
+Columns: 16
+# Lospec 社区
+# https://lospec.com/palette-list/lospec500
+# code-pixel-art / 林溪小屋 55 个材质色位，同一原色可复用
+ 30  64  68  leaves.occlusion
+  0 101  84  leaves.shadow
+ 38 133  76  leaves.base
+ 90 181  82  leaves.highlight
+157 230  78  leaves.accent1
+247 243 183  leaves.accent2
+107  38  67  maple.occlusion
+172  40  71  maple.shadow
+236  39  63  maple.base
+233 133  55  maple.highlight
+243 168  51  maple.accent1
+232 210 130  maple.accent2
+  0 101  84  grass.occlusion
+ 38 133  76  grass.shadow
+ 90 181  82  grass.base
+157 230  78  grass.highlight
+157 230  78  grass.accent1
+247 243 183  grass.accent2
+ 16  18  28  pine.occlusion
+ 30  64  68  pine.shadow
+  0 101  84  pine.base
+ 38 133  76  pine.highlight
+ 62  59 101  river.occlusion
+ 56  89 179  river.shadow
+ 51 136 222  river.base
+ 54 197 244  river.highlight
+109 234 214  river.accent1
+255 255 255  river.accent2
+ 44  30  49  timber.occlusion
+ 77  53  51  timber.shadow
+110  76  48  timber.base
+162 109  63  timber.highlight
+206 146  72  timber.accent1
+162 109  63  sand.occlusion
+206 146  72  sand.shadow
+218 177  99  sand.base
+232 210 130  sand.highlight
+ 62  59 101  stone.occlusion
+ 94  91 140  stone.shadow
+140 120 165  stone.base
+176 167 184  stone.highlight
+107  38  67  roof.occlusion
+172  40  71  roof.shadow
+236  39  63  roof.base
+222  93  58  roof.highlight
+233 133  55  roof.accent1
+206 146  72  light.occlusion
+218 177  99  light.shadow
+247 243 183  light.base
+246 232 224  light.highlight
+ 56  89 179  glass.occlusion
+ 51 136 222  glass.shadow
+ 54 197 244  glass.base
+109 234 214  glass.highlight
+255 255 255  glass.accent1

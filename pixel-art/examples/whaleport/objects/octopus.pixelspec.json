@@ -1,0 +1,63 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "octopus",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "a": "@paint.accent1"
+  },
+  "layers": [
+    {
+      "name": "腕足", "z": 0, "origin": [1, 17],
+      "rows": [
+        "..............k.k...........",
+        ".............kRkRk..........",
+        "...........kkRRRRRkk........",
+        "..........kRRRRRRRRRk.......",
+        "........kkRRRRRRRRRRRkk.....",
+        ".......kRRRRRRRRRRRRRRRk....",
+        ".....kkRRRRRRRRkRRRRRRRRkk..",
+        ".kkkkRRRRRRkRRRkRRRkRRRRRRk.",
+        "kRRRRRRRRRRRRRRRRRRRkRRRRRRk",
+        "kRRRRRRRRRRRRRRRRRRRkRRRRRRk",
+        ".kRtttRkkRtttRkRtttRkkRtttRk",
+        ".kRRRRRkkRRRRRkRRRRRkkRRRRRk",
+        "..kRRRk..kRRRk.kRRRk..kRRRk.",
+        "...kkk....kkk...kkk....kkk.."
+      ]
+    },
+    {
+      "name": "脑袋", "z": 1, "origin": [5, 4],
+      "rows": [
+        "........kkkkkkk........",
+        "......kkRRRRRrrkk......",
+        "....kkRfffffRRRrrk.....",
+        "...kRffttttfffRRRrk....",
+        "..kRffaaattffffRRRrk...",
+        "..kfftttffffffffRRrrk..",
+        ".kRfttffffffffffRRRrrk.",
+        ".kfttffffffffffffRRrrk.",
+        "kRfftffffffffffffRRRrrk",
+        "kRfffffffffffffffRRRrrk",
+        "kRffffkkffffffffkkRRrrk",
+        "kRffffkkffffffffkkRRrrk",
+        "kRRfffkkffffffffkkRRrrk",
+        "krRfffkkffaaafffkkRrrrk",
+        "krRRtttffaaaaatttRRrrrk",
+        ".krRRffffaaraaRRRRrrrk.",
+        ".krRRRRffaaaaaRRRRrrrk.",
+        "..krRRRRRRaaaRRRRrrrk..",
+        "...krrRRRRRRRRRrrrrk...",
+        "....krrrRRRRRrrrrrk....",
+        ".....krrrrrrrrrrrk.....",
+        "......kkrrrrrrrkk......",
+        "........kkkkkkk........"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "jar",
+  "canvas": [16,20],
+  "anchor_px": [8,16],
+  "palette": {
+    "0": "@slate.occlusion",
+    "4": "@wood.base",
+    "5": "@wood.highlight",
+    "6": "@wood.accent1",
+    "7": "@wood.accent2",
+    "8": "@sky.accent2",
+    "h": "@brass.base",
+    "H": "@brass.highlight",
+    "k": "@brass.shadow",
+    "c": "@sky.accent1",
+    "T": "@leaf.occlusion",
+    "C": "@sky.highlight",
+    "e": "@clay.base",
+    "t": "@leaf.shadow",
+    "a": "@clay.shadow"
+  },
+  "layers": [
+    {
+      "name": "玻璃罐", "z": 0, "origin": [1,1],
+      "rows": [
+        "...00000000...",
+        "..0hhhhhhhh0..",
+        ".0hHHHHHHhhh0.",
+        ".0hHHHHHHhhh0.",
+        ".0hHHHHHHhhh0.",
+        ".0khhhhhhhhk0.",
+        "0cTTTTTTTTTTc0",
+        "0cTTTTTTTTTTc0",
+        "0ccTTTTTTTTcc0",
+        "0CccccccccccC0",
+        "0Cc77777777cC0",
+        "0C7774477777C0",
+        "0C5777777775C0",
+        "0C577eeeeee5C0",
+        "0C5555555555C0",
+        "0C6446666666C0",
+        "0t6666666666t0",
+        ".0t66666666t0.",
+        "..0tttttttt0.."
+      ]
+    },
+    {
+      "name": "标签", "z": 1, "origin": [3,7],
+      "rows": [
+        ".8........",
+        "8.........",
+        "8........8",
+        "8.........",
+        "8.........",
+        "88888888..",
+        "88aaaa88..",
+        ".8888888..",
+        ".8888888.."
+      ]
+    }
+  ]
+}

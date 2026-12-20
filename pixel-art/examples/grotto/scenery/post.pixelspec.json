@@ -1,0 +1,32 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "post",
+  "canvas": [8,12],
+  "anchor_px": [4,11],
+  "palette": {
+    "o": "@brass.occlusion",
+    "B": "@brass.highlight",
+    "E": "@brass.accent1",
+    "C": "@brass.base",
+    "D": "@brass.shadow"
+  },
+  "layers": [
+    {
+      "name": "系缆桩", "z": 0, "origin": [1,0],
+      "rows": [
+        "..oo...",
+        ".oBBo..",
+        "oBEEBo.",
+        "oCDCCo.",
+        "oDDCDo.",
+        "ooBBoo.",
+        "oBBBBoo",
+        "oDDCDo.",
+        "oCDCDoo",
+        "oCDDDoo",
+        "oDDDDoo",
+        ".CDDD.."
+      ]
+    }
+  ]
+}

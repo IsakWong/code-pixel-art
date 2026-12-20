@@ -1,0 +1,61 @@
+GIMP Palette
+Name: Woodland - Apollo
+Columns: 16
+# AdamCYounis
+# https://lospec.com/palette-list/apollo
+# code-pixel-art / 林溪小屋 55 个材质色位，同一原色可复用
+ 25  51  45  leaves.occlusion
+ 37  86  46  leaves.shadow
+ 70 130  50  leaves.base
+117 167  67  leaves.highlight
+168 202  88  leaves.accent1
+208 218 145  leaves.accent2
+ 52  28  39  maple.occlusion
+136  75  43  maple.shadow
+190 119  43  maple.base
+222 158  65  maple.highlight
+232 193 112  maple.accent1
+231 213 179  maple.accent2
+ 37  86  46  grass.occlusion
+ 70 130  50  grass.shadow
+117 167  67  grass.base
+168 202  88  grass.highlight
+208 218 145  grass.accent1
+208 218 145  grass.accent2
+ 21  29  40  pine.occlusion
+ 25  51  45  pine.shadow
+ 37  86  46  pine.base
+ 70 130  50  pine.highlight
+ 23  32  56  river.occlusion
+ 37  58  94  river.shadow
+ 60  94 139  river.base
+ 79 143 186  river.highlight
+115 190 211  river.accent1
+164 221 219  river.accent2
+ 52  28  39  timber.occlusion
+ 77  43  50  timber.shadow
+122  72  65  timber.base
+173 119  87  timber.highlight
+192 148 115  timber.accent1
+173 119  87  sand.occlusion
+192 148 115  sand.shadow
+215 181 148  sand.base
+231 213 179  sand.highlight
+ 32  46  55  stone.occlusion
+ 87 114 119  stone.shadow
+129 151 150  stone.base
+199 207 204  stone.highlight
+ 65  29  49  roof.occlusion
+117  36  56  roof.shadow
+165  48  48  roof.base
+207  87  60  roof.highlight
+218 134  62  roof.accent1
+173 119  87  light.occlusion
+192 148 115  light.shadow
+231 213 179  light.base
+235 237 233  light.highlight
+ 37  58  94  glass.occlusion
+ 60  94 139  glass.shadow
+ 79 143 186  glass.base
+115 190 211  glass.highlight
+164 221 219  glass.accent1

@@ -1,0 +1,60 @@
+GIMP Palette
+Name: Woodland - night
+Columns: 10
+# code-pixel-art
+# 部分颜色取自 Paleto / CC0 / https://lospec.com/palette-list/deep-sea
+ 10  21  49  leaves.occlusion
+ 16  32  67  leaves.shadow
+ 21  54  88  leaves.base
+ 24  85 107  leaves.highlight
+ 54 127 134  leaves.accent1
+101 172 161  leaves.accent2
+ 56  29  67  maple.occlusion
+ 97  48  81  maple.shadow
+158  71  96  maple.base
+201  98  99  maple.highlight
+226 132  98  maple.accent1
+255 198 139  maple.accent2
+ 21  36  66  grass.occlusion
+ 35  56 100  grass.shadow
+ 45  84 113  grass.base
+ 51 104 137  grass.highlight
+ 56 134 149  grass.accent1
+ 88 180 177  grass.accent2
+ 16  25  50  pine.occlusion
+ 21  37  71  pine.shadow
+ 29  56  87  pine.base
+ 35  85 114  pine.highlight
+ 10  56  72  river.occlusion
+ 13  80 104  river.shadow
+ 11 105 161  river.base
+ 26 139 189  river.highlight
+ 50 204 212  river.accent1
+192 232 248  river.accent2
+ 23  21  47  timber.occlusion
+ 49  32  67  timber.shadow
+ 87  44  73  timber.base
+139  78  81  timber.highlight
+199 126  93  timber.accent1
+ 64  54  92  sand.occlusion
+ 85  70 114  sand.shadow
+114  96 134  sand.base
+156 128 158  sand.highlight
+ 20  23  51  stone.occlusion
+ 52  50  85  stone.shadow
+ 84  85 127  stone.base
+136 147 190  stone.highlight
+ 41  25  62  roof.occlusion
+ 88  36  84  roof.shadow
+145  45  89  roof.base
+182  69  89  roof.highlight
+217 104  95  roof.accent1
+100  67 105  light.occlusion
+145  96 131  light.shadow
+194 145 140  light.base
+255 237 157  light.highlight
+162  62  56  glass.occlusion
+215 104  63  glass.shadow
+255 159  82  glass.base
+255 217  97  glass.highlight
+255 252 190  glass.accent1

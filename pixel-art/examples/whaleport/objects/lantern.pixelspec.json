@@ -1,0 +1,95 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "lantern",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "q": "@slate.shadow",
+    "Q": "@slate.base",
+    "E": "@slate.accent1",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "t": "@paint.highlight",
+    "y": "@lamp.occlusion",
+    "Y": "@lamp.shadow",
+    "j": "@lamp.base",
+    "J": "@lamp.highlight"
+  },
+  "layers": [
+    {
+      "name": "提环", "z": 0, "origin": [8, 2],
+      "rows": [
+        "......kkkkk......",
+        "....kkEEEEEkk....",
+        "...kEEQQQQQEEk...",
+        "..kEQQkkkkkQQQk..",
+        ".kEQQk.....kQQQk.",
+        ".kEQk.......kQQk.",
+        "kEQk.........kQQk",
+        "kEQk.........kQQk",
+        "kQQk.........kQQk",
+        "kQQk.........kQQk",
+        "kQQk.........kQQk",
+        ".kQQk.......kQQk.",
+        ".kQQQk.....kQQQk.",
+        "..kQQQkkkkkQQQk..",
+        "...kQQQQQQQQQk...",
+        "....kkQQQQQkk....",
+        "......kkkkk......"
+      ]
+    },
+    {
+      "name": "灯罩", "z": 1, "origin": [9, 12],
+      "rows": [
+        ".kkkkkkkkkkkkk.",
+        "kBBBBBBBBBBBBBk",
+        "kByyyyyyyyyyyBk",
+        "kByyyyyyyyytyBk",
+        "kByYYYYYYYYtyBk",
+        "kByJYYjJjYYtyBk",
+        "kByJYjjJjjYtyBk",
+        "kByJjjJJJjjtyBk",
+        "kByJjjJJJjjtyBk",
+        "kByYjJJJJJjtyBk",
+        "kByYjjJJJjjtyBk",
+        "kByYjjJJJjjYyBk",
+        "kByyyjjjjjyyyBk",
+        "kBBBBBjjjBBBBBk",
+        "kBBBBBBBBBBBBBk",
+        ".kkkkkkkkkkkkk."
+      ]
+    },
+    {
+      "name": "铜盖", "z": 2, "origin": [8, 8],
+      "rows": [
+        "......kkkkk......",
+        "......kqqqk......",
+        ".....kUUUUUk.....",
+        "...kkqqqqqqqkkk..",
+        "..kquuUUuBBqqqqk.",
+        ".kmmmmmmmmmmmmmk.",
+        "kkkkkkkkkkkkkkkkk",
+        ".mb...........mb.",
+        ".mb...........mb.",
+        ".Ub...........Ub.",
+        ".Ub...........Ub.",
+        ".Ub...........Ub.",
+        ".mb...........mb.",
+        ".mb...........mb.",
+        ".mb...........mb.",
+        ".bb...........bb.",
+        ".bb...........bb.",
+        "kkkkkkkkkkkkkkkkk",
+        "kquuuuuuuuuuuuuqk",
+        "kqqqqqqqqqqqqqqqk",
+        "kBmUYjUuuBBBBBBBk",
+        "kqqqqqqqqqqqqqqqk",
+        "kkkkkkkkkkkkkkkkk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "shade",
+  "canvas": [53,17],
+  "anchor_px": [24,7],
+  "palette": {
+    "m": "@grass.base",
+    "l": "@grass.shadow",
+    "k": "@grass.occlusion"
+  },
+  "layers": [
+    {
+      "name": "地面投影", "z": 0, "origin": [0,1],
+      "rows": [
+        ".............m............m...m....m.................",
+        "...........mmmmmmmmmmmmmmmlmmmmmmmmmmmmm.............",
+        "......m..mmmmmmmmmmmmmlllllllllmmmmmmmmmmmmmm........",
+        "...mmmmmmmmmmmmmmlllllllllllllllllmmmmlmmmlmmlmm.m...",
+        "mmmmmmmmmmmmmmmllllllllllllllllllllllllllllllllllmmmm",
+        "..mmmmmmmlmmmmlllllllllllklllllllllllllllllmmlmmmmmmm",
+        ".mmmmmlllllllllllllkkkkkkkkkkkkklllllllmlmmmmmmmmmmmm",
+        ".mmmmllllllllllllllllllllklllllllllllllllmmmmlmmmmmm.",
+        ".mmmmmllllllllllllllllllllllllllllllllllllllllllllmm.",
+        "..mmmmmmmlmllllllllllllllllllllllllllllllllllllllll..",
+        "...mmmmmmmmmmmmlllllllllllllllllllllllllllllllllll...",
+        "......mmmmmmmmmmmllllllllllllllllllllllllllmmlm......",
+        ".....mmmmmmmmmmmmmmmmmlllllllmmlmmmmmmlmmmmm.........",
+        ".........m...mmmmmmmmmmmmmmmmmmmmmmmmmmm.............",
+        "..........................m.........................."
+      ]
+    }
+  ]
+}

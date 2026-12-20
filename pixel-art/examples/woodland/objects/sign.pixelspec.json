@@ -1,0 +1,70 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "sign",
+  "canvas": [28,29],
+  "anchor_px": [14,28],
+  "palette": {
+    "a": "@timber.occlusion",
+    "y": "@timber.accent1",
+    "T": "@sand.highlight",
+    "x": "@timber.highlight",
+    "b": "@timber.shadow",
+    "c": "@timber.base"
+  },
+  "layers": [
+    {
+      "name": "木桩", "z": 0, "origin": [11,1],
+      "rows": [
+        ".aaaaa.",
+        "ayyTTya",
+        "ayxxxya",
+        "abxyyba",
+        "abbbbba",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "axxcbca",
+        "ayxccca",
+        "axxccca",
+        "acccbba",
+        "bccbbbb"
+      ]
+    },
+    {
+      "name": "指路牌", "z": 1, "origin": [1,5],
+      "rows": [
+        ".aaaaaaaaaaaaaaaaaaaa....",
+        ".ayyyyyyyyyyyyyyyyyyaa...",
+        ".axxxxxxxxxxxxaxxxxxxaa..",
+        ".axaxxyyyyyyyxxaxxxxxxaa.",
+        ".axxxaaaaaaaaaaaaxxxxxxaa",
+        ".axxxxxxxxxxxxxaxxxxxxaa.",
+        ".accccccccccccacccccaaa..",
+        ".aaaaaaaaaaaaaaaaaaaaa...",
+        ".aaaaaaaaaaaaaaaaaaaaaaa.",
+        "...aayyyyyyyyyyyyyyyyyya.",
+        "..aaxxxxxxaxxxxxxxxxxxxa.",
+        ".aaxxxxxxaxxyyyyyyyxxaxa.",
+        "aaxxxxxxaaaaaaaaaaaaxxxa.",
+        ".aaxxxxxxaxxxxxxxxxxxxxa.",
+        "..aaacccccacccccccccccca.",
+        "...aaaaaaaaaaaaaaaaaaaaa.",
+        "....aaaaaaaaaaaaaaaaaaaa."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "chest",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "y": "@lamp.occlusion",
+    "Y": "@lamp.shadow",
+    "j": "@lamp.base",
+    "J": "@lamp.highlight"
+  },
+  "layers": [
+    {
+      "name": "箱体", "z": 0, "origin": [3, 7],
+      "rows": [
+        ".........kkkkkkkk.........",
+        "......kkkrrrrrrrrkkk......",
+        "....kkrrrrrrrrrrrrrrkk....",
+        "...kttttttttttttttttttk...",
+        "..krrrrrrrrrrrrrrrrrrrrk..",
+        ".kffffffffffffffffffffffk.",
+        "krRRRRRRRRRRRRRRRRRRRRrrrk",
+        "krRRRRRRRRRRRRRRRRRRRRrrrk",
+        "krRRRRRRRRRRRRRRRRRRRRrrrk",
+        "krRRRRRRRRRRRRRRRRRRRRrrrk",
+        "krrrrrrrrrrrrrrrrrrrrrrrrk",
+        "krrrrrrrrrrrrrrrrrrrrrrrrk",
+        "krrrrrrrrrrrrrrrrrrrrrrrrk",
+        "kBBBBBrrrrrrrrrrrrrrBBBBBk",
+        "kBBmmmmmmmmmmmmmmmmmmmmBBk",
+        "kBBBBBBBBBBBBBBBBBBBBmmBBk",
+        "kBBmmmmuuuuuuuuuuummmmmBBk",
+        "kBBmmmmmmmmmmmmmmmmmmmmBBk",
+        "kBBBBBBBBBBBBBBBBBBBBmmBBk",
+        "kBBmmmmuuuuuuuuuuummmmmBBk",
+        "kBBmmmmmmmmmmmmmmmmmmmmBBk",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk",
+        ".kkkkkkkkkkkkkkkkkkkkkkkk."
+      ]
+    },
+    {
+      "name": "包角", "z": 1, "origin": [4, 9],
+      "rows": [
+        "...bbbb..........bbbb...",
+        "...bYmb..........bYmb...",
+        "...bYmb..........bYmb...",
+        "...bjmb..........bjmb...",
+        "...bjmb..........bjmb...",
+        "...bbmb..........bbmb...",
+        "...bjmb..........bjmb...",
+        "...bYmb..........bYmb...",
+        "kkkkkkkkkkkkkkkkkkkkkkkk",
+        "UUUUUUUUUUUUUUUUUUUUUUUU",
+        "yyyyyyyyyyyyyyyyyyyyyyyy",
+        "kkkkkkkkkkkkkkkkkkkkkkkk",
+        "...bYmb..........bYmb...",
+        "...bYmb..........bYmb...",
+        "...bYmb..........bYmb...",
+        "...bbmb..........bbmb...",
+        "...bYmb..........bYmb...",
+        "...bYmb..........bYmb...",
+        "bbbbbbb..........bbbbbbb",
+        "bUUUUUb..........bUUUUUb",
+        "bmmmmmb..........bmmmmmb",
+        "bbbbbbb..........bbbbbbb"
+      ]
+    },
+    {
+      "name": "锁", "z": 2, "origin": [12, 16],
+      "rows": [
+        "bbbbbbbb",
+        "bjjjjjjb",
+        "bJYkkYYb",
+        "bYkkkkYb",
+        "bYYkkYYb",
+        "bYYkkYYb",
+        "bYYYYYYb",
+        "bbbbbbbb"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "fern",
+  "canvas": [32,36],
+  "anchor_px": [16,32],
+  "palette": {
+    "1": "@clay.occlusion",
+    "2": "@wood.occlusion",
+    "4": "@wood.base",
+    "6": "@wood.accent1",
+    "7": "@wood.accent2",
+    "a": "@clay.shadow",
+    "e": "@clay.base",
+    "o": "@clay.accent1",
+    "T": "@leaf.occlusion",
+    "P": "@berry.highlight",
+    "p": "@berry.accent1",
+    "M": "@berry.base",
+    "l": "@leaf.highlight",
+    "g": "@leaf.base",
+    "L": "@leaf.accent1",
+    "t": "@leaf.shadow"
+  },
+  "layers": [
+    {
+      "name": "小陶盆", "z": 0, "origin": [5,17],
+      "rows": [
+        ".....111111111111.....",
+        "...1166666666666611...",
+        "..166111111111111661..",
+        ".16111111111111111161.",
+        "1611122222222222211161",
+        "1612222224222222242161",
+        "1612222224222422222161",
+        "1a622222222222222226a1",
+        "1aa6622222222222266aa1",
+        "1aaaa666666666666aaaa1",
+        "1aaaaaaaaaaaaaaaaaaaa1",
+        ".1aaaaaaaaaaaaaaaaaa1.",
+        "..1aaaaaaaaaaaaaaaa1..",
+        "...1eaaaaaaaaaaaaa1...",
+        "...1ee666oooeeeeaa1...",
+        "...1ee666oooeeeeaa1...",
+        "...1eeo66oooeeeeaa1...",
+        "....1eooooooeeeea1....",
+        "......1oooooeee1......"
+      ]
+    },
+    {
+      "name": "仙人掌", "z": 1, "origin": [5,2],
+      "rows": [
+        "..........TT...........",
+        ".........TPpT..........",
+        "........TpPPPT.........",
+        "........TTP7PMT........",
+        ".......TlgMPMT.........",
+        "......TgLggMtT.........",
+        ".....TglllglgtT...TT...",
+        ".....TglllgggttTTTPpT..",
+        "..TTTTglllgggttlgpPPPT.",
+        ".TlgtgglLlgggglLlgP7PMT",
+        "TlLlgttlllglgglllgMPMT.",
+        "TlllglttllgggglllggMtT.",
+        "TlllggttllgggglllgggttT",
+        "TlllggttLlgggglLlgggttT",
+        "TlLlgtttllglgglllglgttT",
+        "TtlgtlttllgggglllgggttT",
+        ".TtttttlllgggtlllggtttT",
+        "..TTtTglLlgggtlLlggttT.",
+        "....TTglllglgttlgtlttT.",
+        ".....TtglgggttttttttT..",
+        "......TtlgttttTTTtTT...",
+        ".......TLttttT...T.....",
+        "........TTtlT..........",
+        "..........TT..........."
+      ]
+    }
+  ]
+}

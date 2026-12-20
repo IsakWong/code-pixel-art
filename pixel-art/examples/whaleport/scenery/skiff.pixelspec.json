@@ -1,0 +1,101 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "skiff",
+  "canvas": [62, 28],
+  "anchor_px": [31, 27],
+  "palette": {
+    "k": "@slate.occlusion",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "J": "@lamp.highlight",
+    "n": "@ocean.occlusion",
+    "N": "@ocean.shadow",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight",
+    "C": "@ocean.accent1",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "倒影", "z": 0, "origin": [3, 23],
+      "segments": [
+        "50N",
+        "50.",
+        "6.39n5.",
+        "18.19n13.",
+        "10.28N12."
+      ]
+    },
+    {
+      "name": "船舷", "z": 1, "origin": [1, 5],
+      "segments": [
+        "59.k",
+        "11.bUub7.bUub7.bUub7.bUub8.2kUk",
+        ".2k8.k2mk7.k2mk7.k2mk7.k2mk5.3k2Uk.",
+        ".kB4k4.k2mk7.k2mk7.k2mk7.k2mk.4kB2U2rk.",
+        "2.k4B5k2mk7.k2mk7.k2mk7.k2m2k3B2U3rfk.",
+        "2Uk8Bk2m9k2m9k2m9k2mk2B2U3r2frk.",
+        ".k4U5Bk2mk7Bk2mk7Bk2mk7Bk2m3U2r3f2Wk2.",
+        ".kf3r4UBk2mk7Bk2mk7Bk2mk6B4U3r3f2W2wk2.",
+        "2.k6fr33U2r6f2W2wfk3.",
+        "2.kw3W41f3W2w2frk3.",
+        "3.4w4W31f6W3w4fk4.",
+        "3.kr3f3w31W3wfUJUB2R2frk4.",
+        "4.kr7f27w7f2uRf3rk5.",
+        "4.k2r37f3R2f5rk5.",
+        "5.k2rf35R2f6r2k6.",
+        "6.2k42r2k8.",
+        "7.3k38r2k10.",
+        "9.39k12.",
+        "10.36k14."
+      ]
+    },
+    {
+      "name": "桨", "z": 2, "origin": [8, 2],
+      "rows": [
+        "..............................k..",
+        ".............................kku.",
+        "...........................kkkuuu",
+        "..........................kkuuuuk",
+        "........................kkkuuukk.",
+        ".......................kkuuuuk...",
+        ".....................kkkuuukk....",
+        "....................kkuuuuk......",
+        "...................kkuuukk.......",
+        ".................kkuuuuk.........",
+        "................kkuuukk..........",
+        "..............kkuuuWk............",
+        ".............kkuuukk.............",
+        "...........kkuuuukk..............",
+        "..........kkuuukk................",
+        "........kkuuuukk.................",
+        ".......kkmuukk...................",
+        "......kkmUmmm....................",
+        "....kkmUUmmm.....................",
+        "...kkmUmmmm......................",
+        ".kkmmUmmm........................",
+        "kkmUUmmm.........................",
+        ".kUmmmm..........................",
+        ".mmmmm...........................",
+        "..k.............................."
+      ]
+    },
+    {
+      "name": "浪花", "z": 3, "origin": [0, 22],
+      "segments": [
+        "2c2C2Fc2x2c.Cc3.C12.2c2.2C3.C2c5x4Cc6.",
+        "4.3c3x5.2x11.2x2c12.2c5.2cx4.",
+        "48.10x",
+        "2.7C49."
+      ]
+    }
+  ]
+}

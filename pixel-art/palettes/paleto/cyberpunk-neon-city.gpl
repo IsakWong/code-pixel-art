@@ -1,0 +1,22 @@
+GIMP Palette
+Name: CYBERPUNK / NEON CITY
+Columns: 8
+# Paleto
+# https://lospec.com/palette-list/cyberpunk-neon-city
+# CC0 / Paleto
+ 10  10  20  #0A0A14
+ 18  16  30  #12101E
+ 28  24  48  #1C1830
+ 42  36  69  #2A2445
+ 13  34  64  #0D2240
+ 10  58  92  #0A3A5C
+ 16  80 128  #105080
+ 24 112 168  #1870A8
+255   0 144  #FF0090
+255  68 204  #FF44CC
+  0 255 255  #00FFFF
+  0 204 255  #00CCFF
+204 255   0  #CCFF00
+255 102   0  #FF6600
+255 224  64  #FFE040
+232 232 255  #E8E8FF

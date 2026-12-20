@@ -1,0 +1,79 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "buoy",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "Q": "@slate.base",
+    "E": "@slate.accent1",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "a": "@paint.accent1",
+    "j": "@lamp.base",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight",
+    "C": "@ocean.accent1",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "信号杆", "z": 0, "origin": [13, 2],
+      "rows": [
+        "..k.............",
+        ".kjk....k.......",
+        "kjjjkkkkfkk.....",
+        ".kjEfffffffkk...",
+        ".kQEfaaaaafffkk.",
+        ".kQEfffffffffffk",
+        ".kQEffffffffkkk.",
+        ".kQEfffffkkk....",
+        ".kQEfkkkk.......",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        ".kQEk...........",
+        "..kk............"
+      ]
+    },
+    {
+      "name": "水鼓", "z": 1, "origin": [7, 15],
+      "rows": [
+        "......kkkkkk......",
+        "....kkRRRRRRkk....",
+        "...kRttttttRRRk...",
+        "..kRfffffffffRRk..",
+        ".kRRaRRRRRRRRRRRk.",
+        "kRRRaRRRRRRRRRRRRk",
+        "kRwwWWWWWWWWwwwwRk",
+        "kRwwWWWWWWWWwwwwRk",
+        "kRwwWWWWWWWWwwwwRk",
+        "kRwwWWWWWWWWwwwwRk",
+        ".kwwwwwwwwwwwwwwk.",
+        "..kRRRRRRRRRRRRk..",
+        "...kRRRRRRRRRRk...",
+        "....kkRRRRRRkk....",
+        "......kkkkkk......"
+      ]
+    },
+    {
+      "name": "波纹", "z": 2, "origin": [3, 27],
+      "rows": [
+        "cccCCFFCCcxxxxxCCCCcc.CCc",
+        "...cxxxcccxxxxxxxcc......",
+        ".........................",
+        "......ccCcx...xccCCc....."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "sign",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "Q": "@slate.base",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "g": "@grass.shadow",
+    "v": "@grass.highlight"
+  },
+  "layers": [
+    {
+      "name": "木桩", "z": 0, "origin": [13, 6],
+      "rows": [
+        "kkkkkkk",
+        "kUUUUUk",
+        "kumbbbk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kumBBBk",
+        "kkkkkkk"
+      ]
+    },
+    {
+      "name": "箭牌", "z": 1, "origin": [3, 9],
+      "rows": [
+        ".kkkkkkkkkkkkkkkkkkk.......",
+        "kUUUUUUUUUUUUUUUUUUUk......",
+        "kBuuuuuuuuuuuuuuuuuuBk.....",
+        "kBWuuuuuuuuuuubuuuuuuBkk...",
+        "kBbQuuuuuuuuuubbbuuuuuuBk..",
+        "kBuuuubbbbbbbbbbbbbuuuuuBk.",
+        "kBuuuubbbbbbbbbbbbbbuuBBBBk",
+        "kBuuuuuuuuuuuubbbuuuuBBBBk.",
+        "kBuuuuuuuuuuuubuuuuBBBBBk..",
+        "kBBBBBBBBBBBBBBBBbbbBBkk...",
+        "kbbbbbbbbbbbbbbbBBBBBk.....",
+        "kBBBBBBBBBBBBBBBBBBBk......",
+        ".kkkkkkkkkkkkkkkkkkk......."
+      ]
+    },
+    {
+      "name": "草", "z": 2, "origin": [5, 25],
+      "rows": [
+        "g....g............g..g",
+        ".gv...gv........vg.vg.",
+        ".gvg..gvg......gvggvg.",
+        "..gvg..gvg....gvggvg..",
+        "..gvg..gvg....gvggvg..",
+        "...ggg..ggg..gggggg..."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "shell",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "q": "@slate.shadow",
+    "E": "@slate.accent1",
+    "W": "@slate.accent3",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "t": "@paint.highlight",
+    "a": "@paint.accent1",
+    "J": "@lamp.highlight",
+    "c": "@ocean.highlight",
+    "C": "@ocean.accent1",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "扇贝", "z": 0, "origin": [2, 4],
+      "rows": [
+        ".............kkk.............",
+        "........kkk.kaaak.kkk........",
+        ".......kaaakaWaaakaaak.......",
+        "......kaWaaaaaaaaRWaaak......",
+        ".....kRaaaaaRattaRaaaaRk.....",
+        "....kkRaattaRattRRattaRkk....",
+        "...kaaaRattRRRttRRattRRaak...",
+        "..kaWaaaRRttRRttRRttRRWaaak..",
+        ".kRaaaaaRRttRRttRRttRaataaRk.",
+        ".kRaaataRRttRRttRRttRatttaRk.",
+        ".kRRatttRRRttRttRttRRtttaRRk.",
+        "..kaaatttRRttRttRttRtttRRRk..",
+        ".kaWaaatttRRtRRtRtRRttRRRaak.",
+        "kRaaaaaRtttRttRtRtRRtRRRtaaRk",
+        "kRaataaRRttRRtRtRtRtRRRttaaRk",
+        "kRRatttRRRRtRRtRRRRtRRtaaaRRk",
+        ".kRRRRtttRRRRRRRRRRRRRRRRRRk.",
+        "..kRRRRRtttRRRRRRRRRRRRRRRk..",
+        "...kkkRRRRtttRRRRRRRRRRkkk...",
+        "......kkRRRRttttRRRRRkk......",
+        "........kkRRRRtRRRRkk........",
+        "..........kRRRkRRRk..........",
+        "...........kkRkRkk...........",
+        ".............k.k............."
+      ]
+    },
+    {
+      "name": "珠母", "z": 1, "origin": [4, 14],
+      "rows": [
+        ".........CFFFCq..........",
+        "........FJJJFFFq.........",
+        ".......CJJJJJFFCq........",
+        "......CFJJJJJFFFCq.......",
+        "......CFJJJJJFFFCEq......",
+        "......CFFJJJFFFFCEq......",
+        "......CCFFFFFFFCCEq......",
+        "....aaCCFFFFFFFCCEqaa....",
+        "..rarrqCCCFFFWFcEEqrrar..",
+        ".rarrrrqCCCCCCCEEqrrrrar.",
+        "rtarrrrrqCCCCCEEqrrrrratr",
+        "rttarrrrrqEEEEEqrrrrrattr",
+        "rtttaaaarrqqqqqrraaaatttr",
+        ".rttttttaaaaaaaaattttttr.",
+        "..rrWWWWWWWWWWWWWWWttrr..",
+        "....rrrtttttttttttrrr....",
+        ".......rrrrrrrrrrr......."
+      ]
+    }
+  ]
+}

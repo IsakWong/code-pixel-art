@@ -1,0 +1,62 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "turtle",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "p": "@grass.occlusion",
+    "g": "@grass.shadow",
+    "G": "@grass.base",
+    "v": "@grass.highlight",
+    "V": "@grass.accent1",
+    "L": "@grass.accent2"
+  },
+  "layers": [
+    {
+      "name": "四足", "z": 0, "origin": [2, 14],
+      "rows": [
+        "....................kkkkk....",
+        "...................kvvvvvk...",
+        "..................kvvvVVVvk..",
+        ".................kvvvvvvvvvk.",
+        "................kvvvvvvvkvvvk",
+        ".k..............kvvvvvvvkvvvk",
+        "kGkkkk........kkkvvvvvvvkvvvk",
+        ".kGGGGkkkkk..kvvvvvvvvvvvvvvk",
+        "..kGGGGGGGGk.kvvvvvvvvVgggvvk",
+        "...kGGGGGGk..kvvvvvvvvvvvvvk.",
+        "....kGGGGk...kvvvvvvvvvvvvk..",
+        "....kGGGGGk..kvvvvvvvvvvvk...",
+        "....kGGGGGk..kGGGGGkkkkkk....",
+        "....kGGGGGk..kGGGGGk.........",
+        "....kvvvvk...kvvvvk..........",
+        ".....kkGk.....kkGk...........",
+        ".......k........k............"
+      ]
+    },
+    {
+      "name": "龟甲", "z": 1, "origin": [4, 9],
+      "rows": [
+        ".......kkkkk........",
+        ".....kkgggggkk......",
+        "....kggGGGGGggk.....",
+        "...kgGgVVVVggGgk....",
+        "..kgGGgvvvvvvgGgk...",
+        ".kgGGGgvvvvvvgGGgk..",
+        "kgGGGgvvvvvvvvgGGgk.",
+        "kgGGGgvvvvvvvvgGGgk.",
+        "kgGGGppppvvvggGGGgk.",
+        "kgGGpGGGgppppGGGGgk.",
+        "kgGGpGGGGpGGGpGGGgk.",
+        "kggpGGGGGpGGGpGGggk.",
+        ".kggGGGGGpGGGGpggkk.",
+        "kVLLLLLLLLLLLLLLLVVk",
+        "kVVVVVVVVVVVVVVVVVVk",
+        "kVVVVVVVVVVVVVVVVVVk",
+        ".kkkkkkgggggkkkkkkk.",
+        ".......kkkkk........"
+      ]
+    }
+  ]
+}

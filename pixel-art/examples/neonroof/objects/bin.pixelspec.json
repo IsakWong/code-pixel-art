@@ -1,0 +1,74 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "bin",
+  "canvas": [48, 48],
+  "anchor_px": [24, 46],
+  "palette": {
+    "k": "@steel.occlusion",
+    "q": "@steel.shadow",
+    "Q": "@steel.base",
+    "e": "@steel.highlight",
+    "E": "@steel.accent1",
+    "U": "@steel.accent3",
+    "n": "@tube.occlusion",
+    "N": "@tube.shadow",
+    "c": "@tube.base"
+  },
+  "layers": [
+    {
+      "name": "筒身", "z": 0, "origin": [12, 20],
+      "rows": [
+        "kkkkkkkkkkkkkkkkkkkkkkkk",
+        "keeeeeeeeeeeeeeeeeeeeeek",
+        "keeeeeeeeeeeeeeeeeeeeeek",
+        "keeeeeeeeeeeeeeeeeeeeeek",
+        "keeeeeeeeeeeeeeeeeeeeeek",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "kEQeeEQeeEQeeEQeeEQeeEQk",
+        "keQeeeQeeeQeeeQeeeQeeeQk",
+        "kqqqqqqqqqqqqqqqqqqqqqek",
+        "keeeeeeeeeeeeeeeeeeeeeek",
+        "kkkkkkkkkkkkkkkkkkkkkkkk"
+      ]
+    },
+    {
+      "name": "掀盖", "z": 1, "origin": [10, 17],
+      "rows": [
+        ".qqqqqqqqqqqqqqqqqqqqqqqqqq.",
+        "qccccccccccccccccccccccccccq",
+        "qNNNNNNNNNNNNNNNNNNNNNNNNNNq",
+        "qNNNNqqqqqqqqqqqqqqqqqqNNNNq",
+        "qNNNNqqqqqqqqqqqqqqqqqqNNNNq",
+        "qNNNNqqqqqqqqqqqqqqqqqqNNNNq",
+        "qNNNNNNNNNNNNNNNNNNNNNNNNNNq",
+        ".qqqqqqqqqqqqqqqqqqqqqqqqqq.",
+        "............................",
+        "............................",
+        "............................",
+        "........UUUUUUUUUUUU........",
+        "........UUUUUUUUUUUU........",
+        "........UUnnnnnnnnUU........",
+        "........UUUUUUUUUUUU........",
+        "........UUUNNNNNNUUU........",
+        "........UUUUUUUUUUUU........",
+        "........UUUUUUUUUUUU........"
+      ]
+    }
+  ]
+}

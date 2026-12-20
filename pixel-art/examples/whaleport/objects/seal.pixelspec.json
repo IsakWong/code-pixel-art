@@ -1,0 +1,82 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "seal",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "q": "@slate.shadow",
+    "Q": "@slate.base",
+    "e": "@slate.highlight",
+    "E": "@slate.accent1",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "B": "@wood.shadow"
+  },
+  "layers": [
+    {
+      "name": "尾鳍", "z": 0, "origin": [17, 13],
+      "rows": [
+        "......k.......",
+        ".....kQk....k.",
+        ".....kQQk..kQk",
+        ".....kQQQkkQQk",
+        "....kQQeQQQQQk",
+        "....kQQeQQQQk.",
+        "....kQQQeQQQk.",
+        "...kQQQQeQQQk.",
+        "...kQQQeQQQQk.",
+        "..kQQQQeQQQk..",
+        ".kQQQQeQQQk...",
+        ".kQQQQeQQk....",
+        "kQQQQQQQk.....",
+        ".kkkkkQk......",
+        "......k......."
+      ]
+    },
+    {
+      "name": "肚皮", "z": 1, "origin": [4, 8],
+      "rows": [
+        "......kkkkkk...........",
+        "....kkEEEEEEkk.........",
+        "...kEWWWWWEEEEk........",
+        "..kEWWWWWWWEEEEk.......",
+        ".kEWWWWWWWWWEEEEk......",
+        ".kWWWWWWWWWWWEEEk......",
+        "kEWWWWWWWWWWWEEEEk.....",
+        "kEWWWWWWWWWWWEEEEk.....",
+        "kEWWWWWWWWWWWEEEEk.....",
+        "kEWWWWWWWWWWWEEEEek....",
+        "kEEWWWWWWWWWEEEEEeek...",
+        ".kEEWWWWWWWEEEEEeeeek..",
+        ".kEEEWWWWWEEEEEEweeeek.",
+        ".keEEEEEEEEEEEEwwweeeek",
+        ".kewEEEEEEEEEEwwwwweeek",
+        ".kewwwEEEEEEwwwwwwweeek",
+        ".kewwwwwwwwwwwwwQwweeek",
+        "..kewwwwQQQwwwwQQQeeek.",
+        "...kewwwwQQQQQQQQeeek..",
+        "....kewwwwwQQQQweeek...",
+        ".....keewwwwwweeeek....",
+        "......kkeeeeeeeekk.....",
+        "........kkkkkkkk......."
+      ]
+    },
+    {
+      "name": "胡子", "z": 2, "origin": [3, 10],
+      "rows": [
+        "......WWWWWW....",
+        "................",
+        "................",
+        "................",
+        ".............WW.",
+        ".....k......k...",
+        ".....k......k...",
+        ".....k.qkq..k...",
+        "eee....wqw...QQQ",
+        "......BwwwB.....",
+        ".ee.........QQ.."
+      ]
+    }
+  ]
+}

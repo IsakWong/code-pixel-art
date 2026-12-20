@@ -1,0 +1,9 @@
+three.js r180 · MIT
+https://www.npmjs.com/package/three/v/0.180.0
+https://github.com/mrdoob/three.js/tree/r180
+许可见同目录 LICENSE。仅打包离线预览用到的模块，未修改上游源码。
+
+在独立构建目录安装 three@0.180.0 和 esbuild@0.25.10，建立 entry.js 并写入以下内容。
+export { WebGLRenderer, OrthographicCamera, Scene, PlaneGeometry, Mesh, MeshBasicMaterial, CanvasTexture, NearestFilter, SRGBColorSpace } from 'three';
+
+npx esbuild entry.js --bundle --minify --format=iife --global-name=THREE --target=es2020 --outfile=three.min.js --banner:js="/* three.js r180 | MIT | see LICENSE */"

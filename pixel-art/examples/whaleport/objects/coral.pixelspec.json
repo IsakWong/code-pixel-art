@@ -1,0 +1,67 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "coral",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "Q": "@slate.base",
+    "e": "@slate.highlight",
+    "E": "@slate.accent1",
+    "W": "@slate.accent3",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "Y": "@lamp.shadow",
+    "g": "@grass.shadow",
+    "c": "@ocean.highlight"
+  },
+  "layers": [
+    {
+      "name": "枝杈", "z": 0, "origin": [3, 3],
+      "rows": [
+        "...............r............",
+        ".............rrtr...........",
+        "..........r.rRtttr..........",
+        "........rrtrrRftRr..........",
+        ".......rRtttrRftRr...r......",
+        ".......rRftRrRftRr.rrtr.....",
+        "...r...rRftRrRftRrrRtttr....",
+        ".rrtr..rRftRrRftfRrRftRr....",
+        "rRtttr.rRftr.rRftfRRftRr....",
+        "rRftRrrRftRr..rRftfRftRr....",
+        "rRftRrrRftRr...rRftRftRrrr..",
+        "rRftRrrRftRr...rRftRftRrRtr.",
+        "rRftRRrRftfRr..rRftRftRRtttr",
+        "rRfttfRRRftRr..rRftRfRRtttr.",
+        ".rRRRttfRRtfRr.rRftRRftffRRr",
+        "..rrRRRttfRRfRrrRftRftfRRRr.",
+        "....rrRRRttftRrRRttfRfRRrr..",
+        "......rrRRRttRRttfRRrrRr....",
+        "........rrRRRttffRrr..r.....",
+        ".........rRRtffRRr..........",
+        ".........rRffRRrr...........",
+        ".........rRfRRr.............",
+        ".........rRftRr.............",
+        ".........rRftRr.............",
+        "..........rrrr.............."
+      ]
+    },
+    {
+      "name": "潮石", "z": 1, "origin": [4, 21],
+      "rows": [
+        "g..........kkkkkkk........",
+        "gcg......kkEEEEEEQkk.....g",
+        ".gcgg...kQQQQQQQWQQQk..gcg",
+        ".gcgkkYkQeeeeeeeWQQQQkgcg.",
+        ".gkkQQYkQQQQQQQWWWQQQkgcg.",
+        "kkQEEYYYQQQQQQQQWQQQQkcgg.",
+        "kQQQQQYkQQQQQQQQWQQQQkg...",
+        "kkQQQQYQkQQQQQQQQQQQk.....",
+        "..kkQQQQQkkQQQQQQQkk......",
+        "....kkkkkkkkkkkkkk........"
+      ]
+    }
+  ]
+}

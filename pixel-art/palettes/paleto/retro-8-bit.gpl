@@ -1,0 +1,22 @@
+GIMP Palette
+Name: Retro 8-Bit
+Columns: 8
+# Paleto
+# https://lospec.com/palette-list/retro-8-bit
+# CC0 / Paleto
+ 26  10  46  #1A0A2E
+ 46  16  68  #2E1044
+ 60  32  96  #3C2060
+ 90  56 136  #5A3888
+136  96 176  #8860B0
+184 152 216  #B898D8
+221 200 240  #DDC8F0
+255 255 255  #FFFFFF
+255 221   0  #FFDD00
+255 136   0  #FF8800
+255  68  68  #FF4444
+ 68 221 255  #44DDFF
+ 34 136 204  #2288CC
+ 68 204  68  #44CC44
+255  68 170  #FF44AA
+136  68   0  #884400

@@ -1,0 +1,84 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "mailbox",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "a": "@paint.accent1",
+    "Y": "@lamp.shadow",
+    "j": "@lamp.base"
+  },
+  "layers": [
+    {
+      "name": "柱脚", "z": 0, "origin": [7, 18],
+      "rows": [
+        "....kkkkkkkkk....",
+        "....kBUBBBBBk....",
+        "....kBUmBBBBk....",
+        "....kBUmBBBBk....",
+        "....kBUmBBBBk....",
+        "....kBUmBBBBk....",
+        "....kBUmBBBBk....",
+        "....kBUmBBBBk....",
+        "....kBUmBBBBk....",
+        "....kBUmBBBBk....",
+        "kuuuuuuuuuuuuuuuk",
+        "kbbbbbbbbbbbbbbbk",
+        "kkkkkkkkkkkkkkkkk"
+      ]
+    },
+    {
+      "name": "邮箱", "z": 1, "origin": [3, 6],
+      "rows": [
+        "........kkkkkkk.kkk......",
+        ".....kkkRRRRRRRkRRRkk....",
+        "....kRttttttttttttRRRk...",
+        "..kkaaaaaaaaRRRRRRRRRRk..",
+        ".kfffffffffffRRRRRRRRRk..",
+        ".kffffffffffRrrrrrrrrrrk.",
+        ".kffffffffffRrkkkkkkkrrk.",
+        ".kffffffffffRrrfffffrrrk.",
+        ".kffffffffffRrrrrrrrrrrk.",
+        ".kffffffffffRrrrrrrrrrrk.",
+        ".kfffffffffffrrrrrrrrrrk.",
+        ".kfffffffffffrrrrrrrrrrk.",
+        ".kfffffffffffrrrrrrrrrrk.",
+        ".krrrrrrrrrrrrrrrrrrrrrk.",
+        ".kUUUUUUUUUUUUUUUUUUUUUk.",
+        "kmmmmmmmmmmmmmmmmmmmmmmmk",
+        ".kkkkkkkkkkkkkkkkkkkkkkk."
+      ]
+    },
+    {
+      "name": "信件与旗", "z": 2, "origin": [7, 3],
+      "rows": [
+        ".............bbbbbbbbb",
+        ".............bjjjjjjYb",
+        ".............bYYYYYYYb",
+        ".............bYYYYYYYb",
+        ".............bbbbbbbbb",
+        "............bbb.......",
+        "...........bYYYb......",
+        "...........bYYYb......",
+        "...........bYYYb......",
+        "bbbbbbbb....bbb.......",
+        "bBWWWWBb..............",
+        "bWBBWBWb..............",
+        "bWWWBWWb..............",
+        "bWWWWWWb..............",
+        "bbbbbbbb.............."
+      ]
+    }
+  ]
+}

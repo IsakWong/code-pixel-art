@@ -1,0 +1,56 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "lantern",
+  "canvas": [16,24],
+  "anchor_px": [8,1],
+  "palette": {
+    "o": "@brass.occlusion",
+    "D": "@brass.shadow",
+    "C": "@brass.base",
+    "B": "@brass.highlight",
+    "E": "@brass.accent1",
+    "F": "@brass.accent2"
+  },
+  "layers": [
+    {
+      "name": "铜壳", "z": 0, "origin": [2,0],
+      "rows": [
+        "....oooo....",
+        "....o..o....",
+        "....o..o....",
+        "...oDDDDoo..",
+        "..oDCBBCDo..",
+        ".oBBBBBBBBo.",
+        "oDDCCCCCDDDo",
+        "oooooooooooo",
+        ".oDDDDDDDDo.",
+        ".oDDDDDDDDo.",
+        ".oDDDDDDDDo.",
+        ".oDDDDDDDDo.",
+        ".oDDDDDDDDo.",
+        ".oDDDDDDDDo.",
+        ".oDDDDDDDDo.",
+        ".oDDDDDDDDo.",
+        "oooooooooooo",
+        "oBBBBBBBBBBo",
+        ".oDDDDDDDDo.",
+        "..oooooooo..",
+        "....oDo.....",
+        ".....o......"
+      ]
+    },
+    {
+      "name": "灯芯", "z": 1, "origin": [4,8],
+      "rows": [
+        "BBB..BBB",
+        "EEB..EEB",
+        "EEB..EEB",
+        "FFB..FFB",
+        "FFB..FFB",
+        "FFB..FFB",
+        "FFB..FFB",
+        "BBB..BBB"
+      ]
+    }
+  ]
+}

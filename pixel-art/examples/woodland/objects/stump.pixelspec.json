@@ -1,0 +1,47 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "stump",
+  "canvas": [24,18],
+  "anchor_px": [12,16],
+  "palette": {
+    "a": "@timber.occlusion",
+    "b": "@timber.shadow",
+    "x": "@timber.highlight",
+    "c": "@timber.base",
+    "T": "@sand.highlight",
+    "y": "@timber.accent1"
+  },
+  "layers": [
+    {
+      "name": "树皮", "z": 0, "origin": [2,6],
+      "rows": [
+        "..aaaaaaaaaaaaaaaaa..",
+        "..abbbbbbbbbbbbbbba..",
+        "..axcccxccbxbbabbba..",
+        "..axcccxccbxbbabbba..",
+        "..abcccbccbbbbbbbba..",
+        "..abcccbccbbbbbbbba..",
+        ".abcccbccbbbbbbbbbba.",
+        "bbccxcbbcbbbabbcbbbab",
+        ".bcccbcbccbbbbbccbbb.",
+        "..ccbbcccbbbcbbbbb...",
+        "..........b.........."
+      ]
+    },
+    {
+      "name": "年轮", "z": 1, "origin": [3,2],
+      "rows": [
+        "....aaaaaaaaaaa....",
+        "..aaxxTTTTTxxxxaa..",
+        ".axxyyyyycyyyyyxxa.",
+        "axyyyccccxccccyyyxa",
+        "axyycTTxxxxxTTcyyxa",
+        "axyyyccbcxccccyyyxa",
+        ".axxybbyycyyyyyxxa.",
+        "..abbxxxxyxxxxxaa..",
+        "....aaaaaxaaaaa....",
+        ".........a........."
+      ]
+    }
+  ]
+}

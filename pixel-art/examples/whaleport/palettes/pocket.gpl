@@ -1,0 +1,68 @@
+GIMP Palette
+Name: pocket
+Columns: 8
+#
+ 17  45  53  slate.occlusion
+ 17  45  53  slate.shadow
+ 39 100  85  slate.base
+ 39 100  85  slate.highlight
+137 175  88  slate.accent1
+137 175  88  slate.accent2
+230 245 171  slate.accent3
+ 17  45  53  wood.occlusion
+ 39 100  85  wood.shadow
+ 39 100  85  wood.base
+137 175  88  wood.highlight
+230 245 171  wood.accent1
+ 17  45  53  paint.occlusion
+ 17  45  53  paint.shadow
+ 39 100  85  paint.base
+137 175  88  paint.highlight
+230 245 171  paint.accent1
+ 39 100  85  lamp.occlusion
+137 175  88  lamp.shadow
+230 245 171  lamp.base
+230 245 171  lamp.highlight
+ 17  45  53  grass.occlusion
+ 17  45  53  grass.shadow
+ 39 100  85  grass.base
+137 175  88  grass.highlight
+137 175  88  grass.accent1
+230 245 171  grass.accent2
+ 17  45  53  ocean.occlusion
+ 17  45  53  ocean.shadow
+ 39 100  85  ocean.base
+137 175  88  ocean.highlight
+137 175  88  ocean.accent1
+230 245 171  ocean.accent2
+ 39 100  85  sky.occlusion
+ 39 100  85  sky.shadow
+137 175  88  sky.base
+137 175  88  sky.highlight
+137 175  88  sky.accent1
+137 175  88  sky.accent2
+137 175  88  sky.accent3
+ 39 100  85  cloud.occlusion
+137 175  88  cloud.shadow
+137 175  88  cloud.base
+137 175  88  cloud.highlight
+230 245 171  cloud.accent1
+230 245 171  cloud.accent2
+ 17  45  53  haze.occlusion
+ 17  45  53  haze.shadow
+ 39 100  85  haze.base
+137 175  88  haze.highlight
+137 175  88  haze.accent1
+137 175  88  haze.accent2
+ 17  45  53  whale.occlusion
+ 17  45  53  whale.shadow
+ 39 100  85  whale.base
+ 39 100  85  whale.highlight
+137 175  88  whale.accent1
+230 245 171  whale.accent2
+230 245 171  whale.accent3
+ 39 100  85  surf.occlusion
+ 39 100  85  surf.shadow
+137 175  88  surf.base
+137 175  88  surf.highlight
+230 245 171  surf.accent1

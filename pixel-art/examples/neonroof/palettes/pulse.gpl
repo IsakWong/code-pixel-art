@@ -1,0 +1,69 @@
+GIMP Palette
+Name: pulse
+Columns: 8
+#
+ 19  12  37  steel.occlusion
+ 32  19  56  steel.shadow
+ 45  27  71  steel.base
+ 65  35  90  steel.highlight
+ 95  54 115  steel.accent1
+135  69 141  steel.accent2
+197 118 179  steel.accent3
+246 172 205  steel.accent4
+ 40  19  49  brick.occlusion
+ 66  25  56  brick.shadow
+ 99  34  66  brick.base
+145  55  73  brick.highlight
+194  74  78  brick.accent1
+243 117  90  brick.accent2
+255 161 120  brick.accent3
+144  35  64  amber.occlusion
+206  39  60  amber.shadow
+249  66  66  amber.base
+255 128  52  amber.highlight
+255 198  72  amber.accent1
+255 247 139  amber.accent2
+255 252 213  amber.accent3
+ 98  14 103  pink.occlusion
+160  13 166  pink.shadow
+233  33 205  pink.base
+255  61 183  pink.highlight
+255 156 234  pink.accent1
+255 246 239  pink.accent2
+ 12  40  99  tube.occlusion
+ 18  78 155  tube.shadow
+ 11 133 229  tube.base
+  5 222 250  tube.highlight
+ 81 255 238  tube.accent1
+189 255 237  tube.accent2
+ 23  39  55  leaves.occlusion
+ 23  87  78  leaves.shadow
+ 32 151  97  leaves.base
+131 212  83  leaves.highlight
+ 26   8  49  sky.occlusion
+ 49  12  70  sky.shadow
+ 85  16  96  sky.base
+117  18 121  sky.highlight
+167  22 150  sky.accent1
+214  34 170  sky.accent2
+246  67 188  sky.accent3
+255 125 198  sky.accent4
+125  24 135  mist.occlusion
+146  27 156  mist.shadow
+186  33 175  mist.base
+214  47 186  mist.highlight
+237  73 206  mist.accent1
+255 119 213  mist.accent2
+255 171 224  mist.accent3
+ 37  18  57  skyline.occlusion
+ 69  17  73  skyline.shadow
+100  21 101  skyline.base
+146  32 117  skyline.highlight
+192  56 152  skyline.accent1
+235  90 161  skyline.accent2
+247 134 172  skyline.accent3
+203  81 158  glass.occlusion
+232 131 245  glass.shadow
+253 202 241  glass.base
+255 246 219  glass.highlight
+255 187 134  glass.accent1

@@ -1,0 +1,82 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "basket",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "a": "@paint.accent1"
+  },
+  "layers": [
+    {
+      "name": "提梁", "z": 0, "origin": [6, 4],
+      "rows": [
+        ".......kkkkkk.......",
+        ".....kkUUUUUUkk.....",
+        "....kkUmmmmmmUkk....",
+        "...kUUmmmmmmmmUUk...",
+        "..kUmmmmkkkkmmmmUk..",
+        "..kUmmkk....kkmmUk..",
+        ".kUmmkk......kkmmUk.",
+        ".kUmmk........kmmUk.",
+        "kUmmkk........kkmmUk",
+        "kUmmk..........kmmmk",
+        "kUmmk..........kmmmk",
+        "kUmmk..........kmmmk",
+        ".m.................."
+      ]
+    },
+    {
+      "name": "编筐", "z": 1, "origin": [3, 11],
+      "rows": [
+        "......kkkkkkkkkkkkkk......",
+        "...kkkuuuuuuuuuuuuuukkk...",
+        ".kkuuubbbbbbbbbbbbbbuuukk.",
+        "kuubbbbbbbbbbbbbbbbbbbbuuk",
+        "kuubbbbbbbbbbbbbbbbbbbbuuk",
+        "kBBuuubbbbbbbbbbbbbbuuuBBk",
+        ".kBBBBuuuuuuuuuuuuuuBBBBk.",
+        ".kBBBBBBUUUBUUUBuuuBuuuBk.",
+        ".kBBBBBmmmBmmmBmmmBmmmBBk.",
+        ".kBBBBUUUBUUUBUUUBuuuBBBk.",
+        "..kBBmmmBmmmBmmmBmmmBBBk..",
+        "..kBBBBBUUUBUUUBuuuBuuuk..",
+        "..kBBBBmmmBmmmBmmmBmmmBk..",
+        "..kBBBUUUBUUUBUUUBuuuBBk..",
+        "...kBmmmBmmmBmmmBmmmBBk...",
+        "...kBBBBUUUBUUUBuuuBuuuk..",
+        "...kBBBmmmBmmmBmmmBmmmk...",
+        "....kkBBBBBBBBBBBBBBkk....",
+        "......kBBBBBBBBBBBBk......",
+        ".......kkkkkkkkkkkk......."
+      ]
+    },
+    {
+      "name": "盖布", "z": 2, "origin": [11, 12],
+      "rows": [
+        "......rrrr....",
+        "..rrrrRRRRrr..",
+        "..rRRRRRRRRRrr",
+        ".rRfWffWWffRRr",
+        ".rRWfWfWfWRRr.",
+        "rRRRfWfWWfRRr.",
+        ".rRRWfWfWfRr..",
+        ".rRRaaRRRRRr..",
+        "..rRRRrrRRRr..",
+        "..rRRr..rrr...",
+        "...rRr....r...",
+        "...rr.........",
+        "....r........."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "calf",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "E": "@slate.accent1",
+    "W": "@slate.accent3",
+    "t": "@paint.highlight",
+    "N": "@ocean.shadow",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight",
+    "C": "@ocean.accent1",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "尾巴", "z": 0, "origin": [2, 15],
+      "rows": [
+        ".k........k..",
+        "kNkkkk...kNk.",
+        "kNNNNNk.kNNk.",
+        "kNNxccNkNNNNk",
+        "kNNNNNNNNNNNk",
+        ".kkNNNNNNNNk.",
+        "...kNNNNNNk..",
+        "...kNcxNNk...",
+        "....kNNNNk...",
+        "....kNNNNNk..",
+        "....kNNNNNk..",
+        ".....kkNNNNk.",
+        ".......kkNNk.",
+        ".........kkNk",
+        "...........k."
+      ]
+    },
+    {
+      "name": "鲸身", "z": 1, "origin": [9, 13],
+      "rows": [
+        ".......kkkkkkk.......",
+        ".....kkxxxxxxNkk.....",
+        "....kxxccccccxxNk....",
+        "...kxcCCCCCccxxxNk...",
+        "..kxcccxxxxxxxxxxNk..",
+        ".kxxccxxxxxxxxxxxxNk.",
+        ".kxxxxxxxxxxxxxxxxNk.",
+        "kNxxxxxxxxxxxxWkxxNNk",
+        "kNxxxxxxxxxxxxkkxxNNk",
+        "kNxxxxxxxxxxxxkkxxNNk",
+        "kNNxxxxxNxxtttxxxNWNk",
+        ".kNNxxxNNNxxxxxxNWWk.",
+        ".kNNNxxNNxxxxxxWWWNk.",
+        ".kWWWWNNWWWWWWWEEWk..",
+        "..kkWNNNWWWWEEEWWk...",
+        "..kNNNNWWEEEWWWNk....",
+        "..kNkkkWWWWWWWkk.....",
+        "...k...kkkkkkk......."
+      ]
+    },
+    {
+      "name": "水柱", "z": 2, "origin": [12, 5],
+      "rows": [
+        "...........FFF",
+        "..........CC..",
+        ".FFF.....CCCCC",
+        "cccccc.CCC...C",
+        "c...cc.CC....c",
+        ".....c.CCc....",
+        "c....cCC......",
+        "......CC......",
+        "......CC......"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "fence",
+  "canvas": [32,22],
+  "anchor_px": [16,21],
+  "palette": {
+    "a": "@timber.occlusion",
+    "y": "@timber.accent1",
+    "c": "@timber.base",
+    "x": "@timber.highlight",
+    "b": "@timber.shadow",
+    "T": "@sand.highlight"
+  },
+  "layers": [
+    {
+      "name": "横梁", "z": 0, "origin": [0,5],
+      "rows": [
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "ayyyyyyyyyyyyyyyyyyyyyyyyyyyyyya",
+        "accxxxxxxxxxxcccccccccccccccccca",
+        "accccccccccccccccccbbbbbbcccccca",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "................................",
+        "................................",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "ayyyyyyyyyyyyyyyyyyyyyyyyyyyyyya",
+        "accxxxxxxxxxxcccccccccccccccccca",
+        "accccccccccccccccccbbbbbbcccccca",
+        "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      ]
+    },
+    {
+      "name": "木桩", "z": 1, "origin": [1,1],
+      "rows": [
+        ".aaaaa...........aaaaa.",
+        "ayyTTya.........ayyTTya",
+        "ayxxxya.........ayxxxya",
+        "abxyyba.........abxyyba",
+        "abbbbba.........abbbbba",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "axxcbca.........axxcbca",
+        "ayxccca.........ayxccca",
+        "axxccca.........axxccca",
+        "acccbba.........acccbba",
+        "bccbbbb.........bccbbbb"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "barrel",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "q": "@slate.shadow",
+    "Q": "@slate.base",
+    "e": "@slate.highlight",
+    "E": "@slate.accent1",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1"
+  },
+  "layers": [
+    {
+      "name": "桶身", "z": 0, "origin": [4, 5],
+      "rows": [
+        ".......kkkkkkkkkk.......",
+        "....kkkbbbbbbbbbbkkk....",
+        "...kbbUUUUUUUUUUUUbbk...",
+        "..kbmmmmmmmmmmmmmmmmbk..",
+        "..kbBBBBBBBBBBBBBBBBbk..",
+        "..kbbbbmmmmmmmmmmbbbbk..",
+        ".kbummbbbbbbbbbbbBBbbbk.",
+        ".kbummbbUmmbummbuBBbbbk.",
+        ".kbummbUmmbbummbbuBbbbk.",
+        ".kbummbUmmbbummbbuBBbbk.",
+        "kbummbbUmmbbummbbuBBbbbk",
+        "kbummbbUmmbbummbbuBBbbbk",
+        "kbummbbUmmbbummbbuBBbbbk",
+        "kbummbbUmmbbummbbuBBbbbk",
+        "kbummbbUmmbbummbbuBBbbbk",
+        ".kbummbUmmbbummbbuBBbbbk",
+        ".kbummbUmmbbummbbuBBbbk.",
+        ".kbummbUmmbbummbbuBBbbk.",
+        ".kbummbbUmmbummbuBBbbbk.",
+        ".kbummbbUmmbummbuBBbbbk.",
+        ".kbummbbUmmbummbuBBbbbk.",
+        "..kbummbUmmbummbuBBbbbk.",
+        "..kbummbUmmbummbuBBbbk..",
+        "...kummbUmmbummbuBBbbk..",
+        "...kbbbbbbbbbbbbbbbbbk..",
+        "....kkkkkkkkkkkkkkkkk..."
+      ]
+    },
+    {
+      "name": "铁箍", "z": 1, "origin": [5, 11],
+      "rows": [
+        "kkkkkkkkkkkkkkkkkkkkk",
+        "keWWEEEEEEEEEEEEEkeQk",
+        "kqQQQQQQQQQQQQQQQQqqk",
+        "kkkkkkkkkkkkkkkkkkkkk",
+        ".....................",
+        ".....................",
+        ".....................",
+        ".....bBmuumB.........",
+        "......BuUB...........",
+        ".....................",
+        ".....................",
+        ".....................",
+        "kkkkkkkkkkkkkkkkkkkkk",
+        "keWWEEEEEEEEEEEEEkeQk",
+        "kqQQQQQQQQQQQQQQQQqqk",
+        "kkkkkkkkkkkkkkkkkkkkk"
+      ]
+    }
+  ]
+}

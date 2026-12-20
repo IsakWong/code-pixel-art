@@ -1,0 +1,20 @@
+GIMP Palette
+Name: ZX Spectrum
+Columns: 8
+# Lospec 硬件色表
+# https://lospec.com/palette-list/zx-spectrum
+  0   0   0  #000000
+  0   0 216  #0000D8
+  0   0 255  #0000FF
+216   0   0  #D80000
+255   0   0  #FF0000
+216   0 216  #D800D8
+255   0 255  #FF00FF
+  0 216   0  #00D800
+  0 255   0  #00FF00
+  0 216 216  #00D8D8
+  0 255 255  #00FFFF
+216 216   0  #D8D800
+255 255   0  #FFFF00
+216 216 216  #D8D8D8
+255 255 255  #FFFFFF

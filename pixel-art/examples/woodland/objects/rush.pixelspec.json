@@ -1,0 +1,40 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "rush",
+  "canvas": [17,18],
+  "anchor_px": [8,16],
+  "palette": {
+    "y": "@timber.accent1",
+    "b": "@timber.shadow",
+    "x": "@timber.highlight",
+    "l": "@grass.shadow",
+    "h": "@undergrowth.accent1",
+    "f": "@undergrowth.base",
+    "g": "@undergrowth.highlight",
+    "r": "@river.shadow",
+    "u": "@river.accent1"
+  },
+  "layers": [
+    {
+      "name": "香蒲", "z": 0, "origin": [2,1],
+      "rows": [
+        ".........yb.",
+        ".........xb.",
+        ".........xb.",
+        "...yb....xb.",
+        "...xb....xb.",
+        "...xb....bb.",
+        "...xb....l..",
+        "...xb....l..",
+        "...hh...fl..",
+        "..fhhlgffh..",
+        "...lhlf.hl..",
+        "...lh.fh.f..",
+        "..llhfgh.f..",
+        "..llhfgl.f..",
+        "..l.hhg.lf..",
+        "ruuuuurrrrrr"
+      ]
+    }
+  ]
+}

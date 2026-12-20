@@ -1,0 +1,77 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "wheel",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "Y": "@lamp.shadow",
+    "j": "@lamp.base"
+  },
+  "layers": [
+    {
+      "name": "舵柄", "z": 0, "origin": [2, 2],
+      "rows": [
+        "..............k..............",
+        ".............kUk.............",
+        "............kmmmk............",
+        "............kBmBk............",
+        "......kk....kBUBk....kk......",
+        ".....kUBk...kBUBk...kBUk.....",
+        "....kmmmBk..kBUBk..kBmmmk....",
+        "....kBmUBBk.kBUBk.kBBUmBk....",
+        ".....kBBUBBkkBUBkkBBUBBk.....",
+        "......kBBUBBkBUBkBBUBBk......",
+        ".......kBBUBBBUBBBUBBk.......",
+        "........kBBUBBUBBUBBk........",
+        "..kkkkkkkkBBUBBBUBBkkkkkkkk..",
+        ".kUBBBBBBBBBBBBUBBBBBBBBBBUk.",
+        "kmmmUUUUUUUUBBUBBUUUUUUUUmmmk",
+        ".kmBBBBBBBBBBBBBBBBBBBBBBBmk.",
+        "..kkkkkkkkBBUBBBUBBkkkkkkkk..",
+        "........kBBUBBUBBUBBk........",
+        ".......kBBUBBBUBBBUBBk.......",
+        "......kBBUBBkBUBkBBUBBk......",
+        ".....kBBUBBkkBUBkkBBUBBk.....",
+        "....kBUUBBk.kBUBk.kBBUUBk....",
+        "....kmmmBk..kBUBk..kBmmmk....",
+        ".....kmBk...kBUBk...kBmk.....",
+        "......kk....kBUBk....kk......",
+        "............kBUBk............",
+        "............kmmmk............",
+        ".............kmk.............",
+        "..............k.............."
+      ]
+    },
+    {
+      "name": "轮框", "z": 1, "origin": [7, 7],
+      "rows": [
+        ".......kkkkk.......",
+        ".....kkUUUUUkk.....",
+        "...kkUUubjYuUUkk...",
+        "..kkUuuBBBBBuuUkk..",
+        "..kbjYBkkkkkBbjYk..",
+        ".kUuBBk.kkk.kBBuBk.",
+        ".kUuBkkkmmmkkkBuBk.",
+        "kUuBk.kmbbbmk.kBuBk",
+        "kBuBkkmbWjYbmkkBuBk",
+        "kbjYkkmbYYYbmkkbjYk",
+        "kBuBkkmbYYYbmkkBuBk",
+        "kBuBk.kmbbbmk.kBuBk",
+        ".kBuBkkkmmmkkkBuBk.",
+        ".kBuBBk.kkk.kBBuBk.",
+        "..kbjYBkkkkkBbjYk..",
+        "..kkBuuBBBBBuuBkk..",
+        "...kkBBubjYuBBkk...",
+        ".....kkBBBBBkk.....",
+        ".......kkkkk......."
+      ]
+    }
+  ]
+}

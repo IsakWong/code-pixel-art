@@ -1,0 +1,62 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "poppies",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "W": "@slate.accent3",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "a": "@paint.accent1",
+    "j": "@lamp.base",
+    "p": "@grass.occlusion",
+    "g": "@grass.shadow",
+    "G": "@grass.base",
+    "v": "@grass.highlight",
+    "V": "@grass.accent1"
+  },
+  "layers": [
+    {
+      "name": "草丛", "z": 0, "origin": [4, 15],
+      "rows": [
+        "...........v.............",
+        "...........v..........v..",
+        "..........v..g........v..",
+        "..........vgVg..v....v..g",
+        "..v......gvVg...v....vgVg",
+        "..v......vgVg..v..g.gvVg.",
+        "g..v.....vVgg.vvgvgvvgVg.",
+        "gVgvv.v.vVg.v.gvvg.vvVgg.",
+        ".gVvg.v.vgvgvvvgvgvvVg...",
+        ".gVgvv..g.gvvgvvggvvGg...",
+        ".ggVvvgvg.gvgvvg.gvGg....",
+        "...ggvvg..ggvvvg.vgGg....",
+        "...gvgvg....gvvg.vGgg....",
+        "...gvvgg...vvgv.vGg......",
+        "...vggggggggggggggg......",
+        "..ggpggGGGggGpgGpggg....."
+      ]
+    },
+    {
+      "name": "花束", "z": 1, "origin": [3, 13],
+      "rows": [
+        ".........aft....j........",
+        "........RtWtR..WWW.......",
+        "........RRjRR............",
+        "........RRtRR....aft.....",
+        ".........RRR....RtWtR....",
+        "..........GG....RRjRR....",
+        "...aft....GG....RRtRRaft.",
+        "..RtWtR...GG.....RRRRtWtR",
+        "..RRjRR....G.aft..GGRRjRR",
+        "..RRtRR....GRtWtR.GGRRtRR",
+        "...RRRj....GRRjRR..GGRRR.",
+        ".....WWW...GRRtRR..GG..G.",
+        ".....GG....GGRRR...Gj..GG",
+        ".j...GG....GG..GG..WWW.GG",
+        "WWW..GG....GG..GG..GG..GG"
+      ]
+    }
+  ]
+}

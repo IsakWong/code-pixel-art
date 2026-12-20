@@ -1,0 +1,92 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "cat",
+  "canvas": [48, 48],
+  "anchor_px": [24, 46],
+  "palette": {
+    "k": "@steel.occlusion",
+    "q": "@steel.shadow",
+    "Q": "@steel.base",
+    "e": "@steel.highlight",
+    "E": "@steel.accent1",
+    "u": "@steel.accent2",
+    "m": "@brick.base",
+    "r": "@amber.occlusion",
+    "F": "@amber.highlight"
+  },
+  "layers": [
+    {
+      "name": "长尾", "z": 0, "origin": [18, 34],
+      "rows": [
+        "....................QQ..",
+        "..................QQkkQQ",
+        ".................Qkkkkk.",
+        "................kQkkkkk.",
+        "................kQkkk...",
+        "................kQkk....",
+        "...k...........kQkk.....",
+        "..kkk..........kQkk.....",
+        "kkkkk........QQQkkk.....",
+        ".kkkkkkkkkkQQkkkkk......",
+        ".kkkkkkkkkkkkkkkkk......",
+        "..kkkkkkkkkkkkkk........",
+        "...kkkkkkkkkkk.........."
+      ]
+    },
+    {
+      "name": "剪影", "z": 1, "origin": [10, 4],
+      "rows": [
+        "....k................",
+        "....kk.............k.",
+        "....uqk...........uk.",
+        "...kuQqk.........Eqk.",
+        "...kuQqk........uqEk.",
+        "...ueQQqk......uqqEk.",
+        "...uqQQQqkkkkkuqqqqEk",
+        "..kuqQQQQqqqqqqqqqqEk",
+        "..keqQQQQQQqqqqqqqqEk",
+        "..keqQqqqqqqqqqqqqqEk",
+        "..keqqqqqqqqqqqqqqqEk",
+        "..kqeqqqqqqqqqqqqqqEk",
+        "..kqeqqqqqqqqqqqqqqE.",
+        "..kqeqqqqqqqqqqqqqEk.",
+        "..kqqeqqqqqqqqqqqEqk.",
+        "...kqeqqqqqqqqqqqmk..",
+        "....kqeqqqqqqqqqmk...",
+        ".....keqqqqqqqqqm....",
+        ".....kqeqqqqqqqm.....",
+        ".....kqeqqqqkqqm.....",
+        "......keqqqqkkqqm....",
+        "......eqqqqkkkkkm....",
+        "......eqqqqkkkkkm....",
+        ".....keqqqqkkkkkkm...",
+        ".....eqqqqkkkkkkkm...",
+        "....keqqqqkkkkkkkk...",
+        "....eqqqqkkkkkkkkk...",
+        "....eqqqqkkkkkkkkk...",
+        "...eqqqqkkkkkkkkkkk..",
+        "...eqqqkkkkkkkkkkkk..",
+        "..eqqkkkkkkkkkkkkkqk.",
+        "..eqkkkkkkkkkkkkkkkk.",
+        ".kqkkkkkkkkkkkkkkkkk.",
+        ".kqkkkkkkkkkkkkkkkkk.",
+        ".kkkkkkkkkkkkkkkkkkk.",
+        ".kkkkkkkkkkkkkkkkkk..",
+        "kkkkkkkkkkkkkkkkkkk..",
+        "kkkkkkkkkkkkkkkkkkk..",
+        "kqkkkkkkkkkkkkkkkkk..",
+        ".kkkkkkkkkkkkkkkkk...",
+        ".kkqqqqqqqqqqqqqqk...",
+        ".kkkkkkkkkkkkkkkkk...",
+        "...kkkkkkkkkkkkkk...."
+      ]
+    },
+    {
+      "name": "项圈", "z": 2, "origin": [16, 22],
+      "rows": [
+        "rr.....rFr",
+        "..rrrrr..."
+      ]
+    }
+  ]
+}

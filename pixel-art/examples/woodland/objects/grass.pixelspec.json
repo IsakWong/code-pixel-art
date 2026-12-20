@@ -1,0 +1,27 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "grass",
+  "canvas": [15,9],
+  "anchor_px": [7,8],
+  "palette": {
+    "o": "@grass.accent1",
+    "p": "@grass.accent2",
+    "m": "@grass.base",
+    "l": "@grass.shadow"
+  },
+  "layers": [
+    {
+      "name": "草簇", "z": 0, "origin": [1,0],
+      "rows": [
+        "....o....o.",
+        ".o..p...o..",
+        ".po.m..op..",
+        "o.m.m..m..o",
+        "..m.l.m..o.",
+        "...mlmm.m..",
+        ".mmmlmmmo..",
+        "....mm....."
+      ]
+    }
+  ]
+}

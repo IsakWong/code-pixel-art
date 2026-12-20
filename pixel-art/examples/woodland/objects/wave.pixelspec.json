@@ -1,0 +1,25 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "wave",
+  "canvas": [23,9],
+  "anchor_px": [11,4],
+  "palette": {
+    "v": "@river.accent2",
+    "u": "@river.accent1",
+    "t": "@river.highlight"
+  },
+  "layers": [
+    {
+      "name": "波光", "z": 0, "origin": [2,0],
+      "rows": [
+        "......v............",
+        ".....vvv...........",
+        "..uu..v.uuu........",
+        "...................",
+        "...................",
+        "ttt..........uuuu..",
+        "............t...ttt"
+      ]
+    }
+  ]
+}

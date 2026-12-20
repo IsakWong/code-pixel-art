@@ -1,0 +1,92 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "kettle",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "q": "@slate.shadow",
+    "Q": "@slate.base",
+    "E": "@slate.accent1",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "Y": "@lamp.shadow",
+    "j": "@lamp.base",
+    "N": "@ocean.shadow",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "提手与壶嘴", "z": 0, "origin": [1, 3],
+      "rows": [
+        "...........kkkkkkkkk......",
+        "..........kmmmmmmmmmk.....",
+        "..........kEEQQQQQEEk.....",
+        ".........kEQQkkkkkQQEk....",
+        "........kEQkk.....kkQQk...",
+        ".......kEQk.........kQQk..",
+        "......kEQQk.........kQQQk.",
+        "......kEQk...........kQQk.",
+        "......kEQk...........kQQk.",
+        ".kkkkkEQk.............kQQk",
+        "kmmmmmEQk.............kQQk",
+        "kcFccccQk.............kQQk",
+        ".kcFFccQk.............kQQk",
+        ".kccFccck.............kQQk",
+        "..kccFcck.............kQQk",
+        "..kccFccckk...........kQQk",
+        "..kcccFcccck.........kQQk.",
+        "...kccFccccckk.......kQQk.",
+        "...kcccccccccck.....kQQQk.",
+        "....kccccccccck.....kQQk..",
+        "....kcccccccck....kkQQk...",
+        ".....kkcccccckkkkkQQQk....",
+        ".......kkcccQQQQQQQQk.....",
+        ".........kkckQQQQQkk......",
+        "...........k.kkkkk........"
+      ]
+    },
+    {
+      "name": "珐琅壶", "z": 1, "origin": [7, 12],
+      "rows": [
+        ".......kkkkkkk.......",
+        ".....kkxxxxxNNkk.....",
+        "...kkxxccccxxxNNk....",
+        "..kxxccccccccxxxNk...",
+        ".kxxccccccccccxxxNk..",
+        ".kxxcFccccccccxxxNNk.",
+        "kxxcFFFccccccccxxxNk.",
+        "kxxFFFcccccccccxxxNNk",
+        "kxxFFccccccccccxxxNNk",
+        "kxxFFccccccccccxxxNNk",
+        "kxxxcFccccccccxxxxNNk",
+        "kNxxccccccccccxxxNNNk",
+        ".kWWWWWWWWWWWWWWWWNk.",
+        ".kNwwwwwwwwwwwwwwNNk.",
+        "..kNNxxxxxxxxxNNNNk..",
+        "...kNNNxxxxxNNNNNk...",
+        "...kqqqqqqqqqqqqqk...",
+        "...kqqqqqqqqqqqqqk...",
+        "....kkkkkkkkkkkkk...."
+      ]
+    },
+    {
+      "name": "壶盖", "z": 2, "origin": [9, 9],
+      "rows": [
+        ".......kkk......",
+        "......kjYYk.....",
+        "......kYYYk.....",
+        "bbbbbbkYYYkbbbbb",
+        "buUUUUUkkkUUUUub",
+        "buuuuuuuuuuuuuub",
+        "bbbbbbbbbbbbbbbb"
+      ]
+    }
+  ]
+}

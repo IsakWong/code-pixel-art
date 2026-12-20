@@ -1,0 +1,81 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "catch",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "t": "@paint.highlight",
+    "N": "@ocean.shadow",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight",
+    "C": "@ocean.accent1",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "冰块", "z": 0, "origin": [3, 14],
+      "rows": [
+        "..kkk.kkk.kkk.kkk.kkk.kkk..",
+        ".kFFFkFFFkFFFkFFFkFFFkFFFk.",
+        "kFCCCFCCCFCCCFCCCFCCCFCCCFk",
+        "kFCCCFCCCFCCCFCCCFCCCFCCCFk",
+        "kFCCCFCCCFCCCFCCCFCCCFCCCFk",
+        "kBFFFcFFFcFFFcFFFcFFFcFFFk.",
+        "kBccccccccccccccccccccccBk.",
+        "kBccccccccccccccccccccccBk.",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk.",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk.",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk.",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk.",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk.",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk.",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk.",
+        "kBBBBBBBBBBBBBBBBBBBBBBBBk.",
+        ".kkkkkkkkkkkkkkkkkkkkkkkk.."
+      ]
+    },
+    {
+      "name": "鱼获", "z": 1, "origin": [4, 8],
+      "rows": [
+        ".....kkkkkk....kk........",
+        "...kkxCCCCCkkkkxk........",
+        "..kxxkFxxxxxxkxk.........",
+        "..kxxxxxNccxxkxk.........",
+        "..kxWWWWWWWxxkkkkkk....kk",
+        "...kkwwwwwxkktCCCCCkkkktk",
+        ".....kkkkkkttkFttttttktk.",
+        "...kkkkkk.kttkktNccttktk.",
+        ".kkcCCCCCkkkkckWWWWttktk.",
+        "kcckFcccccckckwwwwtkkkktk",
+        "kcccccNcccckckkkkkk....kk",
+        "kcWWWWWWWcckck...........",
+        ".kkwwwwwckkkkck..........",
+        "...kkkkkk....kk.........."
+      ]
+    },
+    {
+      "name": "木箱", "z": 2, "origin": [4, 19],
+      "rows": [
+        "..bbbb............bbbb..",
+        "kkbUmbkkkkkkkkkkkkbUmbkk",
+        "kubukbuuuuuuuuuuuubukbuk",
+        "kBbuBbmmmmmmmmmmmBbuBbBk",
+        "kBbuBbBBBBBBBBBBBBbuBbBk",
+        "kkbuBbkkkkkkkkkkkkbuBbkk",
+        "kkbuBbkkkkkkkkkkkkbuBbkk",
+        "kubuBbuuuuuuuuuuuubuBbuk",
+        "kBbukbmmmmmmmmmmmBbukbBk",
+        "kBbuBbBBBBBBBBBBBBbuBbBk",
+        "kkbbbbkkkkkkkkkkkkbbbbkk"
+      ]
+    }
+  ]
+}

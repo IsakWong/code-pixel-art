@@ -1,0 +1,91 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "parcel",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "r": "@paint.occlusion",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "t": "@paint.highlight",
+    "x": "@ocean.base"
+  },
+  "layers": [
+    {
+      "name": "牛皮纸", "z": 0, "origin": [3, 11],
+      "rows": [
+        ".kkkkkkkkkkkkkkkkkkkkkkkk.",
+        "kmUUUUUUUUUUUUUUUUUUUUUUmk",
+        "kmuuuuuuuuuuuuuuuuuuBmmmmk",
+        "kmuuuuuuuuuuuuuuuuuuuBmmmk",
+        "kmuuuuuuuuuuuuuuuuuuumBmmk",
+        "kmuuuuuuuuuuuuuuuuuuummBmk",
+        "kmuuuuuuuuuuuuuuuuuuummBmk",
+        "kmuuuuuuuuuuuuuuuuuuummBmk",
+        "kmuuuuuuuuuuuuuuuuuuummBmk",
+        "kmuuuuuuuuuuuuuuuuuuummBmk",
+        "kmuuuuuuuuuuuuuuuuuuummBmk",
+        "kmuuuuuuuuuuuuuuuuuuummmmk",
+        "kmuuuuuuuuuuuuuuuuuuummmmk",
+        "kUuuuuuuuuuuuuuuuuuuummmmk",
+        "kmUuuuuuuuuuuuuuuuuuummmmk",
+        "kmuUuuBBBBBBBBBBBBBBummmmk",
+        "kmmmUUUUUUUUUUUUUUmmmmmmmk",
+        "kmmmmmmmmmmmmmmmmmmmmmmmmk",
+        "kmmmmmmmmmmmmmmmmmmmmmmmmk",
+        ".kkkkkkkkkkkkkkkkkkkkkkkk."
+      ]
+    },
+    {
+      "name": "棉绳", "z": 1, "origin": [4, 6],
+      "rows": [
+        "...........www..........",
+        "..........BBBBB.........",
+        "....UUUUUBB...BB........",
+        "...bbbbbbBB...BB........",
+        "...bb...bBB...BB........",
+        "...bbbbbbbBBBBB.........",
+        ".....bbbWWwBBB..........",
+        "........WWwm............",
+        "........WWwm............",
+        "........WWwm............",
+        "........WWwm............",
+        "........WWwm............",
+        "wWWWWWWWWWwmWWWWWWWWwwww",
+        "wwwwwwwwWWwmwwwwwwwwwwww",
+        "wwwwwwwwWWwmwwwwwwwwwwww",
+        ".BBBBBBBWWwmBBBBBBBBBB..",
+        "........WWwm............",
+        "........WWwm............",
+        "........WWwm............",
+        "........WWwm............",
+        "........WWw.............",
+        "........WWw.............",
+        "........WWW............."
+      ]
+    },
+    {
+      "name": "火漆", "z": 2, "origin": [10, 13],
+      "rows": [
+        "..........BBBBBB",
+        "..........BtxxWB",
+        "..........BWxxxB",
+        "..rrr.....BWWWWB",
+        ".rRRRr....BBBBBB",
+        "rRtffRr.........",
+        "rRRRRRr.........",
+        "rRrfrRr.........",
+        ".rRRRr..........",
+        "..rrr..........."
+      ]
+    }
+  ]
+}

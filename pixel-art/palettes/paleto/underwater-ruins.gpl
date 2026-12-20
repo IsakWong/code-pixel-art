@@ -1,0 +1,22 @@
+GIMP Palette
+Name: UNDERWATER RUINS
+Columns: 8
+# Paleto
+# https://lospec.com/palette-list/underwater-ruins
+# CC0 / Paleto
+  2  12  16  #020C10
+  4  20  28  #04141C
+  6  30  40  #061E28
+  8  44  56  #082C38
+ 10  64  80  #0A4050
+ 12  90 106  #0C5A6A
+ 16 122 136  #107A88
+ 32 168 168  #20A8A8
+ 64 208 192  #40D0C0
+128 255 232  #80FFE8
+176 255 240  #B0FFF0
+216 136  64  #D88840
+160  96  40  #A06028
+ 96  72  24  #604818
+200 192 168  #C8C0A8
+240 236 216  #F0ECD8

@@ -1,0 +1,60 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "can",
+  "canvas": [24,24],
+  "anchor_px": [14,20],
+  "palette": {
+    "0": "@slate.occlusion",
+    "8": "@sky.accent2",
+    "T": "@leaf.occlusion",
+    "c": "@sky.accent1",
+    "t": "@leaf.shadow",
+    "g": "@leaf.base",
+    "h": "@brass.base",
+    "H": "@brass.highlight",
+    "k": "@brass.shadow"
+  },
+  "layers": [
+    {
+      "name": "提梁与壶嘴", "z": 0, "origin": [1,1],
+      "rows": [
+        "............TTTTT......",
+        "..........TTccccTT.....",
+        ".........TccT..TctT....",
+        "........TcT.....TgT....",
+        "........TgT.....TgT....",
+        "........TtT.....TtTTT..",
+        "..hH....TtT.....TtTctT.",
+        ".hHhk...TtT......T.TgtT",
+        "hHhkT.............TgtT.",
+        "hkkcgT.............TgtT",
+        "..TgggT............TgtT",
+        "...tgggT..........TgtT.",
+        "....tgggT.......TTgtT..",
+        ".....tgggg.....TggtT...",
+        "......ttggggg..TTTT...."
+      ]
+    },
+    {
+      "name": "搪瓷壶", "z": 1, "origin": [7,8],
+      "rows": [
+        "...00000000...",
+        "..0cccccccc0..",
+        ".0cTTTTTTTTc0.",
+        "0cTTTTTTTTTTc0",
+        "0cTTttttttTTc0",
+        "0cTttttttttTc0",
+        "0tcTttttttTct0",
+        "0tgcccccccctt0",
+        "0tg8cgghHgttt0",
+        "0gg8cghHHhgtt0",
+        "0ggccggHhggtt0",
+        "0ggccggggggtt0",
+        "0tggggggggttt0",
+        "0TtggggggtttT0",
+        ".0TttttttttT0.",
+        "..0TTTTTTTT0.."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+GIMP Palette
+Name: arcade
+Columns: 8
+#
+  0   0   0  slate.occlusion
+ 29  43  83  slate.shadow
+ 95  87  79  slate.base
+131 118 156  slate.highlight
+194 195 199  slate.accent1
+255 204 170  slate.accent2
+255 241 232  slate.accent3
+ 29  43  83  wood.occlusion
+126  37  83  wood.shadow
+171  82  54  wood.base
+255 163   0  wood.highlight
+255 204 170  wood.accent1
+126  37  83  paint.occlusion
+126  37  83  paint.shadow
+255   0  77  paint.base
+255 163   0  paint.highlight
+255 204 170  paint.accent1
+255   0  77  lamp.occlusion
+255 163   0  lamp.shadow
+255 236  39  lamp.base
+255 241 232  lamp.highlight
+ 29  43  83  grass.occlusion
+ 29  43  83  grass.shadow
+  0 135  81  grass.base
+  0 228  54  grass.highlight
+  0 228  54  grass.accent1
+255 236  39  grass.accent2
+ 29  43  83  ocean.occlusion
+ 29  43  83  ocean.shadow
+ 41 173 255  ocean.base
+ 41 173 255  ocean.highlight
+ 41 173 255  ocean.accent1
+255 241 232  ocean.accent2
+ 29  43  83  sky.occlusion
+131 118 156  sky.shadow
+131 118 156  sky.base
+255 119 168  sky.highlight
+255 119 168  sky.accent1
+255 163   0  sky.accent2
+255 204 170  sky.accent3
+126  37  83  cloud.occlusion
+131 118 156  cloud.shadow
+131 118 156  cloud.base
+255 119 168  cloud.highlight
+255 204 170  cloud.accent1
+255 236  39  cloud.accent2
+ 29  43  83  haze.occlusion
+ 95  87  79  haze.shadow
+131 118 156  haze.base
+255 119 168  haze.highlight
+255 204 170  haze.accent1
+255 204 170  haze.accent2
+  0   0   0  whale.occlusion
+ 29  43  83  whale.shadow
+131 118 156  whale.base
+ 41 173 255  whale.highlight
+194 195 199  whale.accent1
+255 236  39  whale.accent2
+255 241 232  whale.accent3
+ 29  43  83  surf.occlusion
+131 118 156  surf.shadow
+255 119 168  surf.base
+255 163   0  surf.highlight
+255 236  39  surf.accent1

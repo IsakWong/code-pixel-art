@@ -1,0 +1,60 @@
+GIMP Palette
+Name: Woodland - day
+Columns: 10
+# code-pixel-art
+# 部分颜色取自 Paleto / CC0 / https://lospec.com/palette-list/fantasy-rpg
+ 20  63  60  leaves.occlusion
+ 24  96  65  leaves.shadow
+ 35 128  69  leaves.base
+ 73 164  67  leaves.highlight
+131 196  68  leaves.accent1
+186 223  93  leaves.accent2
+101  45  54  maple.occlusion
+154  60  46  maple.shadow
+217  87  38  maple.base
+239 133  46  maple.highlight
+249 183  64  maple.accent1
+255 226 118  maple.accent2
+ 32 100  76  grass.occlusion
+ 53 129  83  grass.shadow
+ 92 167  70  grass.base
+133 201  80  grass.highlight
+170 218  88  grass.accent1
+220 235 112  grass.accent2
+ 18  60  63  pine.occlusion
+ 24  87  76  pine.shadow
+ 34 121 102  pine.base
+ 61 153 108  pine.highlight
+ 25  85 123  river.occlusion
+ 32 127 157  river.shadow
+ 41 159 192  river.base
+ 65 195 208  river.highlight
+129 230 217  river.accent1
+216 255 241  river.accent2
+ 57  37  55  timber.occlusion
+107  57  50  timber.shadow
+153  81  53  timber.base
+193 122  63  timber.highlight
+229 164  87  timber.accent1
+186 128  87  sand.occlusion
+223 166 103  sand.shadow
+239 197 136  sand.base
+255 223 159  sand.highlight
+ 57  53  74  stone.occlusion
+102  96 119  stone.shadow
+148 144 154  stone.base
+203 197 178  stone.highlight
+ 92  38  59  roof.occlusion
+150  51  73  roof.shadow
+206  64  50  roof.base
+238  96  48  roof.highlight
+255 153  76  roof.accent1
+176 136  88  light.occlusion
+212 184 128  light.shadow
+240 224 176  light.base
+255 244 205  light.highlight
+ 28  76 105  glass.occlusion
+ 38 125 149  glass.shadow
+ 52 159 181  glass.base
+ 98 203 204  glass.highlight
+167 235 222  glass.accent1

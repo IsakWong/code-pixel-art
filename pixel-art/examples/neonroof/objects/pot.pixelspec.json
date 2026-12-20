@@ -1,0 +1,73 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "pot",
+  "canvas": [48, 48],
+  "anchor_px": [24, 46],
+  "palette": {
+    "k": "@steel.occlusion",
+    "B": "@brick.shadow",
+    "m": "@brick.base",
+    "s": "@brick.highlight",
+    "o": "@brick.accent2",
+    "g": "@leaves.occlusion",
+    "G": "@leaves.shadow",
+    "v": "@leaves.base"
+  },
+  "layers": [
+    {
+      "name": "陶盆", "z": 0, "origin": [12, 30],
+      "rows": [
+        "kkkkkkkkkkkkkkkkkkkkkkkk",
+        "ssssssssssssssssssssssss",
+        "kmmmmmmmmmmmmmmmmmmmmmk.",
+        ".kooooooooooooooooooomk.",
+        ".kmmmmmmmmmmmmmmmmmmmmk.",
+        ".kmmmmmmmmmmmmmmmmmmmmk.",
+        ".kmmmmmmmmmmmmmmmmmmmk..",
+        "..kmmmmmmmmmmmmmmmmmmk..",
+        "..kmmmmmmmmmmmmmmmmmmk..",
+        "..kmmmmmmmmmmmmmmmmmmk..",
+        "..kmmmmmmmmmmmmmmmmmk...",
+        "...kmmmmmmmmmmmmmmmmk...",
+        "...kmmmmmmmmmmmmmmmmk...",
+        "...kmmmmmmmmmmmmmmmmk...",
+        "...kmmmmmmmmmmmmmmmk....",
+        "....kmBBBBBBBBBBBBmk....",
+        "....kkkkkkkkkkkkkkkk...."
+      ]
+    },
+    {
+      "name": "阔叶", "z": 1, "origin": [4, 5],
+      "rows": [
+        ".............GGG............................",
+        ".............GGG............................",
+        ".............GvGG.............GGG...........",
+        ".............GGGG............GvGG...........",
+        "..............GGG............GvgGG..........",
+        "..............GvGG..........GvggGG..........",
+        "..............GvGG..........GvggGG..........",
+        "..............Ggvgggg......GvggggGG.........",
+        "..............Ggvgggg......gvggggGG.........",
+        "..............GGvgggg.....Gvgggggggggg......",
+        "...............Gvgggg.....vgggggggggg.......",
+        "...G...........Gvgggg....Gvgggggggg.........",
+        "..GGG..........GgvgGGG...vgggggggg...GGG....",
+        "...GGv.........GgvgGGG..Gvggggggg...vvGG....",
+        "...gGGv........GgvgGvGG.vggggggg..vvgggGG...",
+        "....GGgvv......GGvgGvGGgvggggg..vvgggggGG...",
+        "....GGgggv.....GGvGgvGGvgGGGg..vgggggggGG...",
+        "....gGGgggvv....GgGgvgvgGvGG.vvgggggggggGG..",
+        "G....GGgggg.v...GgGvgGvGvggGGgggggggggggGG..",
+        "GGvG.....ggggv..GgGvgvgvgggGGggggggggggggggg",
+        "GGgvvvvv...gggvvGgGvgvvggggGGggggggggggg....",
+        "gGGgggggvvvvGgg.GGGvvvggggggGGggggg.........",
+        ".GGgggggggggvvvvvGggvgggggggGG..............",
+        ".GGggggggggggggGgvvvggggggggggggg...........",
+        ".gGGgggggggggggggggGGGG.....................",
+        "..GGggggggggg..GGGGGGG......................",
+        "......g..........GGG........................",
+        "..................G........................."
+      ]
+    }
+  ]
+}

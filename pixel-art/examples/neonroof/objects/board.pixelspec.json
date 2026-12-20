@@ -1,0 +1,83 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "board",
+  "canvas": [48, 48],
+  "anchor_px": [24, 46],
+  "palette": {
+    "k": "@steel.occlusion",
+    "U": "@steel.accent3",
+    "B": "@brick.shadow",
+    "m": "@brick.base",
+    "o": "@brick.accent2",
+    "F": "@amber.highlight",
+    "a": "@amber.accent1",
+    "J": "@amber.accent3",
+    "n": "@tube.occlusion"
+  },
+  "layers": [
+    {
+      "name": "支脚", "z": 0, "origin": [12, 19],
+      "rows": [
+        "....................kkk........",
+        "....................kBBkkk.....",
+        "....................kBBBBk.....",
+        ".....................kBBBk.....",
+        ".....................kBBBBk....",
+        ".....................kBBBBk....",
+        ".....................kBBBBk....",
+        "......................kBBBk....",
+        "......................kBBBk....",
+        "......................kBBBBk...",
+        "......................kBBBBk...",
+        "......................kBBBBk...",
+        ".......................kBBBk...",
+        ".......................kBBBk...",
+        ".......................kBBBBk..",
+        ".......................kBBBBk..",
+        "........................kBBBk..",
+        "kkkk................kkkkkBBBk..",
+        "kmmk................kmmkkBBBk..",
+        "kmmk................kmmkkBBBk..",
+        "kmmk................kmmkkBBBBk.",
+        "kmmk................kmmk.kBBBk.",
+        "kmmk................kmmk.kBBBk.",
+        "kmmk................kmmk.kBBBk.",
+        "kmmk................kmmk.kBBBk.",
+        "kmmk................kmmk..kBBBk",
+        "kmmk................kmmk..kBBBk",
+        "kkkk................kkkk..kkkkk"
+      ]
+    },
+    {
+      "name": "招贴", "z": 1, "origin": [10, 16],
+      "rows": [
+        ".kkkkkkkkkkkkkkkkkkkkkkkk.",
+        "kmmmmmmmmmmmmmmmmmmmmmmmmk",
+        "kmoooooooooooooooooooooomk",
+        "kmonnJnnnnnnnnnnnnnnJnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnnaaaaaaaaaaaaaannnomk",
+        "kmonnnnnFFFFFFFFFFnnnnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnUUUUUUUUUUnnnaaannomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnUUUUUUUnnnnnnaaannomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnUUUUUUUnnnnnnaaannomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnUUUUUUUUnnnnnaaannomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmonnnnnnnnnnnnnnnnnnnnomk",
+        "kmoooooooooooooooooooooomk",
+        "kmmmmmmmmmmmmmmmmmmmmmmmmk",
+        ".kkkkkkkkkkkkkkkkkkkkkkkk."
+      ]
+    }
+  ]
+}

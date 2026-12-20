@@ -1,0 +1,77 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "sand",
+  "canvas": [160, 34],
+  "anchor_px": [0, 0],
+  "palette": {
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "U": "@wood.accent1",
+    "a": "@paint.accent1",
+    "c": "@ocean.highlight",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "沙滩", "z": 0, "origin": [0, 1],
+      "segments": [
+        "101.c15.2c41.",
+        "38.7c53.8c8.3c2F2c26.6c7.",
+        "37.2c6F3c46.4c2FcF2c2F2c4.5c4F2c22.2c5F4c2.2c",
+        "23.c12.2c10F9c30.7c14F4cFc9Fc19.2c8F5c2F",
+        "2c18.7c7.3c11F4c5F2c8.6c12.6c10Fu15F2u5F2c6.11c17F",
+        "2F11c4.3c2FcF2cF3c2.2cFc2F7u14F3c2.3c6F2c9.c13F8u8F7u5F6c7F4c4F6u7F",
+        "9F8c13F2c5F11u13F4c9F3c5.2c10F14u4F11u3F4c15F11u2F2u",
+        "23Fu12F21u5F2c11F7c5F14uU15u2U5u19F17u",
+        "2u18F7u7F4u7U14u8F6u4Fc7F13u8U8u7U5u6F15u6U7u",
+        "13u4F13u2F5u11U14u2F11u9F10u14U4u11U22u11U2u2U",
+        "23uU12u18U23u5F5u30Uu6U19u17U",
+        "2U18u7U2ua4u25U8u6U12u8U4w29U6u23U5w",
+        "11UwU4u13U2u30U2u11U9u76U",
+        "77U5uw77U",
+        "74U3w10U6w29Ua37U",
+        "70U3w80U3a4U",
+        "69U2u38U7w14U4w26U",
+        "15U5u21U3u85U2w18U3a8U",
+        "106U2u13Uu38U",
+        "U5u15U6u33Uw92U4w3U",
+        "4U3u6U5a13U2u117U6w4U",
+        "93U3a64U",
+        "5U5u116Uw18U6a9U",
+        "17U2w37U4w52U4a44U",
+        "160U",
+        "51U2w107U",
+        "31U3w28U2w7U5w84U",
+        "160U",
+        "53U2u16U5w84U",
+        "22U3w18U6w26U2w83U",
+        "39U4a31U6u80U",
+        "160U",
+        "160U"
+      ]
+    },
+    {
+      "name": "贝屑", "z": 1, "origin": [5, 16],
+      "segments": [
+        "43.Ww94.Ww",
+        "42.m2u93.m2u",
+        "141.",
+        "93.Ww46.",
+        "7.Ww83.m2u46.",
+        "6.m2u132.",
+        "141.",
+        "75.Ww64.",
+        ".Ww71.m2u64.",
+        "m2u138.",
+        "141.",
+        "141.",
+        "57.Ww82.",
+        "56.m2u82.",
+        "127.Ww12.",
+        "126.m2u12."
+      ]
+    }
+  ]
+}

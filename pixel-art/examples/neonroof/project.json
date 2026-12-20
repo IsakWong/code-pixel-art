@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "world": {"ppu": 16, "tileSize": [16, 16], "perspective": "side-view", "outline": "drawn", "filter": "nearest"},
+  "palette": {"master": "palettes/moon.gpl", "materials": "materials", "shading": "strict"},
+  "output": {"previewScale": 3}
+}

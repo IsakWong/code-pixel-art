@@ -1,0 +1,61 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "bud",
+  "canvas": [22,26],
+  "anchor_px": [11,23],
+  "palette": {
+    "1": "@clay.occlusion",
+    "2": "@wood.occlusion",
+    "4": "@wood.base",
+    "6": "@wood.accent1",
+    "a": "@clay.shadow",
+    "e": "@clay.base",
+    "o": "@clay.accent1",
+    "T": "@leaf.occlusion",
+    "L": "@leaf.accent1",
+    "l": "@leaf.highlight",
+    "g": "@leaf.base",
+    "t": "@leaf.shadow"
+  },
+  "layers": [
+    {
+      "name": "育苗盆", "z": 0, "origin": [3,12],
+      "rows": [
+        "...1111111111...",
+        "..166666666661..",
+        ".16611111111661.",
+        "1611111111111161",
+        "1611222422221161",
+        "1612222224422161",
+        "1a662222222266a1",
+        "1aa6666666666aa1",
+        "1aaaaaaaaaaaaaa1",
+        ".1aaaaaaaaaaaa1.",
+        "..1aaaaaaaaaa1..",
+        "...1e66ooeee1...",
+        "...1eooooeee1...",
+        "....1ooooee1...."
+      ]
+    },
+    {
+      "name": "小苗", "z": 1, "origin": [2,3],
+      "rows": [
+        "..............TTT.",
+        "............TTLLLT",
+        "...........TLLlllT",
+        ".TT.......TLlllgT.",
+        "TllTTT..TTllglggT.",
+        "TllLLlTTggggglgT..",
+        ".TgllllTgtglggT...",
+        "..TTggglgtggTT....",
+        "....TTtgttTT......",
+        "......TTggT.......",
+        ".......TggT.......",
+        ".......TggT.......",
+        ".......TggT.......",
+        ".......TggT.......",
+        "........TT........"
+      ]
+    }
+  ]
+}

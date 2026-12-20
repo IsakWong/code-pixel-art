@@ -1,0 +1,37 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "mushrooms",
+  "canvas": [18,13],
+  "anchor_px": [9,12],
+  "palette": {
+    "5": "@roof.shadow",
+    "6": "@roof.base",
+    "7": "@roof.highlight",
+    "8": "@roof.accent1",
+    "Z": "@light.highlight",
+    "b": "@timber.shadow",
+    "X": "@light.shadow",
+    "a": "@timber.occlusion",
+    "!": "@light.base",
+    "k": "@grass.occlusion",
+    "l": "@grass.shadow"
+  },
+  "layers": [
+    {
+      "name": "蘑菇", "z": 0, "origin": [0,1],
+      "rows": [
+        "....555..........",
+        "..5667665........",
+        ".57Z767885.......",
+        ".6Z7766775.......",
+        "566776Z6665.555..",
+        "5556655555567765.",
+        "...bbXba..68Z7665",
+        "...bX!Xa..5666555",
+        "...bX!Xa....a!Xb.",
+        "..kbXXXaa...b!!b.",
+        ".kklklklk...klkk."
+      ]
+    }
+  ]
+}

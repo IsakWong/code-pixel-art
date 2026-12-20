@@ -1,0 +1,25 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "contact",
+  "canvas": [24,8],
+  "anchor_px": [10,3],
+  "palette": {
+    "m": "@grass.base",
+    "l": "@grass.shadow",
+    "k": "@grass.occlusion"
+  },
+  "layers": [
+    {
+      "name": "地面投影", "z": 0, "origin": [1,1],
+      "rows": [
+        "...........m...........",
+        "...mmmllllkllllmmmmm...",
+        ".mmmmllkkkkkkkllmmmmmm.",
+        "mmmmllllllkllllllmmmmmm",
+        ".mmmmlllllllllllmmmmmm.",
+        "...mmmlllllllllmmmmm...",
+        "...........m..........."
+      ]
+    }
+  ]
+}

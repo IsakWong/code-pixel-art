@@ -1,0 +1,175 @@
+{
+  "images": {
+    "moon": "moon/objects.png",
+    "pulse": "pulse/objects.png",
+    "dawn": "dawn/objects.png"
+  },
+  "size": [
+    288,
+    96
+  ],
+  "cell": [
+    48,
+    48
+  ],
+  "origin": "top-left",
+  "ppu": 16,
+  "frames": {
+    "walker": {
+      "label": "持伞人",
+      "rect": [
+        0,
+        0,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "cat": {
+      "label": "望月黑猫",
+      "rect": [
+        48,
+        0,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "kitten": {
+      "label": "巷口小猫",
+      "rect": [
+        96,
+        0,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "machine": {
+      "label": "饮料贩卖机",
+      "rect": [
+        144,
+        0,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "plant": {
+      "label": "花槽",
+      "rect": [
+        192,
+        0,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "board": {
+      "label": "黑板菜单",
+      "rect": [
+        240,
+        0,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "fan": {
+      "label": "小型外机",
+      "rect": [
+        0,
+        48,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "lantern": {
+      "label": "红灯笼",
+      "rect": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "pot": {
+      "label": "丸形盆栽",
+      "rect": [
+        96,
+        48,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "signal": {
+      "label": "道口信号",
+      "rect": [
+        144,
+        48,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "bin": {
+      "label": "分类桶",
+      "rect": [
+        192,
+        48,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    },
+    "crate": {
+      "label": "汽水筐",
+      "rect": [
+        240,
+        48,
+        48,
+        48
+      ],
+      "anchor_px": [
+        24,
+        46
+      ]
+    }
+  }
+}

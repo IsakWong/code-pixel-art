@@ -1,0 +1,123 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "bridge",
+  "canvas": [72,43],
+  "anchor_px": [36,26],
+  "palette": {
+    "0": "@stone.occlusion",
+    "1": "@stone.shadow",
+    "q": "@river.occlusion",
+    "r": "@river.shadow",
+    "a": "@timber.occlusion",
+    "y": "@timber.accent1",
+    "T": "@sand.highlight",
+    "x": "@timber.highlight",
+    "b": "@timber.shadow",
+    "c": "@timber.base"
+  },
+  "layers": [
+    {
+      "name": "桥下", "z": 0, "origin": [9,17],
+      "rows": [
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+        "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrq"
+      ]
+    },
+    {
+      "name": "后护栏", "z": 1, "origin": [2,1],
+      "rows": [
+        ".aaaaa.........................aaaaa..........................aaaaa.",
+        "ayyTTya.......................ayyTTya........................ayyTTya",
+        "ayxxxya.......................ayxxxya........................ayxxxya",
+        "abxyyba.......................abxyyba........................abxyyba",
+        "abbbbbaaaaaaaaaaaaaaaaaaaaaaaaabbbbbaaaaaaaaaaaaaaaaaaaaaaaaaabbbbba",
+        "axxcbcayyyyyyyyyyyyyyyyyyyyyyyaxxcbcayyyyyyyyyyyyyyyyyyyyyyyyaxxcbca",
+        "axxcbcaxxxxxxxxxxxxxxxxxxxxxxxaxxcbcaxxxxxxxxxxxxxxxxxxxxxxxxaxxcbca",
+        "axxcbcaxxxxxxxxxxxxxxxxxxxxxxxaxxcbcaxxxxxxxxxxxxxxxxxxxxxxxxaxxcbca",
+        "axxcbcaxxcccccccccccccccccccccaxxcbcaccccccccccccccccccccccccaxxcbca",
+        "axxcbcaaaaaaaaaaaaaaaaaaaaaaaaaxxcbcaaaaaaaaaaaaaaaaaaaaaaaaaaxxcbca",
+        "axxcbcaaaaaaaaaaaaaaaaaaaaaaaaaxxcbcaaaaaaaaaaaaaaaaaaaaaaaaaaxxcbca",
+        "axxcbca.......................axxcbca........................axxcbca",
+        "axxcbca.......................axxcbca........................axxcbca",
+        "axxcbca.......................axxcbca........................axxcbca",
+        "ayxccca.......................ayxccca........................ayxccca",
+        "axxccca.......................axxccca........................axxccca",
+        "acccbba.......................acccbba........................acccbba",
+        "acccbba.......................acccbba........................acccbba"
+      ]
+    },
+    {
+      "name": "桥面", "z": 2, "origin": [4,14],
+      "rows": [
+        "......................aaaaaaaaaaaaaaaaaaaaa.....................",
+        "aaaaaaaaaaaaaaaaaaaaaayyyyyybyyyyyybyyyyyybaaaaaaaaaaaaaaaaaaaaa",
+        "ayyyyyybxxxxxxbyyyyyybyyyyyybyyyyyybyyyyyybxxxxxxbxxxxxxbyyyyyyb",
+        "ayyyyyybxxyxxxbyyyxyybyybyyybyybyyybcybycybxxyxxxbxxyyxxbxxxxxxb",
+        "ayyyyyybxxbxxxbyybyccbyyyyyybcycyyybcyyycybcxbxxxbxxbyxxbxxyxxxb",
+        "ayybyyybxxxxxxbyyyyyybyyyyyybyyyyyybyyyycybcxxxxxbxxxyxxbxxbxxxa",
+        "ayycyyybxxxxxxbyyyyyybyyyyyybyyyxyybyyyycybcxxxxxbxxxxxxbxxxxxxa",
+        "ayycyyybxxxxxxbyyyyyybyyyyyybyyyxyybyyyyyybcxxxxxbxxxxxxbxxxxxxa",
+        "ayycyyybxxxxxxbyyyyyybyyyyyybyyyxyybyyyycybcxxxxxbxxxxxxbxxxxxxa",
+        "ayycyyybxxxxxxbyyyyyybyyyyyybyyyxycbyyyycybxxxxxxbxxxxxxbxxxxxxb",
+        "ayyyyyybxxxxxcbyyyyyybxyyyyybyyyyyybyyyycybxxxxyxbxxxcxxbxxxxxxb",
+        "axyyyyybxxxxxcbyyyyyybxyyyyybyyyyyybyyyyxybxxxxxxbxxxcxxbxxxxxxb",
+        "axxyyycbxxxxxxbyyyyyybyyyyxybyyyyyybyyyyxybxxxxxxbxxxcxxbxxxxxxb",
+        "axxyyyybxxccxxbyyyyyybyycyxybyyyyyybyyyyxybxcxxxxbxxxcxxbxxcxxxb",
+        "aycyyyybxxxcxxbyyyyyybyyyyxybyyyyyybyyyyyybxxxxxxbxxxxxxbxxcxxxb",
+        "aycyyyybxyycxxbyyyyyybyybyxybyybyyybyybyyybxyyxxxbxxyxcxbxxcxxxb",
+        "ayyyyyybxybcxxbyybyyybyyyyyybyyyyyybyyyyyybxybxxxbxxbxxxbcxyxxyb",
+        "ayybyyybxyxxxxbyyyyyybyyyyyybyyyyyybyyyyyybxxxxxxbxxxxxxbcxbxxyb",
+        "ayyyyyybxxxxxxbyyyyyybyyyyyybyyyyyybyyyyyybxxxxxxbxxxxxxbcxxxxyb",
+        "ayyyyyybyyyyyybyyyyyybccccccbccccccbccccccbyyyyyybyyyyyybxxxxxxb",
+        "ayyyyyybccccccbccccccbbbbbbbbbbbbbbbbbbbbbbccccccbccccccbyyyyyyb",
+        ".ccccccbbbbbbbbbbbbbbb.....................bbbbbbbbbbbbbbccccccb",
+        ".bbbbbbb.................................................bbbbbbb"
+      ]
+    },
+    {
+      "name": "前护栏", "z": 3, "origin": [2,23],
+      "rows": [
+        ".aaaaa.........................aaaaa..........................aaaaa.",
+        "ayyTTya.......................ayyTTya........................ayyTTya",
+        "ayxxxya.......................ayxxxya........................ayxxxya",
+        "abxyybaaaaaaaaaaaaaaaaaaaaaaaaabxyybaaaaaaaaaaaaaaaaaaaaaaaaaabxyyba",
+        "abbbbbayyyyyyyyyyyyyyyyyyyyyyyabbbbbayyyyyyyyyyyyyyyyyyyyyyyyabbbbba",
+        "axxcbcaxxxxxxxxxxxxxxxxxxxxxxxaxxcbcaxxxxxxxxxxxxxxxxxxxxxxxxaxxcbca",
+        "aaaaabaxxxxxcccccxxxxxccccccccaaaaabacxxxxxccccccxxxxxcccccccaaaaaba",
+        "a10110accccccccccccccccccccccca10110acccccccccccccccccccccccca10110a",
+        "aaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaa",
+        "axxcbcaaaaaaaaaaaaaaaaaaaaaaaaaxxcbcaaaaaaaaaaaaaaaaaaaaaaaaaaxxcbca",
+        "axxcbca.......................axxcbca........................axxcbca",
+        "axxcbca.......................axxcbca........................axxcbca",
+        "axxcbca.......................axxcbca........................axxcbca",
+        "axxcbca.......................axxcbca........................axxcbca",
+        "ayxccca.......................ayxccca........................ayxccca",
+        "axxccca.......................axxccca........................axxccca",
+        "acccbba.......................acccbba........................acccbba",
+        "bccbbbb.......................bccbbbb........................bccbbbb"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "jug",
+  "canvas": [32, 32],
+  "anchor_px": [16, 30],
+  "palette": {
+    "k": "@slate.occlusion",
+    "w": "@slate.accent2",
+    "W": "@slate.accent3",
+    "b": "@wood.occlusion",
+    "B": "@wood.shadow",
+    "m": "@wood.base",
+    "u": "@wood.highlight",
+    "R": "@paint.shadow",
+    "f": "@paint.base",
+    "a": "@paint.accent1",
+    "N": "@ocean.shadow",
+    "x": "@ocean.base",
+    "c": "@ocean.highlight",
+    "F": "@ocean.accent2"
+  },
+  "layers": [
+    {
+      "name": "壶耳", "z": 0, "origin": [15, 12],
+      "rows": [
+        ".....kkkkk.....",
+        "....kuuuuuk....",
+        "...kBBBBBBuk...",
+        "..kBBBBBBBBuk..",
+        ".kBBBBkkkBBBuk.",
+        "kBBBBk...kBBBuk",
+        "kBBBk.....kBBuk",
+        "kBBBk.....kBBuk",
+        "kBBBk.....kBBuk",
+        "kBBBBk...kBBBuk",
+        ".kBBBBkkkBBBBk.",
+        "..kBBBBBBBBBk..",
+        "...kBBBBBBBk...",
+        "....kBBBBBk....",
+        ".....kkkkk....."
+      ]
+    },
+    {
+      "name": "陶身", "z": 1, "origin": [4, 5],
+      "rows": [
+        "....kkkkkkkkkkkkk....",
+        "...kwwwwwwwwwwwwwk...",
+        "...kmmbbbbbbbbbbmk...",
+        "...kmmmmmmmmmmmmmk...",
+        "...kmmmmmmmmmmmmmk...",
+        "....kkRfffffRRRkk....",
+        ".....kRfffffRRRk.....",
+        "....kkRfffffRRRkk....",
+        "...kRfffffffffRRRk...",
+        "..kRfffffffffffRRRk..",
+        "..kfffffffffffffRRk..",
+        ".kRfffffffffffffRRRk.",
+        ".kfffffffffffffffRRk.",
+        "kRfffffffffffffffRRRk",
+        "kRfffffffffffffffRRRk",
+        "kRfffffffffffffffRRRk",
+        "kRfffffffffffffffRRRk",
+        "kRfffffffffffffffRRRk",
+        ".kRfffffffffffffRRRk.",
+        ".kRfffffffffffffRRRk.",
+        "..kRfffffffffffRRRk..",
+        "..kRRfffffffffRRRRk..",
+        "...kmmmmmmmmmmmmmk...",
+        "....kbbbbbbbbbbkk....",
+        ".....kkkRRRRRkk......",
+        "........kkkkk........"
+      ]
+    },
+    {
+      "name": "海浪釉纹", "z": 2, "origin": [6, 14],
+      "rows": [
+        "....aaaa.........",
+        "...aWaaa.........",
+        "..aaa............",
+        ".aaa.............",
+        "wwawwwwwwwwwwwwww",
+        "NcccNNcccNNcccNNc",
+        "ccNFcccNFcccNFccN",
+        "cFNxccFNxccFNxccN",
+        "WWWWWWWWWWWWWWWWW",
+        ".................",
+        "...........RRR..."
+      ]
+    }
+  ]
+}

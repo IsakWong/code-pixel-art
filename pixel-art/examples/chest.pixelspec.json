@@ -1,0 +1,65 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "chest",
+  "canvas": [16, 16],
+  "anchor_px": [8, 14],
+  "palette": {
+    "d": "@wood.occlusion",
+    "s": "@wood.shadow",
+    "w": "@wood.base",
+    "h": "@wood.highlight",
+    "t": "@brass.shadow",
+    "m": "@brass.base",
+    "l": "@brass.highlight",
+    "g": "@jade.base",
+    "f": "@jade.highlight"
+  },
+  "variants": {
+    "brass": {},
+    "jade": {"t": "@jade.shadow", "m": "@jade.base", "l": "@jade.highlight"}
+  },
+  "layers": [
+    {
+      "name": "箱体", "z": 0, "origin": [1, 2],
+      "rows": [
+        "..hhhhhhhhhh..",
+        ".hwwwwwwwwwwh.",
+        "hwwwwwwwwwwwwh",
+        "wwwwwwwwwwwwww",
+        "wssssssssssssw",
+        "hhhhhhhhhhhhhh",
+        "ssssssssssssss",
+        "dddddddddddddd",
+        "swwwwwwwwwwwws",
+        "swssssssssssws",
+        "ssssssssssssss",
+        ".dddddddddddd."
+      ]
+    },
+    {
+      "name": "包角", "z": 1, "origin": [1, 2],
+      "rows": [
+        "...ll....ll...",
+        "..lm......ml..",
+        ".lm........ml.",
+        ".mm........mm.",
+        ".mm........mm.",
+        ".ll........ll.",
+        ".mt........tm.",
+        "..............",
+        ".mt........tm.",
+        ".mt........tm.",
+        ".tt........tt."
+      ]
+    },
+    {
+      "name": "锁扣", "z": 2, "origin": [6, 7],
+      "rows": ["llll", "mggm", "tggt", ".tt."]
+    }
+  ],
+  "frames": [
+    {"name": "rest"},
+    {"name": "glint", "layers": {"锁扣": {"rows": ["llll", "mfgm", "tggt", ".tt."]}}}
+  ],
+  "clips": {"Idle": {"frames": ["rest", "glint", "rest"], "duration_ms": [400, 120, 280], "loop": true}}
+}

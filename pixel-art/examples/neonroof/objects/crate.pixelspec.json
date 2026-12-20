@@ -1,0 +1,63 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "crate",
+  "canvas": [48, 48],
+  "anchor_px": [24, 46],
+  "palette": {
+    "b": "@brick.occlusion",
+    "t": "@brick.accent3",
+    "r": "@amber.occlusion",
+    "R": "@amber.shadow",
+    "f": "@amber.base",
+    "F": "@amber.highlight",
+    "g": "@leaves.occlusion",
+    "G": "@leaves.shadow",
+    "v": "@leaves.base"
+  },
+  "layers": [
+    {
+      "name": "玻璃瓶", "z": 0, "origin": [8, 23],
+      "rows": [
+        "ttt..ttt..ttt..ttt..ttt..ttt.",
+        ".g....g....g....g....g....g..",
+        ".g....g....g....g....g....g..",
+        ".g....g....g....g....g....g..",
+        "gvgg.gvgg.gvgg.gvgg.gvgg.gvgg",
+        "gvGg.gvGg.gvGg.gvGg.gvGg.gvGg",
+        "gvGg.gvGg.gvGg.gvGg.gvGg.gvGg",
+        "gvGg.gvGg.gvGg.gvGg.gvGg.gvGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gGGg.gGGg.gGGg.gGGg.gGGg.gGGg",
+        "gggg.gggg.gggg.gggg.gggg.gggg"
+      ]
+    },
+    {
+      "name": "箱沿", "z": 1, "origin": [5, 32],
+      "rows": [
+        "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "bFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFb",
+        "bRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRb",
+        "bRRrrrRRrrrRbbggggggggggbbRRrrrRRrrrRb",
+        "bRRrrrRRrrrRbbbbbbbbbbbbbbRRrrrRRrrrRb",
+        "bRRrrrRRrrrRbbbbbbbbbbbbbbRRrrrRRrrrRb",
+        "bRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRb",
+        "bRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRb",
+        "bffffffffffffffffffffffffffffffffffffb",
+        "bRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRb",
+        "bRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRb",
+        "bRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRRrrrRb",
+        "bffffffffffffffffffffffffffffffffffffb",
+        "bRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRb",
+        "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      ]
+    }
+  ]
+}

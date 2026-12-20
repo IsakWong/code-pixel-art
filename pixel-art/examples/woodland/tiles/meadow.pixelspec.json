@@ -1,0 +1,34 @@
+{
+  "schema": "codeart2d.pixelspec.v1",
+  "name": "meadow",
+  "canvas": [64,16],
+  "anchor_px": [0,0],
+  "palette": {
+    "n": "@grass.highlight",
+    "o": "@grass.accent1",
+    "m": "@grass.base"
+  },
+  "layers": [
+    {
+      "name": "草地变体", "z": 0, "origin": [0,0],
+      "rows": [
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "nnnnnooonnnnnnnnnooonnnnnnnnnnnnnnnnnnnnnnnmmmnnnnnnnooonnnmnmnn",
+        "nnnnonnnnnnnnnnnonnnnnnnnnnnnnnnnnnooonnnnonnnnnnnnnnnnnnnnnmmnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnoonoonnnnnnnnnnnnnnnnnnnnmmnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnmnnnnnnnnnnonnnnnnnnnnnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnonnnnnnnnnnnnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnooonnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnoonnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "nmnnnnnnnnnnnnnnnnnnnnnononnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "onnnnnnnnnnnnnnnnnnnnnnnmnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnmmmnnnnnnnnnnnnnnnnnnnnnnnoonnnnnnnnnnnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnoonnnnnnnnnonnnnnnnnnnnnnnn",
+        "nnnnnnnnnnnnonnnnnnnnnnnnnnnnnnnnnnnonnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+        "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn"
+      ]
+    }
+  ]
+}

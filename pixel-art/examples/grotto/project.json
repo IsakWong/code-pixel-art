@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "world": {"ppu": 16, "tileSize": [8, 8], "perspective": "side-view", "outline": "drawn", "filter": "nearest"},
+  "palette": {"master": "../../palettes/paleto/underwater-ruins.gpl", "materials": "materials", "shading": "strict"},
+  "output": {"previewScale": 3}
+}
