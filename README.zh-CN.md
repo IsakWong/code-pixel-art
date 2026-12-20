@@ -194,15 +194,19 @@ $pixel-art 为 harbor 设计一盏 16×24 像素的水母提灯，按 16 PPU 绘
 
 ### 选择和替换色盘
 
-项目母盘保存在 `Art/palettes/world-master.gpl`，格式为 GIMP Palette。
+用[夜猫街](https://isakwong.github.io/code-pixel-art/#neonroof)试色时，先关闭「城市光影」，再切换「色盘」。下图左列是夜猫街，右列是天台黑猫。每列从上到下只换色盘，精灵、布局和锚点都不变。
 
-[色盘目录](pixel-art/palettes/README.zh-CN.md)收录了示例配色、9 套 Paleto 的 CC0 原盘和 41 个外部来源链接。初始化时指定自己的 GPL，工具会复制整个文件，包括注释。要画示例宝箱，记得让 Skill 从新母盘里为 `wood`、`brass` 和 `jade` 各配一套材质色盘。
+[![左列是夜猫街，右列是天台黑猫。三排从上到下依次为蓝月深夜、紫红霓虹和杏色清晨](pixel-art/examples/neonroof/preview/compare.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
 
-[![左侧是整盘换色的夜景，右侧是橡树、榛树和灌木换成秋色的白昼](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
+| 位置 | 色盘 | 天空本色 `@sky.base` | 画面变化 |
+| --- | --- | --- | --- |
+| 上排 | [蓝月深夜](pixel-art/examples/neonroof/palettes/moon.gpl) | `#1A1D4B` | 深蓝夜空衬出冷白月光和面馆的暖灯。 |
+| 中排 | [紫红霓虹](pixel-art/examples/neonroof/palettes/pulse.gpl) | `#551060` | 天际线转为洋红，青色招牌更醒目。 |
+| 下排 | [杏色清晨](pixel-art/examples/neonroof/palettes/dawn.gpl) | `#CFA99E` | 天空转为浅杏色，屋顶和街巷的暗部变亮。 |
 
-**左图整盘换色**，把[日间盘](pixel-art/examples/woodland/palettes/day.gpl)的 55 个色位逐一映射到[夜景盘](pixel-art/examples/woodland/palettes/night.gpl)，屋顶、水面和窗户一起变化。两套盘要等长，色位的用途也要对应。
+**整盘换色**按色位顺序一一映射。夜猫街以 `moon.gpl` 为母盘，三套色盘的 65 个色位用途一致。比如[天空图稿](pixel-art/examples/neonroof/scenery/horizon.pixelspec.json)始终引用 `@sky.base`，切换色盘后就会取到表中对应的颜色。自制换色盘时，保持色位数量和顺序不变。
 
-**右图按材质换色**，用 `leaves=maple` 只替换橡树、榛树和灌木的叶色。[樱花树](pixel-art/examples/woodland/objects/cherry.pixelspec.json)、松针、河水、睡莲和屋顶保持原色。要做这种修改，请保留 PixelSpec，展平的 PNG 已经没有材质名称。
+**新建项目**时可从[色盘目录](pixel-art/palettes/README.zh-CN.md)挑选母盘。目录收录了示例配色、9 套 Paleto 的 CC0 原盘和 41 个外部来源链接。初始化时指定自己的 GIMP Palette 文件，工具会将它连同注释复制到 `Art/palettes/world-master.gpl`。要画示例宝箱，请让 Skill 从新母盘里为 `wood`、`brass` 和 `jade` 各配一套材质色盘。
 
 ## 离线预览与示例源码
 
@@ -246,7 +250,11 @@ $pixel-art 为 harbor 设计一盏 16×24 像素的水母提灯，按 16 PPU 绘
 
 在[布局](pixel-art/examples/woodland/map.json)的 `ground` 中，`.` 是草地、`+` 是小路、`~` 是水面。[拼装脚本](pixel-art/examples/woodland/scene.py)根据四角选择过渡瓦片。`objects` 使用从左上角起算的像素锚点，按锚点高度排序。可对照[小屋](pixel-art/examples/woodland/objects/cottage.pixelspec.json)、[木桥](pixel-art/examples/woodland/objects/bridge.pixelspec.json)和[橡树](pixel-art/examples/woodland/objects/oak.pixelspec.json)。
 
-[日夜色盘](pixel-art/examples/woodland/palettes/)按材质色位一一对应。「近似换色」按 RGB 距离匹配，适合试色。可下载原寸的[夜景](pixel-art/examples/woodland/preview/night.png)和[枫叶版](pixel-art/examples/woodland/preview/maple.png)。
+[![左侧是整盘换色的夜景，右侧是橡树、榛树和灌木换成秋色的白昼](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
+
+左图把[日间盘](pixel-art/examples/woodland/palettes/day.gpl)的 55 个色位逐一映射到[夜景盘](pixel-art/examples/woodland/palettes/night.gpl)。右图用 `leaves=maple` 只替换橡树、榛树和灌木的叶色，[樱花树](pixel-art/examples/woodland/objects/cherry.pixelspec.json)、松针、河水、睡莲和屋顶保持原色。按材质换色需要保留 PixelSpec，展平的 PNG 已经没有材质名称。
+
+在[日夜色盘](pixel-art/examples/woodland/palettes/)之外，还可用「近似换色」按 RGB 距离试色。下载原寸的[夜景](pixel-art/examples/woodland/preview/night.png)和[枫叶版](pixel-art/examples/woodland/preview/maple.png)。
 
 </details>
 

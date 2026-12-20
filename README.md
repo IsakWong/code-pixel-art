@@ -196,15 +196,19 @@ The corner plates use their own color references, such as `@brass.base` or `@jad
 
 ### Choose and swap palettes
 
-The project stores its master palette in `Art/palettes/world-master.gpl` using the GIMP Palette format.
+Open [Night Cat Street](https://isakwong.github.io/code-pixel-art/#neonroof), turn off City lighting (城市光影), and switch palettes in the palette menu (色盘). The left column shows Night Cat Street and the right shows the rooftop cat. Within each column, only the palette changes. Sprites, placement, and anchors stay the same.
 
-The [palette catalog](pixel-art/palettes/README.md) lists scene palettes, nine CC0 palettes by Paleto and 41 external sources. Initialization copies your entire GPL file, including comments. To draw the sample chest, ask the skill to define `wood`, `brass`, and `jade` from that palette.
+[![Night Cat Street on the left and the rooftop cat on the right, in Blue Moon, Magenta Neon, and Apricot Dawn from top to bottom](pixel-art/examples/neonroof/preview/compare.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
 
-[![Woodland Cottage with a full night palette on the left and autumn leaves on the right](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
+| Row | Palette | Sky color `@sky.base` | What to look for |
+| --- | --- | --- | --- |
+| Top | [Blue Moon](pixel-art/examples/neonroof/palettes/moon.gpl) | `#1A1D4B` | A deep blue sky sets off the cool moonlight and warm noodle shop lights. |
+| Middle | [Magenta Neon](pixel-art/examples/neonroof/palettes/pulse.gpl) | `#551060` | The skyline turns magenta, making the cyan signs stand out. |
+| Bottom | [Apricot Dawn](pixel-art/examples/neonroof/palettes/dawn.gpl) | `#CFA99E` | The sky turns pale apricot and shadows on the rooftops and streets lighten. |
 
-**Left, full palette swap.** The [day palette](pixel-art/examples/woodland/palettes/day.gpl) maps to the [night palette](pixel-art/examples/woodland/palettes/night.gpl) across all 55 slots. Roofs, water, and windows change together. Both palettes need the same number of slots in the same order.
+A **full palette swap** maps colors by position. Night Cat Street uses `moon.gpl` as its master palette. All three palettes assign the same roles to the same 65 slots. The [sky design](pixel-art/examples/neonroof/scenery/horizon.pixelspec.json) always references `@sky.base`, which takes the color shown in the table. Keep the slot count and order when making a replacement palette.
 
-**Right, material swap.** `leaves=maple` recolors only the oaks, hazels, and shrubs. [Cherry blossoms](pixel-art/examples/woodland/objects/cherry.pixelspec.json), pine needles, water, lilies, and roofs keep their colors. Keep the PixelSpec for edits like this. A flattened PNG has no material names.
+For a **new project**, choose a master palette from the [palette catalog](pixel-art/palettes/README.md). It lists scene palettes, nine CC0 palettes by Paleto, and 41 external sources. Initialization copies your GIMP Palette file, including comments, to `Art/palettes/world-master.gpl`. To draw the sample chest, ask the skill to define `wood`, `brass`, and `jade` from that palette.
 
 ## Offline viewer and example files
 
@@ -248,7 +252,11 @@ The viewer lets you inspect all 22 assets above. The [original scene](pixel-art/
 
 In the [map](pixel-art/examples/woodland/map.json), `ground` uses `.` for grass, `+` for paths, and `~` for water. The [scene script](pixel-art/examples/woodland/scene.py) chooses transition tiles from the four corners. The `objects` list uses pixel anchors measured from the top left. The script sorts them by anchor height. See the [cottage](pixel-art/examples/woodland/objects/cottage.pixelspec.json), [bridge](pixel-art/examples/woodland/objects/bridge.pixelspec.json), and [oak](pixel-art/examples/woodland/objects/oak.pixelspec.json).
 
-The [day and night palettes](pixel-art/examples/woodland/palettes/) share the same material slots. Approximate recoloring (近似换色) uses RGB distance for a quick preview. Download the native-size [night](pixel-art/examples/woodland/preview/night.png) or [maple](pixel-art/examples/woodland/preview/maple.png) PNG.
+[![Woodland Cottage with a full night palette on the left and autumn leaves on the right](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
+
+On the left, the [day palette](pixel-art/examples/woodland/palettes/day.gpl) maps to the [night palette](pixel-art/examples/woodland/palettes/night.gpl) across all 55 slots. On the right, `leaves=maple` recolors only the oaks, hazels, and shrubs. [Cherry blossoms](pixel-art/examples/woodland/objects/cherry.pixelspec.json), pine needles, water, lilies, and roofs keep their colors. Keep the PixelSpec for material swaps. A flattened PNG has no material names.
+
+Beyond the [day and night palettes](pixel-art/examples/woodland/palettes/), use approximate recoloring (近似换色) to preview colors by RGB distance. Download the native-size [night](pixel-art/examples/woodland/preview/night.png) or [maple](pixel-art/examples/woodland/preview/maple.png) PNG.
 
 </details>
 
