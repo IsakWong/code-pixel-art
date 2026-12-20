@@ -11,7 +11,7 @@ description: 用于游戏像素美术项目初始化、多主题绘制、色盘�
 
 ## 安装与入口
 
-完整复制 `pixel-art/` 到 Agent 的技能目录，保留 `vendor/` 及其[许可](vendor/codeart2d/LICENSE)。只需 Python 3.10+。从项目根运行，以下 `<技能目录>` 指本文件所在目录，`<工具>` 指其中的 [scripts/pixel_art.py](scripts/pixel_art.py)。使用独立 Python 环境时，绘制前用同一解释器安装[依赖](requirements.txt)。
+完整复制 `pixel-art/` 到 Agent 的技能目录，保留[使用许可](NOTICE.txt)和 `vendor/` 中的第三方许可文件。只需 Python 3.10+。从项目根运行，以下 `<技能目录>` 指本文件所在目录，`<工具>` 指其中的 [scripts/pixel_art.py](scripts/pixel_art.py)。使用独立 Python 环境时，绘制前用同一解释器安装[依赖](requirements.txt)。
 
 ```text
 python -m pip install -r "<技能目录>/requirements.txt"
@@ -30,7 +30,7 @@ python "<工具>" check --project Art
 
 ## 选色与交互预览
 
-选项目母盘时查阅 [50 套色盘及来源](palettes/README.zh-CN.md)，用 `init --master <原盘.gpl>` 引入新项目，再配置材质。试色前区分原始母盘和按目标主题色位排列的换色盘。色数相同也要核对色位含义。
+[色盘目录](palettes/README.zh-CN.md)列出示例配色、9 套 CC0 原盘及 41 个外部来源链接。选择母盘时先核对授权，再用 `init --master <原盘.gpl>` 引入新项目，再配置材质。试色前区分原始母盘和按目标主题色位排列的换色盘。色数相同也要核对色位含义。
 
 打开[在线预览](https://isakwong.github.io/code-pixel-art/)或本地 [viewer/index.html](viewer/index.html) 切换场景与精灵，拖入透明 PNG 可以检查落地感。分开调方向投影和接触 AO，按住空格比较无光影的原图。已带阴影的稿件避免重复投影。原生色位映射可用 `draw --palette` 复现，近似换色只供挑选。导出的预览 PNG 含背景和光影，保留绘制源稿独立交付。离线预览使用随附的 [Three.js](vendor/three/ORIGIN) 与 [MIT 许可](vendor/three/LICENSE)。
 
@@ -40,9 +40,9 @@ python "<工具>" check --project Art
 
 [蓝藻钟乳洞](viewer/index.html#grotto)展示 16 PPU 横版场景、8×8 岩沿瓦片和[单件精灵](examples/grotto/preview/objects-x3.png)。运行 `python "<技能目录>/examples/grotto/scene.py" --out demo/grotto` 生成底稿、分层源稿和水面遮罩。[摆放表](examples/grotto/map.json)中水面之后的物件会遮挡倒影。先核对[原色底稿](examples/grotto/preview/scene.png)，再分别开关局部发光和水面倒影。渲染后的混合色不参与底稿色盘校验。
 
-[屋顶种子铺](viewer/index.html#seedshop)演示 32 PPU、64×32 菱形格与 [Pear36](palettes/world/pear36.gpl) 材质。运行 `python "<技能目录>/examples/seedshop/scene.py" --out demo/seedshop` 生成分层整景、独立精灵、透明图集和光照遮罩。[摆放表](examples/seedshop/map.json)按绘制顺序记录 `[素材名,u,v,z]`。锚点相对 `origin` 向右偏移 `u-v`，向下偏移 `floor((u+v)/2)-z`。每格沿 u 或 v 增加 32，z 是离地像素高度。家具的 `tops` 记录局部起点、两轴跨度和台面高度，`feet` 记录相对锚点的屏幕偏移与接触半径。先核对[原色场景](examples/seedshop/preview/scene.png)和[切片](examples/seedshop/preview/atlas.json)，再调左窗采光和接触 AO。给[育苗架](examples/seedshop/objects/rack.pixelspec.json)单独试色时可用 `draw --material wood=brass`。
+[屋顶种子铺](viewer/index.html#seedshop)演示 32 PPU、64×32 菱形格与 [温室晨光](examples/seedshop/palettes/solarium.gpl)原创配色。运行 `python "<技能目录>/examples/seedshop/scene.py" --out demo/seedshop` 生成分层整景、独立精灵、透明图集和光照遮罩。[摆放表](examples/seedshop/map.json)按绘制顺序记录 `[素材名,u,v,z]`。锚点相对 `origin` 向右偏移 `u-v`，向下偏移 `floor((u+v)/2)-z`。每格沿 u 或 v 增加 32，z 是离地像素高度。家具的 `tops` 记录局部起点、两轴跨度和台面高度，`feet` 记录相对锚点的屏幕偏移与接触半径。先核对[原色场景](examples/seedshop/preview/scene.png)和[切片](examples/seedshop/preview/atlas.json)，再调左窗采光和接触 AO。给[育苗架](examples/seedshop/objects/rack.pixelspec.json)单独试色时可用 `draw --material wood=brass`。
 
-[林溪小屋](examples/woodland/preview/scene-x4.png)自带[项目配置](examples/woodland/project.json)、[日夜色盘与六套场景映射](examples/woodland/palettes/)、[瓦片](examples/woodland/tiles/)、[物件](examples/woodland/objects/)和[布局](examples/woodland/map.json)。直接运行示例即可查看原图、整盘夜景与局部枫叶三版。素材按 16 PPU 绘制，地图共 20×12 格。新项目使用自己的尺度和母盘。
+[林溪小屋](examples/woodland/preview/scene-x4.png)自带[项目配置](examples/woodland/project.json)、[日夜色盘](examples/woodland/palettes/)、[瓦片](examples/woodland/tiles/)、[物件](examples/woodland/objects/)和[布局](examples/woodland/map.json)。直接运行示例即可查看原图、整盘夜景与局部枫叶三版。素材按 16 PPU 绘制，地图共 20×12 格。新项目使用自己的尺度和母盘。
 
 ```text
 python "<技能目录>/examples/woodland/scene.py" --out demo/woodland

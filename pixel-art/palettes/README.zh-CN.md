@@ -2,81 +2,92 @@
 
 [English](README.md) · **简体中文**
 
-50 套母盘按原始 RGB 顺序保存，可在 [在线预览](https://isakwong.github.io/code-pixel-art/)或[本地预览](../viewer/index.html) 中比较，也可通过 `init --master <文件.gpl>` 建立新项目。[林溪小屋](../examples/woodland/)的 55 个色位有固定用途，直接试画请使用表中单独提供的 55 色位映射。其余原盘可在预览页试做近似配色。
+## 随附色盘
 
-色值来自 [Lospec](https://lospec.com/palette-list) 和 [Aseprite 的硬件色表](https://github.com/aseprite/aseprite/tree/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes)。仅提取数值，并用统一的 GIMP Palette 格式整理，保留原始重复槽。来源链接和署名写入每份文件。Paleto 的 9 套原盘由作者明确标注 CC0。其他条目按来源单独列出，未核实统一授权，重新分发前请查阅对应来源。
+在[在线预览](https://isakwong.github.io/code-pixel-art/)或[离线预览](../viewer/index.html)中切换场景原色和 Paleto 色盘。使用 `init --master <文件.gpl>` 可以将选定的 GPL 文件复制到新项目。
 
-## 像素美术经典
+- [夜猫街](../examples/neonroof/palettes/)的三套原创色盘共用 65 个材质色位。
+- [屋顶种子铺](../examples/seedshop/palettes/solarium.gpl)使用原创的「温室晨光」36 色盘。
+- [林溪小屋](../examples/woodland/palettes/)的日夜两盘按 55 个色位配对。夜景使用了部分 Deep Sea 颜色，枫叶版只替换树叶材质。
+- [蓝藻钟乳洞](../examples/grotto/)使用下表的 Underwater Ruins。
 
-| 母盘 | 色位 | 作者或来源 | 原始页面 | 林溪映射 |
-| --- | ---: | --- | --- | --- |
-| [Endesga 8](classic/endesga-8.gpl) | 8 | ENDESGA | [Lospec](https://lospec.com/palette-list/endesga-8) | — |
-| [Endesga 16](classic/endesga-16.gpl) | 16 | ENDESGA | [Lospec](https://lospec.com/palette-list/endesga-16) | — |
-| [Endesga 32](classic/endesga-32.gpl) | 32 | ENDESGA | [Lospec](https://lospec.com/palette-list/endesga-32) | [55 位](../examples/woodland/palettes/endesga-32.gpl) |
-| [Endesga 64](classic/endesga-64.gpl) | 64 | ENDESGA | [Lospec](https://lospec.com/palette-list/endesga-64) | — |
-| [DawnBringer 16](classic/dawnbringer-16.gpl) | 16 | DawnBringer | [Lospec](https://lospec.com/palette-list/dawnbringer-16) | — |
-| [DawnBringer 32](classic/dawnbringer-32.gpl) | 32 | DawnBringer | [Lospec](https://lospec.com/palette-list/dawnbringer-32) | — |
-| [Arne 16](classic/arne-16.gpl) | 16 | Arne Niklas Jansson | [Lospec](https://lospec.com/palette-list/arne-16) | — |
-| [AAP-64](classic/aap-64.gpl) | 64 | Adigun A. Polack | [Lospec](https://lospec.com/palette-list/aap-64) | [55 位](../examples/woodland/palettes/aap-64.gpl) |
-| [AAP-Splendor128](classic/aap-splendor128.gpl) | 128 | Adigun A. Polack | [Lospec](https://lospec.com/palette-list/aap-splendor128) | — |
-| [PICO-8](classic/pico-8.gpl) | 16 | Joseph White / Lexaloffle | [Lospec](https://lospec.com/palette-list/pico-8) | — |
-| [Sweetie 16](classic/sweetie-16.gpl) | 16 | GrafxKid | [Lospec](https://lospec.com/palette-list/sweetie-16) | [55 位](../examples/woodland/palettes/sweetie-16.gpl) |
-| [Zughy 32](classic/zughy-32.gpl) | 32 | Zughy | [Lospec](https://lospec.com/palette-list/zughy-32) | — |
+### Paleto 主题色盘（CC0）
 
-## 场景与物件
+Paleto 在各套色盘的来源页标明了 [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans)。以下九套原盘都可在预览中试色，跨场景试色采用 RGB 近似匹配。
 
-| 母盘 | 色位 | 作者或来源 | 原始页面 | 林溪映射 |
-| --- | ---: | --- | --- | --- |
-| [Resurrect 64](world/resurrect-64.gpl) | 64 | Kerrie Lake | [Lospec](https://lospec.com/palette-list/resurrect-64) | [55 位](../examples/woodland/palettes/resurrect-64.gpl) |
-| [Apollo](world/apollo.gpl) | 46 | AdamCYounis | [Lospec](https://lospec.com/palette-list/apollo) | [55 位](../examples/woodland/palettes/apollo.gpl) |
-| [Lospec500](world/lospec500.gpl) | 42 | Lospec 社区 | [Lospec](https://lospec.com/palette-list/lospec500) | [55 位](../examples/woodland/palettes/lospec500.gpl) |
-| [Pear36](world/pear36.gpl) | 36 | PineappleOnPizza | [Lospec](https://lospec.com/palette-list/pear36) | — |
-| [mulfok32](world/mulfok32.gpl) | 32 | mulfok | [Lospec](https://lospec.com/palette-list/mulfok32) | — |
-| [Vinik24](world/vinik24.gpl) | 24 | Vinik | [Lospec](https://lospec.com/palette-list/vinik24) | — |
-| [Journey](world/journey.gpl) | 64 | PineappleOnPizza | [Lospec](https://lospec.com/palette-list/journey) | — |
-| [Fantasy 24](world/fantasy-24.gpl) | 24 | Gabriel C. | [Lospec](https://lospec.com/palette-list/fantasy-24) | — |
-| [Steam Lords](world/steam-lords.gpl) | 16 | Slynyrd | [Lospec](https://lospec.com/palette-list/steam-lords) | — |
-| [Island Joy 16](world/island-joy-16.gpl) | 16 | Kerrie Lake | [Lospec](https://lospec.com/palette-list/island-joy-16) | — |
-| [Lost Century](world/lost-century.gpl) | 16 | SurrealEmber | [Lospec](https://lospec.com/palette-list/lost-century) | — |
-| [Famicube](world/famicube.gpl) | 64 | Arne Niklas Jansson | [Lospec](https://lospec.com/palette-list/famicube) | — |
-| [CC-29](world/cc-29.gpl) | 29 | Alpha6 | [Lospec](https://lospec.com/palette-list/cc-29) | — |
-| [NA16](world/na16.gpl) | 16 | Nauris | [Lospec](https://lospec.com/palette-list/na16) | — |
+| 色盘文件 | 色位 | 作者 | 来源 |
+| --- | ---: | --- | --- |
+| [Fantasy RPG](paleto/fantasy-rpg.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/fantasy-rpg) |
+| [Deep Sea](paleto/deep-sea.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/deep-sea) |
+| [COSMIC / SPACE](paleto/cosmic-space.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/cosmic-space) |
+| [CYBERPUNK / NEON CITY](paleto/cyberpunk-neon-city.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/cyberpunk-neon-city) |
+| [Horror Dark](paleto/horror-dark.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/horror-dark) |
+| [DEAD CITY / POST-APOCALYPTIC](paleto/dead-city-post-apocalyptic.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/dead-city-post-apocalyptic) |
+| [Retro 8-Bit](paleto/retro-8-bit.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/retro-8-bit) |
+| [WESTERN / DESERT](paleto/western-desert.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/western-desert) |
+| [UNDERWATER RUINS](paleto/underwater-ruins.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/underwater-ruins) |
 
-## 限色练习
+## 外部色盘来源
 
-| 母盘 | 色位 | 作者或来源 | 原始页面 | 林溪映射 |
-| --- | ---: | --- | --- | --- |
-| [2bit demichrome](limited/2bit-demichrome.gpl) | 4 | Space Sandwich | [Lospec](https://lospec.com/palette-list/2bit-demichrome) | — |
-| [Ice Cream GB](limited/ice-cream-gb.gpl) | 4 | Kerrie Lake | [Lospec](https://lospec.com/palette-list/ice-cream-gb) | — |
-| [Kirokaze Gameboy](limited/kirokaze-gameboy.gpl) | 4 | Kirokaze | [Lospec](https://lospec.com/palette-list/kirokaze-gameboy) | — |
-| [SLSO8](limited/slso8.gpl) | 8 | Luis Miguel Maldonado | [Lospec](https://lospec.com/palette-list/slso8) | — |
-| [Nyx8](limited/nyx8.gpl) | 8 | Javier Guerrero | [Lospec](https://lospec.com/palette-list/nyx8) | — |
-| [Oil 6](limited/oil-6.gpl) | 6 | GrafxKid | [Lospec](https://lospec.com/palette-list/oil-6) | — |
+以下 41 套色盘仅提供来源链接。仓库和预览页均不包含这些色盘的色值、文件或换色映射。使用前请在原始页面核对作者的授权条款。
 
-## Paleto 主题
+### 像素美术经典
 
-| 母盘 | 色位 | 作者或来源 | 原始页面 | 林溪映射 |
-| --- | ---: | --- | --- | --- |
-| [Fantasy RPG](paleto/fantasy-rpg.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/fantasy-rpg) | — |
-| [Deep Sea](paleto/deep-sea.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/deep-sea) | — |
-| [COSMIC / SPACE](paleto/cosmic-space.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/cosmic-space) | — |
-| [CYBERPUNK / NEON CITY](paleto/cyberpunk-neon-city.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/cyberpunk-neon-city) | — |
-| [Horror Dark](paleto/horror-dark.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/horror-dark) | — |
-| [DEAD CITY / POST-APOCALYPTIC](paleto/dead-city-post-apocalyptic.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/dead-city-post-apocalyptic) | — |
-| [Retro 8-Bit](paleto/retro-8-bit.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/retro-8-bit) | — |
-| [WESTERN / DESERT](paleto/western-desert.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/western-desert) | — |
-| [UNDERWATER RUINS](paleto/underwater-ruins.gpl) | 16 | Paleto | [Lospec](https://lospec.com/palette-list/underwater-ruins) | — |
+| 来源链接 | 色位 | 作者或来源 |
+| --- | ---: | --- |
+| [Endesga 8](https://lospec.com/palette-list/endesga-8) | 8 | ENDESGA |
+| [Endesga 16](https://lospec.com/palette-list/endesga-16) | 16 | ENDESGA |
+| [Endesga 32](https://lospec.com/palette-list/endesga-32) | 32 | ENDESGA |
+| [Endesga 64](https://lospec.com/palette-list/endesga-64) | 64 | ENDESGA |
+| [DawnBringer 16](https://lospec.com/palette-list/dawnbringer-16) | 16 | DawnBringer |
+| [DawnBringer 32](https://lospec.com/palette-list/dawnbringer-32) | 32 | DawnBringer |
+| [Arne 16](https://lospec.com/palette-list/arne-16) | 16 | Arne Niklas Jansson |
+| [AAP-64](https://lospec.com/palette-list/aap-64) | 64 | Adigun A. Polack |
+| [AAP-Splendor128](https://lospec.com/palette-list/aap-splendor128) | 128 | Adigun A. Polack |
+| [PICO-8](https://lospec.com/palette-list/pico-8) | 16 | Joseph White / Lexaloffle |
+| [Sweetie 16](https://lospec.com/palette-list/sweetie-16) | 16 | GrafxKid |
+| [Zughy 32](https://lospec.com/palette-list/zughy-32) | 32 | Zughy |
 
-## 复古硬件
+### 场景与物件
 
-| 母盘 | 色位 | 作者或来源 | 原始页面 | 林溪映射 |
-| --- | ---: | --- | --- | --- |
-| [Game Boy](hardware/gameboy.gpl) | 4 | Aseprite 硬件色表 | [Aseprite](https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/gameboy.gpl) | — |
-| [Color Graphics Adapter](hardware/color-graphics-adapter.gpl) | 16 | Lospec 硬件色表 | [Lospec](https://lospec.com/palette-list/color-graphics-adapter) | — |
-| [Commodore 64](hardware/commodore64.gpl) | 16 | Lospec 硬件色表 | [Lospec](https://lospec.com/palette-list/commodore64) | — |
-| [Nintendo Entertainment System](hardware/nintendo-entertainment-system.gpl) | 55 | Lospec 硬件色表 | [Lospec](https://lospec.com/palette-list/nintendo-entertainment-system) | — |
-| [ZX Spectrum](hardware/zx-spectrum.gpl) | 15 | Lospec 硬件色表 | [Lospec](https://lospec.com/palette-list/zx-spectrum) | — |
-| [MSX](hardware/msx.gpl) | 15 | Lospec 硬件色表 | [Lospec](https://lospec.com/palette-list/msx) | — |
-| [Sega Master System](hardware/master-system.gpl) | 64 | Aseprite 硬件色表 | [Aseprite](https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/master-system.gpl) | — |
-| [Amstrad CPC](hardware/cpc.gpl) | 27 | Aseprite 硬件色表 | [Aseprite](https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/cpc.gpl) | — |
-| [Atari 2600 NTSC](hardware/atari2600-ntsc.gpl) | 256 | Aseprite 硬件色表 | [Aseprite](https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/atari2600-ntsc.gpl) | — |
+| 来源链接 | 色位 | 作者或来源 |
+| --- | ---: | --- |
+| [Resurrect 64](https://lospec.com/palette-list/resurrect-64) | 64 | Kerrie Lake |
+| [Apollo](https://lospec.com/palette-list/apollo) | 46 | AdamCYounis |
+| [Lospec500](https://lospec.com/palette-list/lospec500) | 42 | Lospec 社区 |
+| [Pear36](https://lospec.com/palette-list/pear36) | 36 | PineappleOnPizza |
+| [mulfok32](https://lospec.com/palette-list/mulfok32) | 32 | mulfok |
+| [Vinik24](https://lospec.com/palette-list/vinik24) | 24 | Vinik |
+| [Journey](https://lospec.com/palette-list/journey) | 64 | PineappleOnPizza |
+| [Fantasy 24](https://lospec.com/palette-list/fantasy-24) | 24 | Gabriel C. |
+| [Steam Lords](https://lospec.com/palette-list/steam-lords) | 16 | Slynyrd |
+| [Island Joy 16](https://lospec.com/palette-list/island-joy-16) | 16 | Kerrie Lake |
+| [Lost Century](https://lospec.com/palette-list/lost-century) | 16 | SurrealEmber |
+| [Famicube](https://lospec.com/palette-list/famicube) | 64 | Arne Niklas Jansson |
+| [CC-29](https://lospec.com/palette-list/cc-29) | 29 | Alpha6 |
+| [NA16](https://lospec.com/palette-list/na16) | 16 | Nauris |
+
+### 限色练习
+
+| 来源链接 | 色位 | 作者或来源 |
+| --- | ---: | --- |
+| [2bit demichrome](https://lospec.com/palette-list/2bit-demichrome) | 4 | Space Sandwich |
+| [Ice Cream GB](https://lospec.com/palette-list/ice-cream-gb) | 4 | Kerrie Lake |
+| [Kirokaze Gameboy](https://lospec.com/palette-list/kirokaze-gameboy) | 4 | Kirokaze |
+| [SLSO8](https://lospec.com/palette-list/slso8) | 8 | Luis Miguel Maldonado |
+| [Nyx8](https://lospec.com/palette-list/nyx8) | 8 | Javier Guerrero |
+| [Oil 6](https://lospec.com/palette-list/oil-6) | 6 | GrafxKid |
+
+### 复古硬件
+
+| 来源链接 | 色位 | 作者或来源 |
+| --- | ---: | --- |
+| [Game Boy](https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/gameboy.gpl) | 4 | Aseprite 硬件色表 |
+| [Color Graphics Adapter](https://lospec.com/palette-list/color-graphics-adapter) | 16 | Lospec 硬件色表 |
+| [Commodore 64](https://lospec.com/palette-list/commodore64) | 16 | Lospec 硬件色表 |
+| [Nintendo Entertainment System](https://lospec.com/palette-list/nintendo-entertainment-system) | 55 | Lospec 硬件色表 |
+| [ZX Spectrum](https://lospec.com/palette-list/zx-spectrum) | 15 | Lospec 硬件色表 |
+| [MSX](https://lospec.com/palette-list/msx) | 15 | Lospec 硬件色表 |
+| [Sega Master System](https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/master-system.gpl) | 64 | Aseprite 硬件色表 |
+| [Amstrad CPC](https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/cpc.gpl) | 27 | Aseprite 硬件色表 |
+| [Atari 2600 NTSC](https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/atari2600-ntsc.gpl) | 256 | Aseprite 硬件色表 |

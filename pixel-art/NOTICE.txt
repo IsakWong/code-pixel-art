@@ -1,0 +1,52 @@
+code-pixel-art 使用许可
+
+本项目的自研代码和文档文字采用下方 MIT 许可。文档插图、示例数据和预览包内嵌的素材适用各自的素材条款。
+
+原创示例与素材 © 2026 IsakWong，保留所有权利。
+
+你可以随本工具安装、运行、查看和试用原创示例、图片与色盘，包括为了体验工具而进行的本地修改、换色与导出。上述许可涵盖原创 PixelSpec、场景布局、材质、图片、色盘及其在预览包中的副本。将这些素材或其改编版本用于其他项目、对外分发或销售，需另行取得授权。你用自己的素材独立创作的作品不受上述示例条款限制。
+
+第三方内容沿用原许可。Paleto 的九套色盘由作者标注 CC0，来源见 palettes/README.zh-CN.md。外部色盘仅提供链接。codeart2d 和 Three.js 的 MIT 许可分别见 vendor/codeart2d/LICENSE 和 vendor/three/LICENSE。
+
+code-pixel-art licensing
+
+The MIT license below covers the project's original code and documentation
+text. Artwork in the documentation, sample data and assets embedded in the
+viewer remain subject to their respective asset terms.
+
+Original examples and assets © 2026 IsakWong. All rights reserved.
+
+You may install, run, view and try the original examples, images and palettes
+with this tool, including local modifications, recoloring and exports for
+evaluation. These terms cover the original PixelSpecs, layouts, materials,
+images, palettes and their copies in the viewer. Use of these assets or their
+adaptations in other projects, redistribution or sale requires separate
+permission. These sample terms do not restrict work you independently create
+with your own assets.
+
+Third-party content retains its own terms. Paleto marks the nine bundled
+palettes as CC0. See palettes/README.md for sources. Other third-party
+palettes are linked only. See vendor/codeart2d/LICENSE and vendor/three/LICENSE
+for the respective MIT notices.
+
+MIT License
+
+Copyright (c) 2026 IsakWong (original code and documentation only)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -99,6 +99,7 @@ def atlas(sprites, layout):
 
 def examples(folder):
     project = Project(ROOT)
+    theme = project.theme("solarium")
     scene, _, sprites, layout, planes, aperture = render(folder / "sources")
     sheet, frames = atlas(sprites, layout)
     planes.save(folder / "receivers.png")
@@ -107,10 +108,11 @@ def examples(folder):
     for name, image in (("scene", scene), ("objects", sheet)):
         dest = folder / f"{name}.png"
         image.save(dest)
-        if not verify(dest, project.theme("solarium"))["ok"]:
+        if not verify(dest, theme)["ok"]:
             raise ValueError(f"{name} 未通过色盘检查")
         if name == "objects":
-            image = Image.alpha_composite(Image.new("RGBA", sheet.size, "#473B78"), sheet)
+            background = theme.materials["sky"]["occlusion"]
+            image = Image.alpha_composite(Image.new("RGBA", sheet.size, background), sheet)
         image.resize((image.width * project.scale, image.height * project.scale),
                      Image.Resampling.NEAREST).save(folder / f"{name}-x{project.scale}.png")
 

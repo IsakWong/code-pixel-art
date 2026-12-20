@@ -7,7 +7,6 @@ const forestNames = {
   shrub: "灌木", mushrooms: "蘑菇", flowers: "小花", poppies: "虞美人", rush: "香蒲",
   lily: "睡莲", grass: "草簇", pebbles: "碎石", wave: "波光", meadow: "草地", trail: "小路", stream: "河岸"
 };
-const groups = { classic: "经典", world: "场景与物件", limited: "限色练习", paleto: "Paleto 主题", hardware: "复古硬件" };
 const flat = new Set(["meadow", "trail", "stream", "pebbles", "lily", "wave"]);
 const forest = {
   ...WOODLAND, names: forestNames, originals: {}, base: "day", first: "cottage",
@@ -21,17 +20,17 @@ function atlasKit(data, base, presets) {
 const city = atlasKit(NEONROOF, "moon", {
   moon: "01 · 蓝月深夜", pulse: "02 · 紫红霓虹", dawn: "03 · 杏色清晨"
 });
-const shop = atlasKit(SEEDSHOP, "pear36", { pear36: "屋顶种子铺 · Pear36" });
+const shop = atlasKit(SEEDSHOP, "solarium", { solarium: "屋顶种子铺 · 温室晨光" });
 shop.first = "cloche";
 const grotto = {
   ...GROTTO, originals: {}, base: "grotto", first: "veil",
   presets: { grotto: "蓝藻 · Underwater Ruins" }
 };
-// 原盘可以共享，林溪的 55 色位映射只用于林溪。
-for (const [key, { name, group, colors }] of Object.entries(forest.palettes)) {
-  if (group) city.palettes[key] = { name, group, colors };
-  if (group && key !== "underwater-ruins") grotto.palettes[key] = { name, group, colors };
-  if (group && key !== shop.base) shop.palettes[key] = { name, group, colors };
+// 各场景共用 CC0 色盘。洞穴的原色就是 Underwater Ruins。
+for (const [key, palette] of Object.entries(forest.palettes)) {
+  if (palette.license !== "CC0") continue;
+  city.palettes[key] = shop.palettes[key] = palette;
+  grotto.palettes[key === "underwater-ruins" ? grotto.base : key] = palette;
 }
 let kit, lastSprite;
 let selected = "scene", zoom = 0, comparing = false;
@@ -329,6 +328,10 @@ function swatches() {
   const theme = $("scheme").value;
   const set = kit.palettes[theme];
   const local = selected === "custom";
+  const credit = $("paletteCredit");
+  credit.hidden = local && theme === kit.base;
+  credit.textContent = set.source ? set.author + " · " + set.license + " ↗" : "示例许可 ↗";
+  credit.href = set.source || "../NOTICE.txt";
   const colors = local && theme === kit.base ? kit.originals.custom.colors : set.colors;
   $("method").textContent = theme === kit.base ? "原始配色" : local ? "近似换色" :
     theme === "maple" ? "叶片材质替换" : (theme === "night" || set.slots) ?
@@ -466,20 +469,26 @@ function changeExample() {
   if (kit === shop) $("backdrop").options[0].textContent = "杉木板";
   $("scheme").replaceChildren();
   for (const [id, name] of Object.entries(kit.presets)) $("scheme").add(new Option(name, id));
-  for (const [id, name] of Object.entries(groups)) {
-    const group = document.createElement("optgroup");
-    group.label = name;
-    for (const [key, p] of Object.entries(kit.palettes)) {
-      if (p.group === id) group.append(new Option(p.name + (p.slots ? " · 映射" : ""), key));
-    }
-    $("scheme").append(group);
+  const group = document.createElement("optgroup");
+  group.label = "Paleto · CC0";
+  for (const [key, p] of Object.entries(kit.palettes)) {
+    if (p.license === "CC0" && key !== kit.base) group.append(new Option(p.name, key));
   }
+  $("scheme").append(group);
   $("assets").scrollLeft = 0;
   library();
   activate("scene");
 }
 
 function bind() {
+  for (const [name, url] of forest.externalPalettes) {
+    const link = document.createElement("a");
+    link.textContent = name + " ↗";
+    link.href = url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    $("paletteLinks").append(link);
+  }
   $("example").onchange = changeExample;
   $("scheme").onchange = $("backdrop").onchange = () => activate(selected);
   $("scene").onclick = () => activate("scene");

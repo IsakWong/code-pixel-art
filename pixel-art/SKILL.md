@@ -13,7 +13,7 @@ Establish whether the user wants a review, a candidate, a source edit, or engine
 
 ## Install and run
 
-Copy the entire `pixel-art/` directory into the agent’s skills folder. Keep `vendor/` and the bundled [license](vendor/codeart2d/LICENSE). Use Python 3.10 or later. Run commands from the project root, replacing `<skill-dir>` with the folder containing this file and `<tool>` with the path to [scripts/pixel_art.py](scripts/pixel_art.py). Use the same interpreter to install [dependencies](requirements.txt) and draw the assets.
+Copy the entire `pixel-art/` directory into the agent’s skills folder. Keep the [license and asset terms](NOTICE.txt) and the third-party licenses in `vendor/`. Use Python 3.10 or later. Run commands from the project root, replacing `<skill-dir>` with the folder containing this file and `<tool>` with the path to [scripts/pixel_art.py](scripts/pixel_art.py). Use the same interpreter to install [dependencies](requirements.txt) and draw the assets.
 
 ```sh
 python -m pip install -r "<skill-dir>/requirements.txt"
@@ -32,7 +32,7 @@ Initializing a project and checking its configuration use the Python standard li
 
 ## Choose colors and preview lighting
 
-Consult the [50 palettes and their sources](palettes/README.md). For a new project, import a master palette with `init --master <file.gpl>` and configure its materials. A palette prepared for swapping must match the source slot meanings as well as the slot count.
+The [palette catalog](palettes/README.md) lists scene colors, nine CC0 palettes and 41 external sources. Check the terms of external palettes before use. For a new project, import a master palette with `init --master <file.gpl>` and configure its materials. A palette prepared for swapping must match the source slot meanings as well as the slot count.
 
 Open the [online viewer](https://isakwong.github.io/code-pixel-art/) or local [viewer/index.html](viewer/index.html). Switch between scenes and sprites, or drop in a transparent PNG to judge ground contact. Adjust directional shadows and contact ambient occlusion (AO) separately. Hold Space to compare with the unlit image. Avoid adding shadows to art with baked shadows. Reproduce slot mappings with `draw --palette`. Use approximate recoloring for exploration only. Exports include the background and lighting, so deliver source files separately. The offline viewer bundles [Three.js](vendor/three/ORIGIN) and its [MIT license](vendor/three/LICENSE).
 
@@ -48,13 +48,13 @@ Open the [online viewer](https://isakwong.github.io/code-pixel-art/) or local [v
 
 ### Rooftop Seed Shop
 
-[Open the shop](viewer/index.html#seedshop) to inspect 64 × 32 diamond tiles at 32 PPU with [Pear36](palettes/world/pear36.gpl) materials. Run `python "<skill-dir>/examples/seedshop/scene.py" --out demo/seedshop` for the layered scene, individual sprites, transparent atlas, and lighting masks.
+[Open the shop](viewer/index.html#seedshop) to inspect 64 × 32 diamond tiles at 32 PPU with the original [Greenhouse Morning](examples/seedshop/palettes/solarium.gpl) palette. Run `python "<skill-dir>/examples/seedshop/scene.py" --out demo/seedshop` for the layered scene, individual sprites, transparent atlas, and lighting masks.
 
 The [layout](examples/seedshop/map.json) lists `[asset,u,v,z]` in draw order. From `origin`, offset each anchor by `u-v` to the right and `floor((u+v)/2)-z` down. Each tile adds 32 to u or v. The z value is the height above the floor in pixels. Furniture `tops` specify local origins, spans along both axes, and surface heights. Each `feet` entry gives a screen offset from the anchor and a contact radius. Check the [base image](examples/seedshop/preview/scene.png) and [atlas](examples/seedshop/preview/atlas.json) before adjusting the window light and AO. Try `draw --material wood=brass` on the [seedling rack](examples/seedshop/objects/rack.pixelspec.json).
 
 ### Woodland Cottage
 
-[Woodland Cottage](examples/woodland/preview/scene-x4.png) includes [project settings](examples/woodland/project.json), [day and night palettes plus six mapped palettes](examples/woodland/palettes/), [tiles](examples/woodland/tiles/), [props](examples/woodland/objects/), and a [map](examples/woodland/map.json). Generate the day, night, and maple versions on a 20 × 12 grid at 16 PPU. Use the target project’s scale and master palette for new art.
+[Woodland Cottage](examples/woodland/preview/scene-x4.png) includes [project settings](examples/woodland/project.json), [day and night palettes](examples/woodland/palettes/), [tiles](examples/woodland/tiles/), [props](examples/woodland/objects/), and a [map](examples/woodland/map.json). Generate the day, night, and maple versions on a 20 × 12 grid at 16 PPU. Use the target project’s scale and master palette for new art.
 
 ```sh
 python "<skill-dir>/examples/woodland/scene.py" --out demo/woodland

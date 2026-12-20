@@ -1,9 +1,0 @@
-GIMP Palette
-Name: Game Boy
-Columns: 4
-# Aseprite 硬件色表
-# https://github.com/aseprite/aseprite/blob/d961cbb156bd711f9ee186e574fd347755157572/data/extensions/hardware-palettes/gameboy.gpl
-155 188  15  #9BBC0F
-139 172  15  #8BAC0F
- 48  98  48  #306230
- 15  56  15  #0F380F

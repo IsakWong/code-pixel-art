@@ -1,6 +1,6 @@
 {
   "version": 1,
   "world": {"ppu": 32, "tileSize": [64, 32], "perspective": "isometric-2:1", "outline": "drawn", "filter": "nearest"},
-  "palette": {"master": "../../palettes/world/pear36.gpl", "materials": "materials", "shading": "strict"},
+  "palette": {"master": "palettes/solarium.gpl", "materials": "materials", "shading": "strict"},
   "output": {"previewScale": 3}
 }

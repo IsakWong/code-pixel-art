@@ -86,10 +86,16 @@
     <aside>
       <div class="bar heading"><strong>预览设置</strong><div class="spacer"></div><button id="reset"><svg><use href="#resetIcon"/></svg>重置</button></div>
       <section class="block colors">
-        <div class="bar"><svg><use href="#palette"/></svg><strong>色盘</strong><span id="number"></span></div>
+        <div class="bar"><svg><use href="#palette"/></svg><strong>色盘</strong><span id="number"></span>
+          <a id="paletteCredit" target="_blank" rel="noopener noreferrer" hidden></a>
+        </div>
         <select id="scheme" aria-label="色盘"></select>
         <div id="swatches"></div>
         <div class="bar hint"><span id="method"></span><span class="spacer"></span><span id="hex">点击复制色值</span></div>
+        <details class="sources">
+          <summary>外部色盘 · 仅来源链接</summary>
+          <div id="paletteLinks"></div>
+        </details>
       </section>
       <section class="block" id="sunPanel" hidden>
         <div class="bar"><svg><use href="#sun"/></svg><strong>温室窗光</strong><div class="spacer"></div><input id="sunlight" type="checkbox" role="switch" aria-label="温室窗光" checked></div>

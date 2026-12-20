@@ -150,7 +150,7 @@ Give me a native-size preview and the layered source.
 | **Theme** | `tower` inherits the shared wood palette. `harbor` overrides it with its own [wood.json](pixel-art/examples/wood.json). The same `@wood.base` resolves to `#905030` in one theme and `#405888` in the other. |
 | **Variant** | `brass` and `jade` change the corner plates on this chest. Other props keep their materials. |
 
-You can also choose from [50 master palettes](pixel-art/palettes/README.md). When you supply a GPL file, initialization imports just the colors. To draw the sample chest, ask the skill to define `wood`, `brass`, and `jade` from that palette.
+The [palette catalog](pixel-art/palettes/README.md) lists scene palettes, nine CC0 palettes by Paleto and 41 external sources. Initialization copies your entire GPL file, including comments. To draw the sample chest, ask the skill to define `wood`, `brass`, and `jade` from that palette.
 
 [![Woodland Cottage with a full night palette on the left and autumn leaves on the right](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
 
@@ -200,7 +200,7 @@ The viewer lets you inspect all 22 assets above. The [original scene](pixel-art/
 
 In the [map](pixel-art/examples/woodland/map.json), `ground` uses `.` for grass, `+` for paths, and `~` for water. The [scene script](pixel-art/examples/woodland/scene.py) chooses transition tiles from the four corners. The `objects` list uses pixel anchors measured from the top left. The script sorts them by anchor height. See the [cottage](pixel-art/examples/woodland/objects/cottage.pixelspec.json), [bridge](pixel-art/examples/woodland/objects/bridge.pixelspec.json), and [oak](pixel-art/examples/woodland/objects/oak.pixelspec.json).
 
-The [scene palettes](pixel-art/examples/woodland/palettes/) map colors to specific slots. Approximate recoloring (近似换色) uses RGB distance for a quick preview. Download the native-size [night](pixel-art/examples/woodland/preview/night.png) or [maple](pixel-art/examples/woodland/preview/maple.png) PNG.
+The [day and night palettes](pixel-art/examples/woodland/palettes/) share the same material slots. Approximate recoloring (近似换色) uses RGB distance for a quick preview. Download the native-size [night](pixel-art/examples/woodland/preview/night.png) or [maple](pixel-art/examples/woodland/preview/maple.png) PNG.
 
 </details>
 
@@ -245,6 +245,9 @@ The default entry point directs Chinese requests to [SKILL.zh-CN.md](pixel-art/S
 
 ## Credits and licenses
 
+The [MIT license](LICENSE) covers our original code and documentation text. The author reserves rights to the original examples, images and palettes. You may try, edit, recolor and export them to evaluate the tool. Use in other projects, redistribution or sale requires separate permission. See the [asset terms and third-party notices](pixel-art/NOTICE.txt).
+
 - The codeart2d renderer comes from [Agent Sprite Forge v0.7.0](https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d). See its [origin](pixel-art/vendor/codeart2d/ORIGIN) and [MIT license](pixel-art/vendor/codeart2d/LICENSE).
 - The viewer uses [Three.js r180](pixel-art/vendor/three/ORIGIN) under its [MIT license](pixel-art/vendor/three/LICENSE).
-- Blue Algae Grotto uses Paleto’s [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins). Rooftop Seed Shop uses PineappleOnPizza’s [Pear36](https://lospec.com/palette-list/pear36). The original Woodland Cottage palettes used selected colors from Paleto’s [Fantasy RPG](https://lospec.com/palette-list/fantasy-rpg) and [Deep Sea](https://lospec.com/palette-list/deep-sea). Paleto released all three source palettes under CC0. See the [palette catalog](pixel-art/palettes/README.md) for individual credits and terms.
+- Rooftop Seed Shop uses our original [Greenhouse Morning](pixel-art/examples/seedshop/palettes/solarium.gpl) palette. Blue Algae Grotto uses Paleto’s [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins). Woodland Cottage at night uses some colors from [Deep Sea](https://lospec.com/palette-list/deep-sea). Paleto marks all nine bundled palettes as CC0.
+- The viewer lists [external palettes](pixel-art/palettes/README.md#external-palette-sources) as source links only. Check the creator’s terms before use.

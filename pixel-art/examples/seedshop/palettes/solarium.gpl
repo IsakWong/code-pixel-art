@@ -1,0 +1,40 @@
+GIMP Palette
+Name: Greenhouse Morning
+Columns: 6
+# code-pixel-art / 屋顶种子铺 · 温室晨光
+ 80  45  66  wood.occlusion
+133  65  67  wood.shadow
+185  97  65  wood.base
+230 144  77  wood.highlight
+246 181 111  wood.accent1
+255 218 149  wood.accent2
+118  60  45  brass.occlusion
+175  99  50  brass.shadow
+239 171  60  brass.base
+255 229 139  brass.highlight
+255 200  96  brass.accent1
+255 250 222  brass.accent2
+ 25  52  73  leaf.occlusion
+ 32 101  94  leaf.shadow
+ 50 150  95  leaf.base
+132 203  86  leaf.highlight
+209 237 107  leaf.accent1
+ 64  36  62  clay.occlusion
+150  57  73  clay.shadow
+214  82  57  clay.base
+240 105  73  clay.highlight
+255 161 116  clay.accent1
+ 98  37  76  berry.occlusion
+160  44  83  berry.shadow
+204  65 109  berry.base
+250 119 147  berry.highlight
+255 189 166  berry.accent1
+ 55  57 101  sky.occlusion
+ 72 104 155  sky.shadow
+171 197 220  sky.base
+107 184 240  sky.highlight
+141 244 228  sky.accent1
+ 36  31  60  slate.occlusion
+ 73  78 104  slate.shadow
+117 127 147  slate.base
+188 193 195  slate.highlight

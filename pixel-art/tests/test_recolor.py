@@ -2,6 +2,7 @@
 
 import contextlib
 import io
+import json
 import sys
 import tempfile
 import unittest
@@ -12,7 +13,7 @@ sys.path.insert(0, str(SKILL / "scripts"))
 from pixel_art import main
 from pixelartkit import drawing
 from pixelartkit.colors import rgb
-from pixelartkit.project import Project, initialize, read_object, write_object
+from pixelartkit.project import Project, initialize, read_gpl, read_object, write_object
 
 
 class RecolorTests(unittest.TestCase):
@@ -27,6 +28,39 @@ class RecolorTests(unittest.TestCase):
     def cli(self, *args):
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
             return main([*map(str, args), "--project", str(self.example)])
+
+    def test_bundled_palettes_match_the_reviewed_sources_and_viewer(self):
+        approved = {"cosmic-space", "cyberpunk-neon-city", "dead-city-post-apocalyptic",
+                    "deep-sea", "fantasy-rpg", "horror-dark", "retro-8-bit", "underwater-ruins",
+                    "western-desert"}
+        files = {f"palettes/paleto/{key}.gpl" for key in approved}
+        for example, keys in (("woodland", ["day", "night"]), ("neonroof", ["moon", "pulse", "dawn"]),
+                              ("seedshop", ["solarium"])):
+            files.update(f"examples/{example}/palettes/{key}.gpl" for key in keys)
+        self.assertEqual({p.relative_to(SKILL).as_posix() for p in SKILL.rglob("*.gpl")}, files)
+
+        def packed(name):
+            script = (SKILL / f"viewer/{name}.js").read_text(encoding="utf-8")
+            return json.loads(script.split(" = ", 1)[1].rstrip(";\n"))
+
+        woodland = packed("woodland")
+        palettes = woodland["palettes"]
+        self.assertEqual(set(palettes), approved | {"day", "night", "maple"})
+        for key in approved:
+            path = SKILL / f"palettes/paleto/{key}.gpl"
+            self.assertIn("# CC0 / Paleto", path.read_text(encoding="utf-8").splitlines())
+            self.assertEqual(palettes[key]["colors"], read_gpl(path))
+            self.assertEqual(palettes[key]["license"], "CC0")
+            self.assertEqual(palettes[key]["source"], f"https://lospec.com/palette-list/{key}")
+            self.assertNotIn("slots", palettes[key])
+        links = woodland["externalPalettes"]
+        self.assertEqual(len({url for name, url in links}), 41)
+        for lang in ("README.md", "README.zh-CN.md"):
+            catalog = (SKILL / "palettes" / lang).read_text(encoding="utf-8")
+            for name, url in links:
+                self.assertIn(f"[{name}]({url})", catalog)
+        shop = Project(SKILL / "examples/seedshop").theme("solarium")
+        self.assertEqual(packed("seedshop")["palettes"], {"solarium": {"colors": list(shop.master)}})
 
     def test_gpl_remaps_all_opaque_pixels_and_verify_uses_same_target(self):
         spec = self.example / "objects/cottage.pixelspec.json"

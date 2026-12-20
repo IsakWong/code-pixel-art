@@ -149,7 +149,7 @@ $pixel-art 给 tower 画一盏 16×24 像素的手提灯，沿用宝箱的黄铜
 | **主题** | `tower` 继承公共木材，`harbor` 用自己的 [wood.json](pixel-art/examples/wood.json) 覆盖它。同一个 `@wood.base` 在两个主题中分别取到 `#905030` 和 `#405888`。 |
 | **变体** | `brass` 和 `jade` 只决定这个宝箱的包角配色。切换变体不会改变项目中其他物件的材质。 |
 
-也可以从 [50 套母盘](pixel-art/palettes/README.zh-CN.md)中挑一套。初始化时指定自己的 GPL，工具只导入颜色。要画示例宝箱，记得让 Skill 从新母盘里为 `wood`、`brass` 和 `jade` 各配一套材质色盘。
+[色盘目录](pixel-art/palettes/README.zh-CN.md)收录了示例配色、9 套 Paleto 的 CC0 原盘和 41 个外部来源链接。初始化时指定自己的 GPL，工具会复制整个文件，包括注释。要画示例宝箱，记得让 Skill 从新母盘里为 `wood`、`brass` 和 `jade` 各配一套材质色盘。
 
 [![左侧是整盘换色的夜景，右侧是橡树、榛树和灌木换成秋色的白昼](pixel-art/examples/woodland/preview/swaps.png)](https://isakwong.github.io/code-pixel-art/#woodland)
 
@@ -199,7 +199,7 @@ $pixel-art 给 tower 画一盏 16×24 像素的手提灯，沿用宝箱的黄铜
 
 在[布局](pixel-art/examples/woodland/map.json)的 `ground` 中，`.` 是草地、`+` 是小路、`~` 是水面。[拼装脚本](pixel-art/examples/woodland/scene.py)根据四角选择过渡瓦片。`objects` 使用从左上角起算的像素锚点，按锚点高度排序。可对照[小屋](pixel-art/examples/woodland/objects/cottage.pixelspec.json)、[木桥](pixel-art/examples/woodland/objects/bridge.pixelspec.json)和[橡树](pixel-art/examples/woodland/objects/oak.pixelspec.json)。
 
-[场景色盘](pixel-art/examples/woodland/palettes/)提供与母盘色位对齐的映射。「近似换色」按 RGB 距离匹配，适合试色。可下载原寸的[夜景](pixel-art/examples/woodland/preview/night.png)和[枫叶版](pixel-art/examples/woodland/preview/maple.png)。
+[日夜色盘](pixel-art/examples/woodland/palettes/)按材质色位一一对应。「近似换色」按 RGB 距离匹配，适合试色。可下载原寸的[夜景](pixel-art/examples/woodland/preview/night.png)和[枫叶版](pixel-art/examples/woodland/preview/maple.png)。
 
 </details>
 
@@ -244,6 +244,9 @@ python pixel-art/scripts/pixel_art.py draw pixel-art/examples/woodland/objects/c
 
 ## 来源与许可
 
+自研代码和文档文字采用 [MIT 许可](LICENSE)。原创示例、图片和色盘由作者保留版权，可随工具体验、试改、换色和导出。用于其他项目、对外分发或销售需另行授权。详见[素材使用范围与第三方许可](pixel-art/NOTICE.txt)。
+
 - 绘制核心 codeart2d 来自 [Agent Sprite Forge v0.7.0](https://github.com/0x0funky/agent-sprite-forge/tree/v0.7.0/skills/codeart2d)，见[来源说明](pixel-art/vendor/codeart2d/ORIGIN)和 [MIT 许可](pixel-art/vendor/codeart2d/LICENSE)。
 - 预览使用 [Three.js r180](pixel-art/vendor/three/ORIGIN)，见 [MIT 许可](pixel-art/vendor/three/LICENSE)。
-- 蓝藻钟乳洞使用 Paleto 的 [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins)，屋顶种子铺使用 PineappleOnPizza 的 [Pear36](https://lospec.com/palette-list/pear36)。林溪小屋的初版日夜配色取用了 Paleto 的 [Fantasy RPG](https://lospec.com/palette-list/fantasy-rpg) 和 [Deep Sea](https://lospec.com/palette-list/deep-sea) 中的部分颜色。Paleto 将这三套原盘标为 CC0。其余色盘的作者和使用条款见[色盘目录](pixel-art/palettes/README.zh-CN.md)。
+- 屋顶种子铺使用原创色盘[温室晨光](pixel-art/examples/seedshop/palettes/solarium.gpl)。蓝藻钟乳洞使用 Paleto 的 [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins)，林溪夜景使用了部分 [Deep Sea](https://lospec.com/palette-list/deep-sea) 颜色。随附的 9 套 Paleto 原盘均由作者标明 CC0。
+- 预览中的「外部色盘」只列出[原始来源](pixel-art/palettes/README.zh-CN.md#外部色盘来源)，使用前请查阅各自的条款。

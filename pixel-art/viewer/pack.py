@@ -4,6 +4,7 @@ import argparse
 import base64
 import io
 import json
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -46,16 +47,19 @@ def pack(work):
     data["palettes"]["maple"] = {"colors": list(theme.master)}
     for role, col in theme.materials["leaves"].items():
         data["palettes"]["maple"]["colors"][theme.master.index(col)] = theme.materials["maple"][role]
-    for path in sorted((SKILL / "palettes").glob("*/*.gpl")):
+    catalog = SKILL / "palettes"
+    for path in sorted((catalog / "paleto").glob("*.gpl")):
         meta = path.read_text(encoding="utf-8").splitlines()
-        colors = read_gpl(path)
-        info = {"name": meta[1].removeprefix("Name: ").strip(), "group": path.parent.name, "colors": colors}
-        mapped = ROOT / "palettes" / path.name
-        if mapped.exists():
-            info["slots"] = read_gpl(mapped)
-            if len(info["slots"]) != len(theme.master) or set(info["slots"]) - set(colors):
-                raise ValueError(f"{mapped} 色位数或原盘色值不符")
-        data["palettes"][path.stem] = info
+        source = f"https://lospec.com/palette-list/{path.stem}"
+        if "# CC0 / Paleto" not in meta or f"# {source}" not in meta:
+            raise ValueError(f"{path} 缺少 Paleto 的 CC0 声明或来源")
+        data["palettes"][path.stem] = {
+            "name": meta[1].removeprefix("Name: ").strip(), "colors": read_gpl(path),
+            "author": "Paleto", "license": "CC0", "source": source,
+        }
+    # 目录表格首列的外部链接仅用于导航，不下载或打包对应色值。
+    links = (catalog / "README.md").read_text(encoding="utf-8")
+    data["externalPalettes"] = re.findall(r"^\| \[([^\]]+)\]\((https://[^)]+)\)", links, re.MULTILINE)
     return data
 
 
@@ -116,7 +120,7 @@ def pack_seedshop(work):
         "receivers": png(planes), "windowMask": png(aperture),
         "feet": layout["feet"], "tops": layout["tops"],
         "casters": [item for item in layout["scene"] if item[0] in layout["feet"]],
-        "palettes": {"pear36": {"colors": list(project.theme("solarium").master)}},
+        "palettes": {"solarium": {"colors": list(project.theme("solarium").master)}},
     }
 
 
