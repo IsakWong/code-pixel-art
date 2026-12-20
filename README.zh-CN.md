@@ -2,68 +2,50 @@
 
 [English](README.md) · **简体中文**
 
-用 `$pixel-art` 绘制像素场景、精灵和逐帧动画。从同一份 PixelSpec 生成分层 Aseprite 源稿、透明 PNG 和检查报告，换色时保留图层、帧与锚点。
+`$pixel-art` 把 PixelSpec 描述的场景、精灵和逐帧动画导出为分层 Aseprite 源稿和透明 PNG。每个精灵都能单独换色，保留图层和锚点。
 
-**[在线预览夜猫街](https://isakwong.github.io/code-pixel-art/#neonroof)** · **[在线预览蓝藻钟乳洞](https://isakwong.github.io/code-pixel-art/#grotto)** · [下载 ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) · [50 套色盘](pixel-art/palettes/README.zh-CN.md) · [中文技能说明](pixel-art/SKILL.zh-CN.md)
+**[预览夜猫街](https://isakwong.github.io/code-pixel-art/#neonroof)** · **[预览蓝藻钟乳洞](https://isakwong.github.io/code-pixel-art/#grotto)** · [下载 ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) · [50 套色盘](pixel-art/palettes/README.zh-CN.md) · [中文技能说明](pixel-art/SKILL.zh-CN.md)
+
+点击下方两张场景图进入交互预览。**按住空格看底稿，松开恢复光影。**
 
 ## [夜猫街](https://isakwong.github.io/code-pixel-art/#neonroof)
 
-[![夜猫街，月下电车穿过唱片店和面馆之间的楼隙，霓虹倒映在河面上。点击打开交互预览](pixel-art/examples/neonroof/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
+[![夜猫街，月下电车穿过唱片店与面馆之间的楼隙，霓虹倒映在河面上](pixel-art/examples/neonroof/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#neonroof)
 
-在「色盘」里切换[蓝月深夜、紫红霓虹和杏色清晨](pixel-art/examples/neonroof/preview/compare.png)，看同一扇橱窗在三套配色里如何变化。打开「城市光影」调节霓虹和窗灯，观察招牌呼吸与水面微动。**按住空格看底稿，松开恢复光影。**
+**12 个精灵** · 6 列 2 行，每格 48 × 48 像素 · [透明图集](pixel-art/examples/neonroof/preview/moon/objects.png) · [切片与锚点](pixel-art/examples/neonroof/preview/atlas.json) · [精灵源文件](pixel-art/examples/neonroof/objects/)
 
-「天台黑猫」是素材栏中的另一幅近景。两幅横版场景均为 512×288、16 PPU，各自的[提示词和布局](pixel-art/examples/neonroof/map.json)保持固定，[三份 GPL 色盘](pixel-art/examples/neonroof/palettes/)共用 65 个材质色位。透明图集为 6 列 2 行，每格 48×48。
+![夜猫街和天台黑猫的精灵拆分图。上排是持伞人、黑猫、小猫、贩卖机、花槽和菜单板，下排是空调外机、灯笼、盆栽、道口信号、分类桶和汽水筐](pixel-art/examples/neonroof/preview/objects-x3.png)
 
-[打开街景预览](https://isakwong.github.io/code-pixel-art/#neonroof) · [原寸底稿](pixel-art/examples/neonroof/preview/moon/scene.png) · [12 件精灵](pixel-art/examples/neonroof/preview/objects-x3.png) · [透明图集](pixel-art/examples/neonroof/preview/moon/objects.png) · [切片与锚点](pixel-art/examples/neonroof/preview/atlas.json)
+第一排的[天台黑猫](pixel-art/examples/neonroof/preview/moon/roof.png)和面馆门口的[小猫](pixel-art/examples/neonroof/objects/kitten.pixelspec.json)共用格内锚点 `(24, 46)`，替换精灵时可以沿用同一组摆放坐标。
+
+[512 × 288 底稿](pixel-art/examples/neonroof/preview/moon/scene.png) · 16 PPU · [三套配色对比](pixel-art/examples/neonroof/preview/compare.png) · [GPL 色盘](pixel-art/examples/neonroof/palettes/) · [提示词与布局](pixel-art/examples/neonroof/map.json)
 
 ## [蓝藻钟乳洞](https://isakwong.github.io/code-pixel-art/#grotto)
 
-[![蓝藻钟乳洞，发光伞藻与黄铜矿灯照亮瀑布两侧的栈台，水面映出绞盘。点击打开交互预览](pixel-art/examples/grotto/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#grotto)
+[![蓝藻钟乳洞，发光伞藻和黄铜矿灯照亮瀑布两侧的栈台，水面映出绞盘](pixel-art/examples/grotto/preview/effect-x3.png)](https://isakwong.github.io/code-pixel-art/#grotto)
 
-先关掉「水波动画」，再分别开关「局部发光」和「水面倒影」。留意矿灯下方的亮线，以及浮标和石柱怎样遮住倒影。切到「精灵」，选择「浅潭」可以单独看一株伞藻的倒影。
+**17 个物件和 3 块瓦片** · [物件源文件](pixel-art/examples/grotto/objects/) · [8 × 8 岩沿瓦片](pixel-art/examples/grotto/tiles/) · [五列拆分图](pixel-art/examples/grotto/preview/objects-x3.png)
 
-这幅横版场景为 384×216、16 PPU，使用 8×8 岩沿瓦片和 Paleto 的 [Underwater Ruins](https://lospec.com/palette-list/underwater-ruins) 16 色盘（CC0）。[摆放表](pixel-art/examples/grotto/map.json)决定遮挡顺序，[水面遮罩](pixel-art/examples/grotto/preview/water.png)限定倒影范围。光影会产生混合色，严格限色时请取用[原寸底稿](pixel-art/examples/grotto/preview/scene.png)。
+![洞穴精灵拆分图。三种伞藻、钟乳石、垂藤、绞盘、矿灯、吊链、浮标、岩石、木栈台、水草和三块岩沿瓦片](pixel-art/examples/grotto/preview/sprites-x3.png)
 
-[打开洞穴预览](https://isakwong.github.io/code-pixel-art/#grotto) · [放大查看 16 色底稿](pixel-art/examples/grotto/preview/scene-x3.png) · [20 份物件与瓦片](pixel-art/examples/grotto/preview/objects-x3.png) · [水面遮罩](pixel-art/examples/grotto/preview/water.png)
+右岸的[月轮绞盘](pixel-art/examples/grotto/objects/spindle.pixelspec.json)只画了一次。预览页用[水面遮罩](pixel-art/examples/grotto/preview/water.png)生成倒影，浮标和石柱按[摆放顺序](pixel-art/examples/grotto/map.json)遮住水面。切到「精灵」并选择「浅潭」，就能单看一件物体的倒影。
 
-## 使用预览页
-
-点上方任一场景图即可进入 [Three.js 预览页](https://isakwong.github.io/code-pixel-art/)。离线使用时，[下载 ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) 并解压，双击 [pixel-art/viewer/index.html](pixel-art/viewer/index.html)。页面自带 Three.js 和范例数据，无需安装 Node 或启动服务器。
-
-- **看原图**　按住空格或「按住对比」可暂时隐藏光影。刚调过参数时，先点一下画布再按空格。导出夜猫街的原色 PNG 时先关闭「城市光影」。未启用 WebGL 2 时，街景显示底稿。
-- **试精灵**　拖入边长不超过 2048 px 的 PNG。文件在浏览器本地处理。可以切换地面、透明或灰底，分别调整方向投影和接触 AO。
-- **导出**　PNG 保留画布原生分辨率、当前背景和光影，隐藏网格与界面。单件画布预留了投影空间。接入游戏后还需检查实际的灯光与排序。
-
-[查看预览界面](pixel-art/viewer/preview.png) · [浏览色盘与来源](pixel-art/palettes/README.zh-CN.md)
+[384 × 216 底稿](pixel-art/examples/grotto/preview/scene.png) · 16 PPU · [放大查看 16 色底稿](pixel-art/examples/grotto/preview/scene-x3.png) · [Underwater Ruins 色盘](https://lospec.com/palette-list/underwater-ruins)（Paleto，CC0）
 
 ## 更多场景
 
-[鲸跃港](https://isakwong.github.io/code-pixel-art/#whaleport) · [屋顶种子铺](https://isakwong.github.io/code-pixel-art/#seedshop) · [林溪小屋](https://isakwong.github.io/code-pixel-art/#woodland)
-
-<details>
-<summary>鲸跃港 · 同一布局，八套色盘，40 件精灵</summary>
-
-[打开鲸跃港](https://isakwong.github.io/code-pixel-art/#whaleport) 或在预览页下方的「素材库」选择「鲸跃港 · 横版 2D」。主场景为 [384×216 原图](pixel-art/examples/whaleport/preview/coral/scene.png)，按 16 PPU 绘制。[共同提示词和布局](pixel-art/examples/whaleport/map.json)确定了鲸、灯塔、栈桥和小艇的位置。八版共用一组 PixelSpec，只改变材质色位对应的 RGB。
-
-![珊瑚夕照、晴昼碧海、樱粉薄雾和霓虹夜航，每版均为 64 色](pixel-art/examples/whaleport/preview/full.png)
-
-![PICO-8 街机、朱墨版画、琥珀暮色和四色掌机，依次使用 16、12、8、4 色](pixel-art/examples/whaleport/preview/limited.png)
-
-试着在右侧「色盘」切换 01 至 08，观察鲸腹与日轮的分界、拱门的远近和栈桥上的水手猫。[八份 GPL](pixel-art/examples/whaleport/palettes/) 都有 64 行，限色版把多个色位合到同一种颜色。05 使用 [PICO-8 原盘](pixel-art/palettes/classic/pico-8.gpl) 的 16 色，其余七套为本例配制。
-
-![航海用品、行旅物资、鱼市货物、岸边摆件与港口居民，共 40 格](pixel-art/examples/whaleport/preview/objects-x4.png)
-
-- [原寸透明图集](pixel-art/examples/whaleport/preview/coral/objects.png) 为 256×160，8 列 5 行，每格 32×32。八版共用[切片表](pixel-art/examples/whaleport/preview/atlas.json)。`rect` 从左上角记录 x、y、宽、高，`anchor_px` 是格内坐标。上图的底色仅用于展示。
-- [八张局部范例](pixel-art/examples/whaleport/preview/studies.png)展示不同摆法。[精灵换色对照](pixel-art/examples/whaleport/preview/samples.png)从上到下对应 01 至 08。修改[物件](pixel-art/examples/whaleport/objects/)和[场景部件](pixel-art/examples/whaleport/scenery/)后，按摆放表从后往前叠放。
-
-</details>
+[屋顶种子铺](https://isakwong.github.io/code-pixel-art/#seedshop) · [林溪小屋](https://isakwong.github.io/code-pixel-art/#woodland)
 
 <details>
 <summary>屋顶种子铺 · 2∶1 等距场景，29 件素材</summary>
 
-**[在 Three.js 中打开种子铺](https://isakwong.github.io/code-pixel-art/#seedshop)** · [原色底稿](pixel-art/examples/seedshop/preview/scene.png) · [物件一览](pixel-art/examples/seedshop/preview/objects-x3.png) · [透明图集](pixel-art/examples/seedshop/preview/objects.png) · [切片表](pixel-art/examples/seedshop/preview/atlas.json)
+**[在 Three.js 中打开种子铺](https://isakwong.github.io/code-pixel-art/#seedshop)** · [原色底稿](pixel-art/examples/seedshop/preview/scene.png)
 
 ![温室窗光穿过垂藤，落在育苗架和玻璃罩旁的杉木桌面](pixel-art/examples/seedshop/preview/effect-x3.png)
+
+**29 件素材** · [透明图集](pixel-art/examples/seedshop/preview/objects.png) · [切片与锚点](pixel-art/examples/seedshop/preview/atlas.json)
+
+![种子铺的拆分素材，包括木桌、育苗架、抽屉柜、种子袋、玻璃罩、盆栽、地板、雨篷和招牌](pixel-art/examples/seedshop/preview/objects-x3.png)
 
 场景为 448×352 像素，32 PPU。6×6 格木地板由三种 64×32 菱形瓦片铺成。底稿使用 PineappleOnPizza 的 [Pear36](https://lospec.com/palette-list/pear36) 色盘。打开网格看地板的斜轴，再切到「图集」核对 29 件素材各自的边界。
 
@@ -76,7 +58,11 @@
 
 ![林溪小屋，木桥横跨溪流，砂土小路通往林间红瓦屋](pixel-art/examples/woodland/preview/scene-x4.png)
 
-[林溪小屋](https://isakwong.github.io/code-pixel-art/#woodland)用 16×16 瓦片、20 份物件与装饰稿拼成 20×12 格地图。点击查看 [320×192 原图](pixel-art/examples/woodland/preview/scene.png)、[瓦片图集](pixel-art/examples/woodland/tiles/)、[地图物件](pixel-art/examples/woodland/objects/)和[摆放数据](pixel-art/examples/woodland/map.json)。
+**18 个精灵和 3 组地形瓦片** · [物件源文件](pixel-art/examples/woodland/objects/) · [瓦片源文件](pixel-art/examples/woodland/tiles/)
+
+![林溪小屋的拆分素材。上排是小屋、树木、路牌、栅栏和木桥，下排是草木、碎石、波光和草地、小路、河岸瓦片](pixel-art/examples/woodland/preview/sprites-x3.png)
+
+[林溪小屋](https://isakwong.github.io/code-pixel-art/#woodland)用 16×16 瓦片铺成 20×12 格的地图。上图列出预览页可单独查看的 21 件素材，另有两份阴影用于合成[原寸场景](pixel-art/examples/woodland/preview/scene.png)。物件坐标见[摆放表](pixel-art/examples/woodland/map.json)。
 
 ![左侧整盘切换为夜景，右侧只把阔叶树和灌木换成秋色](pixel-art/examples/woodland/preview/swaps.png)
 
@@ -85,6 +71,18 @@
 [色盘目录](pixel-art/palettes/README.zh-CN.md) 收录了 Lospec 和 Aseprite 的 50 套原盘。林溪示例额外为 ENDESGA 32、AAP-64、Apollo、Lospec500、Resurrect 64 和 Sweetie 16 整理了 55 个对应色位。林溪下拉列表中的「映射」可以用同名的[场景 GPL](pixel-art/examples/woodland/palettes/) 复现。「近似换色」按 RGB 距离选色，适合快速挑选风格。外部 PNG 只有成品颜色，无法识别材质。
 
 </details>
+
+## 使用预览页
+
+[在线打开 Three.js 预览页](https://isakwong.github.io/code-pixel-art/)，或[下载 ZIP](https://github.com/IsakWong/code-pixel-art/archive/refs/heads/main.zip) 解压后双击 [pixel-art/viewer/index.html](pixel-art/viewer/index.html)。离线版自带 Three.js 和范例数据，无需安装 Node 或启动服务器。
+
+- **夜猫街**　在「色盘」切换蓝月深夜、紫红霓虹和杏色清晨。三个版本共用 65 个材质色位。在「城市光影」调节霓虹与窗灯，开关招牌呼吸和水面微动。
+- **蓝藻钟乳洞**　暂停「水波动画」，分别开关「局部发光」和「水面倒影」。光影会产生混合色，严格限色时请使用上方的 16 色底稿。
+- **看原图**　按住空格或「按住对比」可暂时隐藏光影。刚调过参数时，先点一下画布再按空格。导出夜猫街的原色 PNG 时先关闭「城市光影」。未启用 WebGL 2 时，街景显示底稿。
+- **试精灵**　拖入边长不超过 2048 px 的 PNG。文件在浏览器本地处理。可以切换地面、透明或灰底，分别调整方向投影和接触 AO。
+- **导出**　PNG 保留画布原生分辨率、当前背景和光影，隐藏网格与界面。单件画布预留了投影空间。接入游戏后还需检查实际的灯光与排序。
+
+[查看预览界面](pixel-art/viewer/preview.png) · [浏览色盘与来源](pixel-art/palettes/README.zh-CN.md)
 
 ## 从源码生成场景
 
@@ -95,19 +93,18 @@ python -m pip install -r pixel-art/requirements.txt
 python pixel-art/examples/neonroof/scene.py --out demo/neonroof
 python pixel-art/examples/grotto/scene.py --out demo/grotto
 python pixel-art/examples/woodland/scene.py --out demo/woodland
-python pixel-art/examples/whaleport/scene.py --out demo/whaleport
 python pixel-art/examples/seedshop/scene.py --out demo/seedshop
 ```
 
-- **夜猫街**　底图、图集和配色对照在 `demo/neonroof/preview/`。整景源稿在 `demo/neonroof/sources/<色盘名>/` 下的 `scene.aseprite` 和 `roof.aseprite`。单件也保留内部图层，例如 `demo/neonroof/sources/moon/cat/city/01/source.aseprite`。
-- **蓝藻钟乳洞**　底图和水面遮罩是 `demo/grotto/scene.png` 和 `demo/grotto/water.png`。分层源稿在 `demo/grotto/sources/<素材名>/cavern/01/source.aseprite`。
+- **夜猫街**　底图、图集和配色对照在 `demo/neonroof/preview/`。整景源稿在 `demo/neonroof/sources/<色盘名>/` 下的 `scene.aseprite` 和 `roof.aseprite`。要取蓝月深夜的黑猫，打开 `demo/neonroof/sources/moon/cat/city/01/`。
+- **蓝藻钟乳洞**　底图和水面遮罩是 `demo/grotto/scene.png` 和 `demo/grotto/water.png`。要取月轮绞盘，打开 `demo/grotto/sources/spindle/cavern/01/`。
+
+每个精灵目录都包含独立的透明图 `001.png` 和分层源稿 `source.aseprite`。将路径里的 `cat` 或 `spindle` 换成其他素材名，就能找到对应的精灵。
 
 <details>
 <summary>其他场景的输出目录、地图编辑和换色命令</summary>
 
-屋顶种子铺的可编辑整景在 `demo/seedshop/sources/scene.aseprite`，独立源稿在 `demo/seedshop/sources/<素材名>/solarium/01/source.aseprite`。编辑[摆放表](pixel-art/examples/seedshop/map.json)后重新生成，可同时更新图集、窗格遮罩与各表面的受光高度。
-
-鲸跃港的场景、图集和切片表在 `demo/whaleport/preview/`，每套色盘的八张小场景在 `studies/<色盘名>/`。分层源稿、单件 PNG 和报告保存在 `sources/<色盘名>/<素材名>/`，例如 `sources/neon/cat/harbor/01/source.aseprite`。
+屋顶种子铺的可编辑整景在 `demo/seedshop/sources/scene.aseprite`，单件精灵在 `demo/seedshop/sources/` 下各自的 `<素材名>/solarium/01/` 目录。编辑[摆放表](pixel-art/examples/seedshop/map.json)后重新生成，可同时更新图集、窗格遮罩与各表面的受光高度。
 
 打开 `demo/woodland/day/scene-x4.png` 和 `demo/woodland/swaps.png`。三套成图在 `day`、`night`、`maple` 下。每个物件目录中都有独立 PNG、可编辑的分层源稿和报告，例如 `day/cottage/forest/01/source.aseprite`。
 
